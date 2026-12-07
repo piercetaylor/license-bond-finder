@@ -70,7 +70,7 @@ jobs:
       - run: npm ci
       - run: npm run db:migrate
       - run: npm run seed:dev -w @lbf/extract
-      - run: npm run build -w @lbf/app
+      - run: npm run build -w @lbf/widget && npm run build -w @lbf/app
       - run: npx playwright install --with-deps chromium firefox webkit
         working-directory: app
       - run: npm run test:e2e -w @lbf/app

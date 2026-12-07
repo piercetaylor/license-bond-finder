@@ -31,7 +31,8 @@
 		</p>
 		<p>
 			<a href="https://github.com/piercetaylor/license-bond-finder">Source code</a> ·
-			<a href="{resolve('/api/bonds')}?state=MO">JSON API</a>
+			<a href="{resolve('/api/bonds')}?state=MO">JSON API</a> ·
+			<a href={resolve('/embed-demo')} data-sveltekit-reload>Embed</a>
 		</p>
 	</div>
 </footer>

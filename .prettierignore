@@ -7,3 +7,4 @@ app/drizzle/meta/
 extract/sources/
 *.md
 infra/ansible/
+app/static/widget/
