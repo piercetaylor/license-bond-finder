@@ -36,10 +36,14 @@ describe('passwordMatches', () => {
 });
 
 describe('createLimiter', () => {
-	it('blocks after max attempts until the window resets', () => {
-		const allow = createLimiter(2, 1000);
-		expect([allow('ip', 0), allow('ip', 1), allow('ip', 2)]).toEqual([true, true, false]);
-		expect(allow('ip', 1001)).toBe(true);
-		expect(allow('other', 2)).toBe(true);
+	it('blocks after max failures until the window resets', () => {
+		const limiter = createLimiter(2, 1000);
+		expect(limiter.blocked('ip', 0)).toBe(false);
+		limiter.fail('ip', 0);
+		expect(limiter.blocked('ip', 1)).toBe(false);
+		limiter.fail('ip', 1);
+		expect(limiter.blocked('ip', 2)).toBe(true);
+		expect(limiter.blocked('other', 2)).toBe(false);
+		expect(limiter.blocked('ip', 1001)).toBe(false);
 	});
 });

@@ -6,3 +6,4 @@ dist/
 app/drizzle/meta/
 extract/sources/
 *.md
+infra/ansible/

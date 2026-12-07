@@ -1,0 +1,3 @@
+# Retention is enforced by the S3 lifecycle rule Terraform sets (14 days).
+backup_hour: 3
+backup_minute: 17

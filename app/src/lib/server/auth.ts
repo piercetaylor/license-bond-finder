@@ -38,16 +38,19 @@ export function readSession(
 	return user;
 }
 
-/** Fixed-window limiter for login attempts, per client address. */
+/** Fixed-window limiter for failed login attempts, per client address. */
 export function createLimiter(max: number, windowMs: number) {
 	const hits = new Map<string, { count: number; reset: number }>();
-	return (key: string, now = Date.now()): boolean => {
+	const live = (key: string, now: number) => {
 		const h = hits.get(key);
-		if (!h || h.reset <= now) {
-			hits.set(key, { count: 1, reset: now + windowMs });
-			return true;
+		return h && h.reset > now ? h : undefined;
+	};
+	return {
+		blocked: (key: string, now = Date.now()) => (live(key, now)?.count ?? 0) >= max,
+		fail: (key: string, now = Date.now()) => {
+			const h = live(key, now);
+			if (h) h.count += 1;
+			else hits.set(key, { count: 1, reset: now + windowMs });
 		}
-		h.count += 1;
-		return h.count <= max;
 	};
 }

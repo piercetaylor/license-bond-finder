@@ -19,3 +19,4 @@ playwright-report/
 # Ansible
 *.retry
 infra/ansible/inventory/production.ini
+infra/ansible/group_vars/app/vault.yml
