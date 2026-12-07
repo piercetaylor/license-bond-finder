@@ -1,0 +1,19 @@
+# {{ ansible_managed }}
+{{ app_hostname }} {
+	encode zstd gzip
+
+	header {
+		Strict-Transport-Security "max-age=31536000; includeSubDomains"
+		X-Content-Type-Options "nosniff"
+		X-Frame-Options "DENY"
+		Referrer-Policy "strict-origin-when-cross-origin"
+		Permissions-Policy "camera=(), microphone=(), geolocation=()"
+		-Server
+	}
+
+	# The embed widget script may be loaded by any site.
+	@widget path /widget/*
+	header @widget Access-Control-Allow-Origin "*"
+
+	reverse_proxy 127.0.0.1:{{ app_port }}
+}

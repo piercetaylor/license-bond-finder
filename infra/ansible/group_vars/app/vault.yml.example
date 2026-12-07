@@ -1,0 +1,4 @@
+# Copy to vault.yml, fill in, then: ansible-vault encrypt group_vars/app/vault.yml
+vault_db_password: change-me
+vault_admin_password: change-me
+vault_session_secret: change-me-at-least-32-characters-long

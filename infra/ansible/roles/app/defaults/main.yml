@@ -1,0 +1,4 @@
+# Built by `npm run release` at the repo root: app/build packed as a tarball.
+app_release_archive: "{{ playbook_dir }}/../../app/release.tar.gz"
+app_root: /opt/{{ app_name }}
+app_env_file: /etc/{{ app_name }}.env

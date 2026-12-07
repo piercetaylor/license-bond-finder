@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+# {{ ansible_managed }}
+# Runs as the postgres OS user (peer auth). The instance role may only PutObject.
+set -euo pipefail
+key="pg/{{ db_name }}-$(date -u +%Y%m%dT%H%M%SZ).dump"
+pg_dump --format=custom "{{ db_name }}" | /usr/local/bin/lbf-s3-put "{{ backup_bucket }}" "$key" "{{ aws_region }}"
+echo "uploaded s3://{{ backup_bucket }}/$key"

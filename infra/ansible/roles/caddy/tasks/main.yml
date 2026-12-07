@@ -1,0 +1,43 @@
+- name: Add Caddy signing key
+  ansible.builtin.get_url:
+    url: https://dl.cloudsmith.io/public/caddy/stable/gpg.key
+    dest: /etc/apt/keyrings/caddy.asc
+    owner: root
+    group: root
+    mode: "0644"
+
+- name: Add Caddy repository
+  ansible.builtin.copy:
+    dest: /etc/apt/sources.list.d/caddy.sources
+    content: |
+      Types: deb
+      URIs: https://dl.cloudsmith.io/public/caddy/stable/deb/debian
+      Suites: any-version
+      Components: main
+      Signed-By: /etc/apt/keyrings/caddy.asc
+    owner: root
+    group: root
+    mode: "0644"
+  register: caddy_repo
+
+- name: Install Caddy
+  ansible.builtin.apt:
+    name: caddy
+    state: present
+    update_cache: "{{ caddy_repo.changed }}"
+
+- name: Configure reverse proxy with automatic TLS
+  ansible.builtin.template:
+    src: Caddyfile.j2
+    dest: /etc/caddy/Caddyfile
+    owner: root
+    group: caddy
+    mode: "0644"
+    validate: caddy validate --adapter caddyfile --config %s
+  notify: Reload caddy
+
+- name: Start Caddy
+  ansible.builtin.service:
+    name: caddy
+    state: started
+    enabled: true

@@ -1,0 +1,13 @@
+# Configure the production host. Safe to run repeatedly; a second run reports no changes.
+#   ansible-playbook site.yml
+#   ansible-playbook site.yml --tags app   # deploy a new release only
+- name: Configure License Bond Finder host
+  hosts: app
+  become: true
+  roles:
+    - { role: common, tags: [common] }
+    - { role: postgres, tags: [postgres] }
+    - { role: node, tags: [node] }
+    - { role: caddy, tags: [caddy] }
+    - { role: app, tags: [app] }
+    - { role: backup, tags: [backup] }

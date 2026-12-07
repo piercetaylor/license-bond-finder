@@ -80,3 +80,24 @@ jobs:
           name: playwright-report
           path: app/playwright-report
           retention-days: 7
+
+  infra:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v6
+      - uses: hashicorp/setup-terraform@v4
+      - name: terraform fmt
+        run: terraform fmt -recursive -check infra/terraform
+      - name: terraform validate
+        run: |
+          for dir in infra/terraform infra/terraform/bootstrap; do
+            terraform -chdir=$dir init -backend=false -input=false
+            terraform -chdir=$dir validate
+          done
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.13'
+      - run: pip install ansible==15.1.0 ansible-lint==26.11.1
+      - name: ansible-lint
+        working-directory: infra/ansible
+        run: ansible-lint
