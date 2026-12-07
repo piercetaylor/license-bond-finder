@@ -5,7 +5,7 @@ import { expectNoAxeViolations } from './a11y';
 
 test('search to detail page', async ({ page }) => {
 	await page.goto('/');
-	await page.getByLabel('State').selectOption('MO');
+	await page.getByLabel('State', { exact: true }).selectOption('MO');
 	await page.getByLabel('What does your business do?').fill('used car');
 	await page.getByRole('button', { name: 'Search' }).click();
 
@@ -21,6 +21,16 @@ test('search to detail page', async ({ page }) => {
 	await expect(page.getByRole('link', { name: /RSMo 301\.560/ })).toHaveAttribute(
 		'href',
 		/revisor\.mo\.gov/
+	);
+});
+
+test('map links covered states only', async ({ page }) => {
+	await page.goto('/');
+	const map = page.getByRole('navigation', { name: 'Bonds by state' });
+	await expect(map.getByRole('link')).toHaveCount(1);
+	await map.getByRole('link', { name: /Missouri/ }).click();
+	await expect(page.getByRole('heading', { level: 1 })).toHaveText(
+		'Missouri license and permit bonds'
 	);
 });
 
@@ -40,8 +50,10 @@ test('keyboard only: search and open a result', async ({ page }) => {
 	await page.keyboard.press('Tab'); // skip link
 	await expect(page.getByRole('link', { name: 'Skip to content' })).toBeFocused();
 	await page.keyboard.press('Tab'); // brand
+	await page.keyboard.press('Tab'); // Missouri on the map (the only covered state)
+	await expect(page.getByRole('link', { name: 'MO (Missouri, 4 bonds)' })).toBeFocused();
 	await page.keyboard.press('Tab'); // state select
-	await expect(page.getByLabel('State')).toBeFocused();
+	await expect(page.getByLabel('State', { exact: true })).toBeFocused();
 	await page.keyboard.press('Tab');
 	await expect(page.getByLabel('What does your business do?')).toBeFocused();
 	await page.keyboard.type('notary');

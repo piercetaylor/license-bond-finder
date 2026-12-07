@@ -1,6 +1,7 @@
 <script lang="ts">
 	import { resolve } from '$app/paths';
 	import BondList from '$lib/components/BondList.svelte';
+	import StateMap from '$lib/components/StateMap.svelte';
 	import { STATE_NAMES } from '$lib/schema';
 	import type { PageProps } from './$types';
 
@@ -17,13 +18,14 @@
 
 <h1>Which license bonds does your business need?</h1>
 <p class="lede">
-	Pick a state and describe what you do. You get each required bond, the amount, who it protects,
-	and the statute it comes from.
+	Pick a state on the map, or choose one below and describe what you do. You get each required bond,
+	the amount, who it protects, and the statute it comes from.
 </p>
 
 {#if data.states.length === 0}
 	<p>No bonds are published yet. Records appear here after they are reviewed and approved.</p>
 {:else}
+	<StateMap covered={data.states} />
 	<form method="GET" action="/" class="search" role="search">
 		<div>
 			<label for="state">State</label>
