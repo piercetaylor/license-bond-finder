@@ -1,0 +1,65 @@
+name: Deploy
+
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-24.04
+    environment: production
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - name: Build release archive
+        run: npm run release -w @lbf/app
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.13'
+      - run: pip install ansible==15.1.0
+      - run: ansible-galaxy collection install -r requirements.yml
+        working-directory: infra/ansible
+
+      - name: SSH key and inventory
+        env:
+          DEPLOY_SSH_KEY: ${{ secrets.DEPLOY_SSH_KEY }}
+          DEPLOY_HOST: ${{ secrets.DEPLOY_HOST }}
+          APP_HOSTNAME: ${{ vars.APP_HOSTNAME }}
+        run: |
+          install -m 700 -d ~/.ssh
+          printf '%s\n' "$DEPLOY_SSH_KEY" > ~/.ssh/id_ed25519
+          chmod 600 ~/.ssh/id_ed25519
+          printf '[app]\n%s ansible_user=ubuntu\n[app:vars]\napp_hostname=%s\n' \
+            "$DEPLOY_HOST" "$APP_HOSTNAME" > infra/ansible/inventory/production.ini
+
+      - name: Run the app role
+        working-directory: infra/ansible
+        env:
+          VAULT_DB_PASSWORD: ${{ secrets.DB_PASSWORD }}
+          VAULT_ADMIN_PASSWORD: ${{ secrets.ADMIN_PASSWORD }}
+          VAULT_SESSION_SECRET: ${{ secrets.SESSION_SECRET }}
+        run: |
+          ansible-playbook site.yml --tags app \
+            -e vault_db_password="$VAULT_DB_PASSWORD" \
+            -e vault_admin_password="$VAULT_ADMIN_PASSWORD" \
+            -e vault_session_secret="$VAULT_SESSION_SECRET"
+
+      - name: Smoke test
+        env:
+          APP_HOSTNAME: ${{ vars.APP_HOSTNAME }}
+        run: |
+          curl -fsS --retry 5 --retry-delay 3 "https://$APP_HOSTNAME/api/bonds?state=MO" | tee /tmp/smoke.json
+          python3 -c "import json; d=json.load(open('/tmp/smoke.json')); assert d['state']=='MO', d"

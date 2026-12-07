@@ -1,0 +1,28 @@
+# {{ ansible_managed }}
+[Unit]
+Description=License Bond Finder
+After=network.target postgresql.service
+Requires=postgresql.service
+
+[Service]
+Type=simple
+User={{ app_user }}
+Group={{ app_user }}
+EnvironmentFile={{ app_env_file }}
+WorkingDirectory={{ app_root }}/current
+ExecStart=/usr/bin/node {{ app_root }}/current/index.js
+Restart=on-failure
+RestartSec=2
+
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+PrivateDevices=true
+ProtectKernelTunables=true
+ProtectControlGroups=true
+RestrictSUIDSGID=true
+LockPersonality=true
+
+[Install]
+WantedBy=multi-user.target

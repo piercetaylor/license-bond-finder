@@ -1,0 +1,8 @@
+app_name: license-bond-finder
+app_user: bonds
+app_port: 3000
+db_name: bonds
+db_user: bonds
+db_password: "{{ vault_db_password }}"
+admin_password: "{{ vault_admin_password }}"
+session_secret: "{{ vault_session_secret }}"

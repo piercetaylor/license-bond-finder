@@ -1,0 +1,4 @@
+admin_cidr         = "203.0.113.7/32"
+ssh_public_key     = "ssh-ed25519 AAAA... you@laptop"
+cloudflare_zone_id = "0123456789abcdef0123456789abcdef"
+hostname           = "bonds.example.com"
