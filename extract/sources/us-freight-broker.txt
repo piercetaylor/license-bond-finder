@@ -1,0 +1,13 @@
+url: https://www.ecfr.gov/current/title-49/subtitle-B/chapter-III/subchapter-B/part-387/subpart-C/section-387.307
+title: 49 CFR 387.307, property broker surety bond or trust fund
+retrieved: 2026-12-07
+scope: excerpt: heading, effective note, paragraphs (a) and (b)
+sha256: b724fe8585cadb82e298453ec10d2f4048f821e1d7012b0f2c5657f87a716a45
+---
+§ 387.307 Property broker surety bond or trust fund.
+
+This section is effective January 16, 2026.
+
+(a) Security. A broker must have a surety bond or trust fund of $75,000 in effect. FMCSA will not register a broker until a surety bond or trust fund for the full limits of liability prescribed herein is in effect. The broker registration shall remain in effect only as long as a surety bond or trust fund remains in effect and shall ensure the financial responsibility of the broker. Evidence of a surety bond must be filed using FMCSA's prescribed Form BMC-84. Evidence of a trust fund with a financial institution must be filed using FMCSA's prescribed Form BMC-85. The surety bond or the trust fund shall ensure the financial responsibility of the broker by providing for payments to shippers or motor carriers if the broker fails to carry out its contracts, agreements, or arrangements for the supplying of transportation by authorized motor carriers.
+
+(b) Acceptable assets. Trust funds under this section must contain assets aggregating to $75,000 that can be liquidated to cash within 7 calendar days. Acceptable assets included in any trust fund filed under this section are limited to cash, irrevocable letters of credit issued by a federally insured depository institution, and Treasury bonds.

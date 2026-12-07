@@ -1,0 +1,17 @@
+url: https://revisor.mo.gov/main/OneSection.aspx?section=486.615
+title: RSMo 486.615, notary commission bond
+retrieved: 2026-12-07
+scope: full section
+sha256: dbd862180b0f22ac1f0da96f6822a7ad857071f77069d2b59e1f6555e6591036
+---
+486.615. Commission effective, when, bond amount — surety duties — suspension of commission, when. — 1. A notary commission shall not become effective until an oath of office and a ten thousand dollar bond have been presented to the county clerk of the county in which a person has been commissioned. The bond shall be executed by a licensed Missouri surety, for a term of four years commencing on the commission's issue date and terminating on its expiration date, with payment of bond funds to any person conditioned upon the notary's official misconduct.
+
+2. The surety for a notary bond shall report all claims against the bond to the secretary.
+
+3. If a notary bond has been exhausted by claims paid out by the surety, the secretary shall suspend the notary's commission until:
+
+(1) A new bond is obtained by the notary; and
+
+(2) The notary's fitness to serve the remainder of the commission term is determined by the secretary.
+
+(L. 2020 H.B. 1655)
