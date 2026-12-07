@@ -15,8 +15,8 @@ flowchart LR
   cli -->|structured output| claude[Claude API]
   claude --> cli
   cli -->|grounding check| db[(Postgres)]
-  db -->|extracted / rejected| review[/admin/review/]
-  review -->|approved| db
+  db -->|auto-approved / rejected| review[/admin/review/]
+  review -->|confirm or take down| db
   db --> app[SvelteKit pages + /api/bonds]
   app --> widget[React embed widget]
 ```
@@ -24,10 +24,10 @@ flowchart LR
 1. A government page (statute, agency page, federal rule) is saved as text with its URL, retrieval date, and hash. No surety company sites.
 2. The extraction CLI sends one source to Claude and gets JSON back that must match a Zod schema shared with the app.
 3. A deterministic grounding check rejects any record whose quote is not in the source word for word, or whose amount does not match the quoted text. See [extract/README.md](extract/README.md).
-4. Records land as `extracted` or `rejected`. Nothing is public until a person approves it. Every review action is written to an append-only `review_event` table.
+4. Records that pass the check are published at once under a name unique in their state; the rest land as `rejected`. A person can confirm, fix, or take down any record at `/admin/review` ([ADR-0003](docs/adr/0003-auto-approve.md)). Every action, automatic or not, is written to an append-only `review_event` table.
 5. The app serves approved records as pages, a JSON API with CORS, and an embeddable widget.
 
-The model never writes to the public view, and a bond amount never appears without the source sentence it came from.
+A bond amount never appears without the source sentence it came from.
 
 | | |
 | --- | --- |

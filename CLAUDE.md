@@ -15,7 +15,7 @@
 
 - Sources are government pages only: statutes, agency licensing pages, federal regulations. Never a surety company site.
 - Never write a bond amount that is not in a saved source. If the source does not say, the field is null.
-- The model never writes to the public view. Records land as `extracted`; a person approves them.
+- Only records that pass the grounding check are published, as `approved` by `auto`; a person can confirm or reject them later (ADR-0003). Never publish a record that fails the check.
 - `review_event` is append-only. Write one row per review action.
 - No premiums or pricing anywhere in the app.
 

@@ -23,7 +23,10 @@
 </p>
 
 {#if data.states.length === 0}
-	<p>No bonds are published yet. Records appear here after they are reviewed and approved.</p>
+	<p>
+		No bonds are published yet. Records appear here once extraction checks them against the statute
+		text.
+	</p>
 {:else}
 	<StateMap shapes={data.shapes} covered={data.states} />
 	<form method="GET" action="/" class="search" role="search">

@@ -1,7 +1,7 @@
-import { and, asc, desc, eq, isNull, sql } from 'drizzle-orm';
+import { and, asc, desc, eq, isNull, ne, or, sql } from 'drizzle-orm';
 import type { PostgresJsDatabase } from 'drizzle-orm/postgres-js';
 import { checkGrounding } from '../grounding';
-import { slugify, type ExtractedBond } from '../schema';
+import { AUTO_REVIEWER, slugify, type ExtractedBond } from '../schema';
 import { bondRequirement, reviewEvent, sourceDocument } from './db/schema';
 
 type Db = PostgresJsDatabase<Record<string, unknown>>;
@@ -21,7 +21,10 @@ const EDITABLE = [
 const show = (v: unknown) =>
 	v === null || v === undefined ? null : Array.isArray(v) ? v.join(', ') : String(v);
 
-/** Records waiting for review, oldest first. Grounding rejects follow, for a second look. */
+/**
+ * Records waiting for a person, oldest first: auto-published records to confirm,
+ * then records still unreviewed, then grounding rejects for a second look.
+ */
 export async function queue(db: Db) {
 	return db
 		.select({
@@ -31,12 +34,13 @@ export async function queue(db: Db) {
 			status: bondRequirement.status,
 			rejectReason: bondRequirement.rejectReason,
 			model: bondRequirement.model,
+			reviewedBy: bondRequirement.reviewedBy,
 			sourceKey: sourceDocument.key
 		})
 		.from(bondRequirement)
 		.innerJoin(sourceDocument, eq(bondRequirement.sourceId, sourceDocument.id))
-		.where(isNull(bondRequirement.reviewedAt))
-		.orderBy(sql`${bondRequirement.status} <> 'extracted'`, asc(bondRequirement.id));
+		.where(or(isNull(bondRequirement.reviewedAt), eq(bondRequirement.reviewedBy, AUTO_REVIEWER)))
+		.orderBy(sql`${bondRequirement.status} = 'rejected'`, asc(bondRequirement.id));
 }
 
 export async function getForReview(db: Db, id: number) {
@@ -57,7 +61,8 @@ export async function getForReview(db: Db, id: number) {
 export type ReviewResult = { ok: true } | { ok: false; message: string };
 
 /**
- * Apply a reviewer decision. Edits are logged field by field. Approval re-runs
+ * Apply a reviewer decision. Edits are logged field by field. Rejecting an
+ * auto-published record takes it off the public site. Approval re-runs
  * the grounding check on the edited record and refuses if it fails.
  */
 export async function decide(
@@ -76,7 +81,10 @@ export async function decide(
 			.where(eq(bondRequirement.id, id))
 			.for('update');
 		if (!row) return { ok: false, message: 'Record not found.' };
-		if (row.bond.reviewedAt) return { ok: false, message: 'Record was already reviewed.' };
+		// Auto-published records stay open until a person confirms or rejects them.
+		if (row.bond.reviewedAt && row.bond.reviewedBy !== AUTO_REVIEWER) {
+			return { ok: false, message: 'Record was already reviewed.' };
+		}
 
 		// Validate everything before writing, so a refused action leaves no trace.
 		if (action === 'reject' && !reason?.trim()) {
@@ -95,7 +103,8 @@ export async function decide(
 					and(
 						eq(bondRequirement.state, row.bond.state),
 						eq(bondRequirement.slug, slug),
-						eq(bondRequirement.status, 'approved')
+						eq(bondRequirement.status, 'approved'),
+						ne(bondRequirement.id, id)
 					)
 				);
 			if (clash) {

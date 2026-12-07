@@ -45,7 +45,7 @@ Rule 3 parses "$75,000" and "fifty thousand dollars" alike, so a model that misr
 
 Obligee, agency, and citation are not rejected on a mismatch. The review screen shows a warning instead.
 
-Records that pass are stored as `extracted`. Nothing is public until a person approves it in `/admin/review`.
+Records that pass are published at once (`approved`, reviewed by `auto`) under a name unique in their state; a clash adds the citation, then a number. They stay listed in `/admin/review` so a person can confirm or take them down. A rerun skips records already published from the same source. See [ADR-0003](../docs/adr/0003-auto-approve.md).
 
 ## Eval
 

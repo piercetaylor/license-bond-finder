@@ -1,12 +1,14 @@
 <script lang="ts">
 	import { resolve } from '$app/paths';
 	import { locate } from '$lib/highlight';
+	import { AUTO_REVIEWER } from '$lib/schema';
 	import type { PageProps } from './$types';
 
 	let { data, form }: PageProps = $props();
 	const b = $derived(data.bond);
 	const parts = $derived(locate(data.source.body, b.evidenceQuote));
-	const reviewed = $derived(b.reviewedAt !== null);
+	const auto = $derived(b.reviewedBy === AUTO_REVIEWER);
+	const reviewed = $derived(b.reviewedAt !== null && !auto);
 </script>
 
 <svelte:head>
@@ -19,6 +21,12 @@
 	{b.state} · status <strong>{b.status}</strong> · model {b.model}
 	{#if b.rejectReason}· {b.rejectReason}{/if}
 </p>
+{#if auto}
+	<p role="status">
+		Published automatically after passing the grounding check. Approve to confirm it, or reject to
+		take it off the site.
+	</p>
+{/if}
 
 {#if data.grounding.ok}
 	{#if data.grounding.warnings.length}
