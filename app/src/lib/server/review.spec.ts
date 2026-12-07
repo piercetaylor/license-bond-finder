@@ -24,7 +24,7 @@ const bond: ExtractedBond = {
 	evidenceQuote: 'The bond shall be in the amount of ten thousand dollars.'
 };
 
-/** Insert a draft, run `fn` with its id, then delete everything it created. */
+/** Insert a draft under fake state XX, run `fn`, then delete everything it created. bonds.spec.ts uses ZZ and YY, and the files run in parallel. */
 async function withDraft(fn: (id: number) => Promise<void>) {
 	const key = `review-test-${Math.random().toString(36).slice(2)}`;
 	const [src] = await db
@@ -40,7 +40,7 @@ async function withDraft(fn: (id: number) => Promise<void>) {
 		.returning();
 	const [row] = await db
 		.insert(schema.bondRequirement)
-		.values({ ...bond, state: 'ZZ', slug: key, sourceId: src!.id, model: 'test' })
+		.values({ ...bond, state: 'XX', slug: key, sourceId: src!.id, model: 'test' })
 		.returning();
 	try {
 		await fn(row!.id);
