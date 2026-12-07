@@ -45,10 +45,20 @@ A second `ansible-playbook site.yml` run should report `changed=0`.
 
 Push a `v*` tag. `deploy.yml` builds the release, runs the `app` role, and checks `/api/bonds?state=MO` over HTTPS.
 
-GitHub `production` environment needs:
+To configure the whole host from GitHub instead of a laptop (first deploy, or after changing a role), run **Deploy** from the Actions tab with **full** checked.
 
-- Secrets: `DEPLOY_SSH_KEY`, `DEPLOY_HOST`, `DB_PASSWORD`, `ADMIN_PASSWORD`, `SESSION_SECRET`, `AWS_DEPLOY_ROLE_ARN` (Terraform output `deploy_role_arn`)
-- Variables: `APP_HOSTNAME`, `AWS_REGION`, `SECURITY_GROUP_ID` (Terraform output `security_group_id`)
+## Extraction from GitHub
+
+Run **Extract** from the Actions tab. It runs the extraction CLI on the chosen sources and model, writes results to the production database as `extracted` through an SSH tunnel, and uploads the raw responses as an artifact. Approve records at `/admin/review`. Check **dry_run** to print results without writing.
+
+## GitHub settings
+
+The `production` environment needs:
+
+- Secrets: `DEPLOY_SSH_KEY`, `DEPLOY_HOST`, `DB_PASSWORD`, `ADMIN_PASSWORD`, `SESSION_SECRET`, `AWS_DEPLOY_ROLE_ARN` (Terraform output `deploy_role_arn`), `ANTHROPIC_API_KEY`
+- Variables: `APP_HOSTNAME`, `AWS_REGION`, `SECURITY_GROUP_ID` (output `security_group_id`), `BACKUP_BUCKET` (output `backup_bucket`)
+
+`DB_PASSWORD`, `ADMIN_PASSWORD`, and `SESSION_SECRET` must match `vault.yml` if you also run Ansible locally. Use a dedicated key for `DEPLOY_SSH_KEY`, not a personal one. Generate it with `ssh-keygen -t ed25519 -f ~/.ssh/lbf-deploy -C lbf-deploy -N ""`, put the private key in the secret, and put the `.pub` line in `common_deploy_public_key` in `group_vars/app/vars.yml`. The next full Ansible run authorizes it.
 
 ## SSH access
 
