@@ -1,0 +1,8 @@
+package-lock.json
+node_modules/
+.svelte-kit/
+build/
+dist/
+app/drizzle/meta/
+extract/sources/
+*.md
