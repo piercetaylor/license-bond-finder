@@ -2,7 +2,7 @@ import { and, eq, inArray, isNull } from 'drizzle-orm';
 import type { PostgresJsDatabase } from 'drizzle-orm/postgres-js';
 import { jurisdiction, slugify, type ExtractedBond } from '../../app/src/lib/schema';
 import { bondRequirement, sourceDocument } from '../../app/src/lib/server/db/schema';
-import { checkGrounding } from './grounding';
+import { checkGrounding } from '../../app/src/lib/grounding';
 import type { Source } from './source';
 
 export type Outcome = { bondName: string; status: 'extracted' | 'rejected'; detail: string };

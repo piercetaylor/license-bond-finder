@@ -1,7 +1,7 @@
 import Anthropic from '@anthropic-ai/sdk';
 import { drizzle } from 'drizzle-orm/postgres-js';
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
-import { dirname, join } from 'node:path';
+import { dirname, join, resolve } from 'node:path';
 import { parseArgs } from 'node:util';
 import postgres from 'postgres';
 import { DEFAULT_MODEL, extract, validate } from './claude';
@@ -40,7 +40,8 @@ async function main() {
 	let failed = false;
 	try {
 		for (const path of values.source) {
-			const source = await loadSource(path);
+			// npm -w runs in extract/; resolve paths from where the command was typed.
+			const source = await loadSource(resolve(process.env.INIT_CWD ?? process.cwd(), path));
 			const recording = join(RECORDINGS, model, `${source.key}.json`);
 
 			let raw: unknown[];

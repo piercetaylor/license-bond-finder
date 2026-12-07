@@ -1,7 +1,7 @@
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import type { ExtractedBond } from '../../app/src/lib/schema';
-import { checkGrounding } from '../src/grounding';
+import { checkGrounding } from '../../app/src/lib/grounding';
 import { loadSource } from '../src/source';
 
 const notary = await loadSource(join(import.meta.dirname, '..', 'sources', 'mo-notary-public.txt'));
