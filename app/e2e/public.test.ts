@@ -28,7 +28,9 @@ test('map links covered states only', async ({ page }) => {
 	await page.goto('/');
 	const map = page.getByRole('navigation', { name: 'Bonds by state' });
 	await expect(map.getByRole('link')).toHaveCount(1);
-	await map.getByRole('link', { name: /Missouri/ }).click();
+	await expect(map.locator('svg path')).toHaveCount(51);
+	await expect(map.locator('svg a path')).toHaveCount(1);
+	await map.getByRole('link', { name: 'Missouri' }).click();
 	await expect(page.getByRole('heading', { level: 1 })).toHaveText(
 		'Missouri license and permit bonds'
 	);
@@ -50,8 +52,8 @@ test('keyboard only: search and open a result', async ({ page }) => {
 	await page.keyboard.press('Tab'); // skip link
 	await expect(page.getByRole('link', { name: 'Skip to content' })).toBeFocused();
 	await page.keyboard.press('Tab'); // brand
-	await page.keyboard.press('Tab'); // Missouri on the map (the only covered state)
-	await expect(page.getByRole('link', { name: /^MO \(Missouri, \d+ bonds?\)$/ })).toBeFocused();
+	await page.keyboard.press('Tab'); // Missouri in the covered-states list under the map
+	await expect(page.getByRole('link', { name: 'Missouri' })).toBeFocused();
 	await page.keyboard.press('Tab'); // state select
 	await expect(page.getByLabel('State', { exact: true })).toBeFocused();
 	await page.keyboard.press('Tab');

@@ -25,7 +25,7 @@
 {#if data.states.length === 0}
 	<p>No bonds are published yet. Records appear here after they are reviewed and approved.</p>
 {:else}
-	<StateMap covered={data.states} />
+	<StateMap shapes={data.shapes} covered={data.states} />
 	<form method="GET" action="/" class="search" role="search">
 		<div>
 			<label for="state">State</label>
