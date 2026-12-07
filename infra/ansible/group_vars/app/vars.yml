@@ -6,3 +6,5 @@ db_user: bonds
 db_password: "{{ vault_db_password }}"
 admin_password: "{{ vault_admin_password }}"
 session_secret: "{{ vault_session_secret }}"
+# Public half of DEPLOY_SSH_KEY. Safe to commit.
+common_deploy_public_key: "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIFv6vF9OK0MI7AAgp3n550IalPkxBG8zQx9iPXh+/7pT lbf-deploy"

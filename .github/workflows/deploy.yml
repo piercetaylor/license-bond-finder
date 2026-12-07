@@ -4,6 +4,11 @@ on:
   push:
     tags: ['v*']
   workflow_dispatch:
+    inputs:
+      full:
+        description: Configure the whole host (first deploy, or after changing a role)
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -39,12 +44,20 @@ jobs:
           DEPLOY_SSH_KEY: ${{ secrets.DEPLOY_SSH_KEY }}
           DEPLOY_HOST: ${{ secrets.DEPLOY_HOST }}
           APP_HOSTNAME: ${{ vars.APP_HOSTNAME }}
+          BACKUP_BUCKET: ${{ vars.BACKUP_BUCKET }}
+          AWS_REGION: ${{ vars.AWS_REGION }}
         run: |
           install -m 700 -d ~/.ssh
           printf '%s\n' "$DEPLOY_SSH_KEY" > ~/.ssh/id_ed25519
           chmod 600 ~/.ssh/id_ed25519
-          printf '[app]\n%s ansible_user=ubuntu\n[app:vars]\napp_hostname=%s\n' \
-            "$DEPLOY_HOST" "$APP_HOSTNAME" > infra/ansible/inventory/production.ini
+          cat > infra/ansible/inventory/production.ini <<EOF
+          [app]
+          $DEPLOY_HOST ansible_user=ubuntu
+          [app:vars]
+          app_hostname=$APP_HOSTNAME
+          backup_bucket=$BACKUP_BUCKET
+          aws_region=$AWS_REGION
+          EOF
 
       # SSH is closed to everyone but the admin IP. Open it to this runner for the job only.
       - uses: aws-actions/configure-aws-credentials@v6
@@ -61,14 +74,15 @@ jobs:
           aws ec2 authorize-security-group-ingress --group-id "$SG" \
             --ip-permissions "IpProtocol=tcp,FromPort=22,ToPort=22,IpRanges=[{CidrIp=$ip/32,Description=deploy-run-${{ github.run_id }}}]"
 
-      - name: Run the app role
+      - name: Run Ansible
         working-directory: infra/ansible
         env:
           VAULT_DB_PASSWORD: ${{ secrets.DB_PASSWORD }}
           VAULT_ADMIN_PASSWORD: ${{ secrets.ADMIN_PASSWORD }}
           VAULT_SESSION_SECRET: ${{ secrets.SESSION_SECRET }}
+          TAGS: ${{ inputs.full && 'all' || 'app' }}
         run: |
-          ansible-playbook site.yml --tags app \
+          ansible-playbook site.yml --tags "$TAGS" \
             -e vault_db_password="$VAULT_DB_PASSWORD" \
             -e vault_admin_password="$VAULT_ADMIN_PASSWORD" \
             -e vault_session_secret="$VAULT_SESSION_SECRET"

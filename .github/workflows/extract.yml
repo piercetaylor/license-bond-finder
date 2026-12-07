@@ -1,0 +1,105 @@
+name: Extract
+
+# Run the Claude extraction against saved sources and store results in the production
+# database as `extracted`, for review at /admin/review. Nothing is published until approved.
+
+on:
+  workflow_dispatch:
+    inputs:
+      sources:
+        description: Source files, space-separated globs
+        default: extract/sources/*.txt
+      model:
+        description: Claude model
+        default: claude-haiku-5-5
+      dry_run:
+        description: Print results only; do not write to the database
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+  id-token: write # AWS OIDC
+
+concurrency:
+  group: extract
+  cancel-in-progress: false
+
+jobs:
+  extract:
+    runs-on: ubuntu-24.04
+    environment: production
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+
+      - name: SSH key
+        if: ${{ !inputs.dry_run }}
+        env:
+          DEPLOY_SSH_KEY: ${{ secrets.DEPLOY_SSH_KEY }}
+        run: |
+          install -m 700 -d ~/.ssh
+          printf '%s\n' "$DEPLOY_SSH_KEY" > ~/.ssh/id_ed25519
+          chmod 600 ~/.ssh/id_ed25519
+
+      - uses: aws-actions/configure-aws-credentials@v6
+        if: ${{ !inputs.dry_run }}
+        with:
+          role-to-assume: ${{ secrets.AWS_DEPLOY_ROLE_ARN }}
+          aws-region: ${{ vars.AWS_REGION }}
+
+      - name: Allow this runner through the security group
+        if: ${{ !inputs.dry_run }}
+        env:
+          SG: ${{ vars.SECURITY_GROUP_ID }}
+        run: |
+          ip=$(curl -fsS https://checkip.amazonaws.com)
+          echo "RUNNER_CIDR=$ip/32" >> "$GITHUB_ENV"
+          aws ec2 authorize-security-group-ingress --group-id "$SG" \
+            --ip-permissions "IpProtocol=tcp,FromPort=22,ToPort=22,IpRanges=[{CidrIp=$ip/32,Description=extract-run-${{ github.run_id }}}]"
+
+      # Postgres listens on the host's loopback only; reach it through an SSH tunnel.
+      - name: Tunnel to the database
+        if: ${{ !inputs.dry_run }}
+        env:
+          DEPLOY_HOST: ${{ secrets.DEPLOY_HOST }}
+          DB_PASSWORD: ${{ secrets.DB_PASSWORD }}
+        run: |
+          ssh -o StrictHostKeyChecking=accept-new -o ExitOnForwardFailure=yes \
+            -fN -L 15432:127.0.0.1:5432 "ubuntu@$DEPLOY_HOST"
+          pw=$(python3 -c 'import os, urllib.parse; print(urllib.parse.quote(os.environ["DB_PASSWORD"], safe=""))')
+          echo "::add-mask::$pw"
+          echo "DATABASE_URL=postgres://bonds:$pw@127.0.0.1:15432/bonds" >> "$GITHUB_ENV"
+
+      - name: Extract
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          SOURCES: ${{ inputs.sources }}
+          MODEL: ${{ inputs.model }}
+          DRY_RUN: ${{ inputs.dry_run }}
+        run: |
+          args=()
+          for f in $SOURCES; do args+=(--source "$f"); done
+          if [ "$DRY_RUN" = true ]; then args+=(--dry-run); fi
+          npm run extract -- --model "$MODEL" "${args[@]}"
+
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: recordings-${{ inputs.model }}
+          path: extract/recordings
+          if-no-files-found: ignore
+          retention-days: 30
+
+      - name: Remove the runner rule
+        if: always() && env.RUNNER_CIDR != ''
+        env:
+          SG: ${{ vars.SECURITY_GROUP_ID }}
+        run: |
+          aws ec2 revoke-security-group-ingress --group-id "$SG" \
+            --protocol tcp --port 22 --cidr "$RUNNER_CIDR"

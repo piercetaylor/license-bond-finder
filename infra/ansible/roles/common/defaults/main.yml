@@ -6,3 +6,5 @@ common_packages:
   - python3-psycopg2
   - ufw
   - unattended-upgrades
+# Public key GitHub Actions uses to reach the host. Empty: only the Terraform key pair works.
+common_deploy_public_key: ""
