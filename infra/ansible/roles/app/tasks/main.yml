@@ -1,3 +1,11 @@
+- name: Check admin settings
+  ansible.builtin.assert:
+    that:
+      - admin_password | length > 0
+      - session_secret | length >= 32
+    fail_msg: admin_password must be set and session_secret must be at least 32 characters; the app disables /admin otherwise.
+    quiet: true
+
 - name: Create app system user
   ansible.builtin.user:
     name: "{{ app_user }}"
@@ -62,7 +70,6 @@
     DATABASE_URL: postgres://{{ db_user }}:{{ db_password | urlencode }}@127.0.0.1:5432/{{ db_name }}
   register: app_migrate
   changed_when: "'applied' in app_migrate.stdout"
-  no_log: true
 
 - name: Point current at this release
   ansible.builtin.file:
