@@ -11,18 +11,27 @@ npm run extract -- --source extract/sources/mo-notary-public.txt --replay    # n
 
 Each live call saves the raw response to `recordings/<model>/<source>.json`. `--replay` reads it back, so the grounding check and the eval can be rerun for free.
 
-## Finding Missouri sources
+## Finding state sources
 
-`npm run capture` scans every chapter on revisor.mo.gov (one request a second, about 20 minutes), fetches sections whose caption mentions a bond or surety, and saves those that tie a bond to a licence, permit, registration, or surety as `sources/mo-rsmo-<section>.txt`.
+`npm run capture -- --state <code>` reads a state's statutes site, one request a second, finds sections that tie a bond to a licence, permit, registration, or surety, and saves each as `sources/<prefix>-<section>.txt`.
+
+| State | Site | How sections are found | Full scan |
+| --- | --- | --- | --- |
+| `mo` | revisor.mo.gov | Chapter pages list captions; fetch sections whose caption says bond or surety | ~20 min |
+| `wa` | app.leg.wa.gov | Each chapter's full-text page; every section that mentions a bond | ~1 h |
+| `fl` | leg.state.fl.us | Each chapter's full-text page; every section that mentions a bond | ~15 min |
 
 ```sh
-npm run capture -- --chapter 486            # one chapter
-npm run capture -- --section 301.560        # a section whose caption does not say "bond"
+npm run capture -- --state mo --chapter 486          # one chapter
+npm run capture -- --state mo --section 301.560      # a section the scan would miss
+npm run capture -- --state wa --state fl             # two whole states
 ```
 
-Saved full sections are rewritten only if the page text changed. Hand-saved excerpts are never rewritten; the run lists any whose text is no longer on the page. Captions on chapter pages are shortened, so a section can be missed; add it with `--section` or by hand.
+Saved full sections are rewritten only if the page text changed. Hand-saved excerpts are never rewritten; the run lists any whose text is no longer on the page. The text filter errs toward keeping: the model returns nothing for a section with no licence bond, and a person reviews every record.
 
-The **Sources** workflow runs this every Monday (or from the Actions tab) and opens a pull request with the changes. Merging it runs **Extract** on the added and changed files.
+Each state is one adapter in `src/states/` (about 60 lines): list chapters, read a chapter's sections, map a section to its URL. Add a state by writing one and registering it in `src/capture.ts`.
+
+The **Sources** workflow runs every Monday (or from the Actions tab) and opens a pull request with the changes. Merging it runs **Extract** on the added and changed files.
 
 ## Grounding check
 

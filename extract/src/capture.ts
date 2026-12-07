@@ -3,36 +3,36 @@ import { readdir, readFile, writeFile } from 'node:fs/promises';
 import { join, resolve } from 'node:path';
 import { parseArgs } from 'node:util';
 import { parseSource } from './source';
-import {
-	REVISOR,
-	chapterUrl,
-	parseChapter,
-	parseChapterList,
-	parseSection,
-	sectionUrl
-} from './revisor';
+import { fl } from './states/fl';
+import { mo } from './states/mo';
+import type { Adapter, Fetch, Section } from './states/types';
+import { wa } from './states/wa';
+
+export type { Fetch } from './states/types';
 
 /**
- * Find Missouri statutes that require a bond and save them as source files.
+ * Find state statutes that require a bond and save them as source files.
  *
- * 1. List every chapter on revisor.mo.gov (or the chapters given).
- * 2. Keep sections whose caption mentions a bond or surety, plus any given with --section.
- * 3. Fetch each one and keep it if the text ties a bond to a licence, permit, or registration.
- * 4. Write extract/sources/mo-rsmo-<section>.txt. Existing files are updated only when the
+ * 1. List every chapter on the state's statutes site (or the chapters given).
+ * 2. Collect sections that may hold a bond (each state's adapter decides how cheaply).
+ * 3. Keep a section if its text ties a bond to a licence, permit, registration, or surety.
+ * 4. Write extract/sources/<prefix>-<section>.txt. Existing files are updated only when the
  *    page text changed. Hand-saved excerpts are never rewritten; they are checked instead.
  */
 
-const USAGE = `Usage: npm run capture -- [options]
+export const ADAPTERS: Record<string, Adapter> = { mo, wa, fl };
+
+const USAGE = `Usage: npm run capture -- --state <code> [options]
 
 Options:
-  --chapter <n>    Scan only this chapter (repeatable). Default: every chapter.
-  --section <s>    Also fetch this section, whatever its caption says (repeatable).
+  --state <code>   State to scan (repeatable): ${Object.keys(ADAPTERS).join(', ')}.
+  --chapter <n>    Scan only this chapter (repeatable; needs one --state). Default: every chapter.
+  --section <s>    Also fetch this section (repeatable; needs one --state).
   --report <file>  Write a Markdown summary here.
   --delay <ms>     Pause between requests (default 1000).`;
 
 const SOURCES = join(import.meta.dirname, '..', 'sources');
 
-export const CAPTION = /\bbond|\bsurety/i;
 const LICENSING = /\blicen[cs]|\bpermit\b|\bregist(er|ration)|\bcertificat/i;
 const PUBLIC_FINANCE = /\b(revenue|obligation|refunding|improvement) bonds\b/i;
 
@@ -47,8 +47,6 @@ export function isLicenseBond(body: string): boolean {
 	if (!surety && !LICENSING.test(body)) return false;
 	return surety || !PUBLIC_FINANCE.test(body);
 }
-
-export type Fetch = (url: string) => Promise<string>;
 
 export type Report = {
 	added: string[];
@@ -80,6 +78,7 @@ async function existingSources(dir: string): Promise<Map<string, Existing>> {
 }
 
 export async function capture(opts: {
+	adapter: Adapter;
 	fetchText: Fetch;
 	dir: string;
 	today: string;
@@ -87,6 +86,7 @@ export async function capture(opts: {
 	sections?: string[];
 	log?: (msg: string) => void;
 }): Promise<Report> {
+	const { adapter: a, fetchText, dir, today } = opts;
 	const log = opts.log ?? (() => {});
 	const report: Report = {
 		added: [],
@@ -96,77 +96,79 @@ export async function capture(opts: {
 		skipped: 0,
 		failed: []
 	};
+	const existing = await existingSources(dir);
 
-	const chapters = opts.chapters?.length
-		? opts.chapters
-		: parseChapterList(await opts.fetchText(`${REVISOR}/main/Home.aspx`));
-	if (chapters.length === 0) throw new Error('no chapters found on the home page');
-
-	// Re-check every saved revisor source too, so changed text is caught.
-	const existing = await existingSources(opts.dir);
-	const candidates = new Map<string, string>();
-	for (const url of existing.keys()) {
-		const m = /^https:\/\/revisor\.mo\.gov\/main\/OneSection\.aspx\?section=(.+)$/.exec(url);
-		if (m) candidates.set(m[1]!, '');
-	}
-	for (const s of opts.sections ?? []) candidates.set(s, '');
-	for (const chapter of chapters) {
-		try {
-			for (const row of parseChapter(await opts.fetchText(chapterUrl(chapter)))) {
-				if (CAPTION.test(row.caption)) candidates.set(row.section, row.caption);
-			}
-		} catch (e) {
-			report.failed.push(`chapter ${chapter}: ${(e as Error).message}`);
-		}
-	}
-	log(`${chapters.length} chapters, ${candidates.size} candidate sections`);
-
-	for (const section of candidates.keys()) {
-		const url = sectionUrl(section);
-		let parsed: { caption: string; body: string };
-		try {
-			parsed = parseSection(await opts.fetchText(url));
-		} catch (e) {
-			report.failed.push(`${section}: ${(e as Error).message}`);
-			continue;
-		}
-		const { caption, body } = parsed;
+	async function handle({ section, caption, body }: Section) {
+		const url = a.sectionUrl(section);
 		const prior = existing.get(url);
-
 		if (prior && prior.scope !== 'full section') {
 			const page = norm(body);
 			const ok = prior.body.split('\n\n').every((p) => page.includes(norm(p)));
-			if (!ok) report.staleExcerpts.push(prior.file);
-			else report.unchanged.push(prior.file);
-			continue;
+			(ok ? report.unchanged : report.staleExcerpts).push(prior.file);
+			return;
 		}
 		if (prior) {
 			if (prior.body === body) {
 				report.unchanged.push(prior.file);
 			} else {
-				await writeFile(join(opts.dir, prior.file), sourceFile(url, prior.title, opts.today, body));
+				await writeFile(join(dir, prior.file), sourceFile(url, prior.title, today, body));
 				report.updated.push(prior.file);
 			}
-			continue;
+			return;
 		}
 		if (!isLicenseBond(body)) {
 			report.skipped++;
-			continue;
+			return;
 		}
-		const file = `mo-rsmo-${section}.txt`;
-		const title = `RSMo ${section}, ${caption.replace(/\.$/, '') || 'bond requirement'}`;
-		await writeFile(join(opts.dir, file), sourceFile(url, title, opts.today, body));
+		const file = `${a.prefix}-${section}.txt`;
+		const title = `${a.cite} ${section}, ${caption.replace(/\.$/, '') || 'bond requirement'}`;
+		await writeFile(join(dir, file), sourceFile(url, title, today, body));
 		report.added.push(file);
 		log(`added ${file}`);
+	}
+
+	const chapters = opts.chapters?.length ? opts.chapters : await a.chapters(fetchText);
+	if (chapters.length === 0) throw new Error(`${a.state}: no chapters found`);
+	log(`${a.state}: ${chapters.length} chapters`);
+
+	const seen = new Set<string>();
+	for (const chapter of chapters) {
+		let found;
+		try {
+			found = await a.scanChapter(fetchText, chapter);
+		} catch (e) {
+			report.failed.push(`chapter ${chapter}: ${(e as Error).message}`);
+			continue;
+		}
+		for (const s of found) {
+			seen.add(s.section);
+			if ('error' in s) report.failed.push(`${s.section}: ${s.error}`);
+			else await handle(s);
+		}
+	}
+
+	// Saved sources from this site and --section: re-check any the scan did not reach.
+	const extra = new Set(opts.sections ?? []);
+	for (const url of existing.keys()) {
+		const s = a.sectionOf(url);
+		if (s) extra.add(s);
+	}
+	for (const section of extra) {
+		if (seen.has(section)) continue;
+		try {
+			await handle(await a.fetchSection(fetchText, section));
+		} catch (e) {
+			report.failed.push(`${section}: ${(e as Error).message}`);
+		}
 	}
 	return report;
 }
 
-export function summary(r: Report): string {
+export function summary(state: string, r: Report): string {
 	const list = (xs: string[]) => xs.map((x) => `- ${x}`).join('\n');
 	const parts = [
-		`Added ${r.added.length}, updated ${r.updated.length}, unchanged ${r.unchanged.length}, ` +
-			`skipped ${r.skipped} (no licence bond in the text).`
+		`## ${state.toUpperCase()}\n\nAdded ${r.added.length}, updated ${r.updated.length}, ` +
+			`unchanged ${r.unchanged.length}, skipped ${r.skipped} (no licence bond in the text).`
 	];
 	if (r.added.length) parts.push(`### Added\n\n${list(r.added)}`);
 	if (r.updated.length) parts.push(`### Updated (page text changed)\n\n${list(r.updated)}`);
@@ -186,7 +188,7 @@ function politeFetch(delay: number): Fetch {
 			try {
 				const res = await fetch(url, {
 					headers: { 'user-agent': 'license-bond-finder source capture' },
-					signal: AbortSignal.timeout(30_000)
+					signal: AbortSignal.timeout(60_000)
 				});
 				if (res.ok) return await res.text();
 				if (res.status < 500 || attempt === 3) throw new Error(`HTTP ${res.status}`);
@@ -200,6 +202,7 @@ function politeFetch(delay: number): Fetch {
 export async function main() {
 	const { values } = parseArgs({
 		options: {
+			state: { type: 'string', multiple: true },
 			chapter: { type: 'string', multiple: true },
 			section: { type: 'string', multiple: true },
 			report: { type: 'string' },
@@ -207,24 +210,39 @@ export async function main() {
 			help: { type: 'boolean', default: false }
 		}
 	});
-	if (values.help) {
+	if (values.help || !values.state?.length) {
 		console.log(USAGE);
-		return;
+		process.exit(values.help ? 0 : 1);
+	}
+	const adapters = values.state.map((s) => {
+		const a = ADAPTERS[s.toLowerCase()];
+		if (!a) throw new Error(`no adapter for state ${s}`);
+		return a;
+	});
+	if (adapters.length > 1 && (values.chapter?.length || values.section?.length)) {
+		throw new Error('--chapter and --section need exactly one --state');
 	}
 	const delay = Number(values.delay);
 	if (!Number.isInteger(delay) || delay < 250) throw new Error('--delay must be an integer >= 250');
 
-	const report = await capture({
-		fetchText: politeFetch(delay),
-		dir: SOURCES,
-		today: new Date().toISOString().slice(0, 10),
-		chapters: values.chapter,
-		sections: values.section,
-		log: console.log
-	});
-	const text = summary(report);
-	console.log(text);
-	if (values.report) {
-		await writeFile(resolve(process.env.INIT_CWD ?? process.cwd(), values.report), text);
+	const fetchText = politeFetch(delay);
+	const today = new Date().toISOString().slice(0, 10);
+	let text = '';
+	for (const adapter of adapters) {
+		const report = await capture({
+			adapter,
+			fetchText,
+			dir: SOURCES,
+			today,
+			chapters: values.chapter,
+			sections: values.section,
+			log: console.log
+		});
+		text += summary(adapter.state, report) + '\n';
+		// Write after each state so a later failure keeps earlier results.
+		if (values.report) {
+			await writeFile(resolve(process.env.INIT_CWD ?? process.cwd(), values.report), text);
+		}
 	}
+	console.log(text);
 }

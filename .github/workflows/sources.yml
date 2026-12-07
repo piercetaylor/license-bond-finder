@@ -1,14 +1,16 @@
 name: Sources
 
-# Find Missouri statutes that require a licence bond on revisor.mo.gov and save them in
-# extract/sources. Changes arrive as a pull request. Merging it runs Extract on the
-# changed files.
+# Find state statutes that require a licence bond and save them in extract/sources.
+# Changes arrive as a pull request. Merging it runs Extract on the changed files.
 
 on:
   workflow_dispatch:
     inputs:
+      states:
+        description: States to scan, space-separated (mo wa fl)
+        default: mo wa fl
       chapters:
-        description: RSMo chapters to scan, space-separated. Blank scans every chapter.
+        description: Chapters to scan, space-separated (only with one state). Blank scans every chapter.
         default: ''
   schedule:
     - cron: '23 7 * * 1' # Mondays
@@ -24,7 +26,7 @@ concurrency:
 jobs:
   capture:
     runs-on: ubuntu-24.04
-    timeout-minutes: 180
+    timeout-minutes: 300
     steps:
       - uses: actions/checkout@v6
       - uses: actions/setup-node@v6
@@ -35,9 +37,11 @@ jobs:
 
       - name: Capture
         env:
+          STATES: ${{ inputs.states || 'mo wa fl' }}
           CHAPTERS: ${{ inputs.chapters }}
         run: |
           args=()
+          for s in $STATES; do args+=(--state "$s"); done
           for c in $CHAPTERS; do args+=(--chapter "$c"); done
           npm run capture -- --report "$RUNNER_TEMP/report.md" "${args[@]}"
           cat "$RUNNER_TEMP/report.md" >> "$GITHUB_STEP_SUMMARY"
@@ -55,8 +59,8 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git switch -c "$branch"
           git add -- extract/sources
-          git commit -m 'Update Missouri statute sources'
+          git commit -m 'Update statute sources'
           git push -u origin "$branch"
           gh pr create --base main --head "$branch" \
-            --title "Missouri statute sources, $(date -u +%Y-%m-%d)" \
+            --title "Statute sources, $(date -u +%Y-%m-%d)" \
             --body-file "$RUNNER_TEMP/report.md"
