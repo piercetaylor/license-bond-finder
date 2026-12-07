@@ -1,0 +1,122 @@
+:root {
+	--ink: #1b1f24;
+	--muted: #4a5360;
+	--line: #d5dae0;
+	--bg: #ffffff;
+	--panel: #f5f7f9;
+	--accent: #0b5cad;
+	--accent-ink: #ffffff;
+	--focus: #b35c00;
+	--warn-bg: #fff4d6;
+	--radius: 6px;
+	font-family:
+		system-ui,
+		-apple-system,
+		'Segoe UI',
+		Roboto,
+		sans-serif;
+	line-height: 1.5;
+	color: var(--ink);
+	background: var(--bg);
+}
+
+* {
+	box-sizing: border-box;
+}
+
+body {
+	margin: 0;
+}
+
+a {
+	color: var(--accent);
+}
+
+:focus-visible {
+	outline: 3px solid var(--focus);
+	outline-offset: 2px;
+}
+
+.wrap {
+	max-width: 52rem;
+	margin: 0 auto;
+	padding: 0 1rem;
+}
+
+.visually-hidden {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	overflow: hidden;
+	clip: rect(0 0 0 0);
+	white-space: nowrap;
+}
+
+label {
+	display: block;
+	font-weight: 600;
+	margin-bottom: 0.25rem;
+}
+
+input,
+select,
+textarea,
+button {
+	font: inherit;
+}
+
+input,
+select,
+textarea {
+	width: 100%;
+	padding: 0.5rem 0.6rem;
+	border: 1px solid var(--muted);
+	border-radius: var(--radius);
+	background: var(--bg);
+	color: var(--ink);
+}
+
+button,
+.button {
+	display: inline-block;
+	padding: 0.55rem 1.1rem;
+	border: 1px solid var(--accent);
+	border-radius: var(--radius);
+	background: var(--accent);
+	color: var(--accent-ink);
+	font-weight: 600;
+	cursor: pointer;
+	text-decoration: none;
+}
+
+button.secondary {
+	background: var(--bg);
+	color: var(--accent);
+}
+
+button.danger {
+	background: #a3261b;
+	border-color: #a3261b;
+}
+
+blockquote {
+	margin: 0;
+	padding: 0.75rem 1rem;
+	border-left: 4px solid var(--accent);
+	background: var(--panel);
+}
+
+dl.fields {
+	display: grid;
+	grid-template-columns: max-content 1fr;
+	gap: 0.4rem 1rem;
+}
+
+dl.fields dt {
+	font-weight: 600;
+	color: var(--muted);
+}
+
+dl.fields dd {
+	margin: 0;
+}
