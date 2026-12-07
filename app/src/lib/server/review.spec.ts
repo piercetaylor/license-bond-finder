@@ -93,4 +93,24 @@ describe.skipIf(!url)('decide (Postgres)', () => {
 			expect((await decide(db, id, 'alice', 'save', bond)).ok).toBe(false);
 		});
 	});
+
+	it('takes the slug from the edited name, so a rename resolves a clash', async () => {
+		await withDraft(async (a) => {
+			await withDraft(async (b) => {
+				const same = { ...bond, bondName: 'Corporate surety bond' };
+				expect(await decide(db, a, 'alice', 'approve', same)).toEqual({ ok: true });
+				expect(await decide(db, b, 'alice', 'approve', same)).toMatchObject({
+					ok: false,
+					message: expect.stringMatching(/already uses this name/)
+				});
+				const renamed = { ...bond, bondName: 'Title lender bond' };
+				expect(await decide(db, b, 'alice', 'approve', renamed)).toEqual({ ok: true });
+				const [row] = await db
+					.select()
+					.from(schema.bondRequirement)
+					.where(eq(schema.bondRequirement.id, b));
+				expect(row?.slug).toBe('title-lender-bond');
+			});
+		});
+	});
 });

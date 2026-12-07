@@ -1,7 +1,7 @@
 import { and, asc, desc, eq, isNull, sql } from 'drizzle-orm';
 import type { PostgresJsDatabase } from 'drizzle-orm/postgres-js';
 import { checkGrounding } from '../grounding';
-import type { ExtractedBond } from '../schema';
+import { slugify, type ExtractedBond } from '../schema';
 import { bondRequirement, reviewEvent, sourceDocument } from './db/schema';
 
 type Db = PostgresJsDatabase<Record<string, unknown>>;
@@ -82,6 +82,9 @@ export async function decide(
 		if (action === 'reject' && !reason?.trim()) {
 			return { ok: false, message: 'Give a reason for rejecting.' };
 		}
+		// The public URL follows the name, so a rename resolves a slug clash.
+		const slug = slugify(edited.bondName);
+		if (!slug) return { ok: false, message: 'Bond name needs at least one letter or digit.' };
 		if (action === 'approve') {
 			const g = checkGrounding(edited, row.body);
 			if (!g.ok) return { ok: false, message: `Grounding check failed: ${g.reason}.` };
@@ -91,14 +94,14 @@ export async function decide(
 				.where(
 					and(
 						eq(bondRequirement.state, row.bond.state),
-						eq(bondRequirement.slug, row.bond.slug),
+						eq(bondRequirement.slug, slug),
 						eq(bondRequirement.status, 'approved')
 					)
 				);
 			if (clash) {
 				return {
 					ok: false,
-					message: `An approved record with this slug already exists (#${clash.id}).`
+					message: `An approved record already uses this name (#${clash.id}). Rename this one, for example by adding the license type.`
 				};
 			}
 		}
@@ -115,7 +118,10 @@ export async function decide(
 		}
 
 		if (action === 'save') {
-			await tx.update(bondRequirement).set(edited).where(eq(bondRequirement.id, id));
+			await tx
+				.update(bondRequirement)
+				.set({ ...edited, slug })
+				.where(eq(bondRequirement.id, id));
 			return { ok: true };
 		}
 
@@ -124,6 +130,7 @@ export async function decide(
 			.update(bondRequirement)
 			.set({
 				...edited,
+				slug,
 				status,
 				rejectReason: action === 'reject' ? reason!.trim() : null,
 				reviewedBy: actor,
