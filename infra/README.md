@@ -14,7 +14,9 @@ The split: anything with a cloud API and a bill is Terraform's. Anything inside 
 
 ## First deploy
 
-Prerequisites: AWS credentials, a Cloudflare API token with DNS edit on one zone (`CLOUDFLARE_API_TOKEN`), an SSH key.
+Prerequisites: AWS credentials, a Cloudflare API token with DNS edit on one zone, an SSH key.
+
+Keep the Cloudflare token in `infra/terraform/.env` (gitignored) as `export CLOUDFLARE_API_TOKEN="..."`, and run `source .env` from `infra/terraform` in each shell (Git Bash on Windows).
 
 ```sh
 # 1. State bucket and budget alarm (local state, once)
