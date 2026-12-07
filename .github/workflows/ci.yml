@@ -42,3 +42,39 @@ jobs:
         run: npm run db:migrate
       - run: npm test
       - run: npm run build
+
+  e2e:
+    runs-on: ubuntu-24.04
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_USER: bonds
+          POSTGRES_PASSWORD: bonds
+          POSTGRES_DB: bonds
+        ports: ['5432:5432']
+        options: >-
+          --health-cmd "pg_isready -U bonds"
+          --health-interval 2s
+          --health-retries 15
+    env:
+      DATABASE_URL: postgres://bonds:bonds@localhost:5432/bonds
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - run: npm run db:migrate
+      - run: npm run seed:dev -w @lbf/extract
+      - run: npm run build -w @lbf/app
+      - run: npx playwright install --with-deps chromium firefox webkit
+        working-directory: app
+      - run: npm run test:e2e -w @lbf/app
+      - uses: actions/upload-artifact@v7
+        if: failure()
+        with:
+          name: playwright-report
+          path: app/playwright-report
+          retention-days: 7
