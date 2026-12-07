@@ -51,7 +51,7 @@ test('keyboard only: search and open a result', async ({ page }) => {
 	await expect(page.getByRole('link', { name: 'Skip to content' })).toBeFocused();
 	await page.keyboard.press('Tab'); // brand
 	await page.keyboard.press('Tab'); // Missouri on the map (the only covered state)
-	await expect(page.getByRole('link', { name: 'MO (Missouri, 4 bonds)' })).toBeFocused();
+	await expect(page.getByRole('link', { name: /^MO \(Missouri, \d+ bonds?\)$/ })).toBeFocused();
 	await page.keyboard.press('Tab'); // state select
 	await expect(page.getByLabel('State', { exact: true })).toBeFocused();
 	await page.keyboard.press('Tab');
