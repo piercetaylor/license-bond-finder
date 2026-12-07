@@ -1,0 +1,11 @@
+{
+	"_note": "Bond amounts in cents, read by hand from each saved source. null: the source gives no single amount (tiered, or set by the agency within a range).",
+	"mo-credit-services-organization": [1000000],
+	"mo-debt-adjuster": [null],
+	"mo-mortgage-loan-broker": [null],
+	"mo-motor-vehicle-dealer": [5000000],
+	"mo-notary-public": [1000000],
+	"mo-public-adjuster": [1000000, 100000],
+	"mo-title-lender": [2000000],
+	"us-freight-broker": [7500000]
+}

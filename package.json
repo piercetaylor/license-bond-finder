@@ -21,7 +21,8 @@
 		"db:generate": "npm run db:generate -w @lbf/app",
 		"db:migrate": "npm run db:migrate -w @lbf/app",
 		"extract": "npm run extract -w @lbf/extract --",
-		"release": "npm run build -w @lbf/widget && npm run release -w @lbf/app"
+		"release": "npm run build -w @lbf/widget && npm run release -w @lbf/app",
+		"eval": "npm run eval -w @lbf/extract --"
 	},
 	"devDependencies": {
 		"prettier": "^3.8.3",

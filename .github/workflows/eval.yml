@@ -1,0 +1,35 @@
+name: Eval
+
+# Run every source in extract/eval/expected.json through each model and compare the
+# grounded amounts with the hand-read ones. No database; results go to the job summary.
+
+on:
+  workflow_dispatch:
+    inputs:
+      models:
+        description: Claude models, space-separated
+        default: claude-haiku-5-5 claude-sonnet-5-5
+
+permissions:
+  contents: read
+
+jobs:
+  eval:
+    runs-on: ubuntu-24.04
+    environment: production
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - name: Eval
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          MODELS: ${{ inputs.models }}
+        run: |
+          args=()
+          for m in $MODELS; do args+=(--model "$m"); done
+          npm run eval -- "${args[@]}"
