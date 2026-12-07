@@ -1,11 +1,11 @@
 {
-	"_note": "Bond amounts in cents, read by hand from each saved source. null: the source gives no single amount (tiered, or set by the agency within a range).",
+	"_note": "Bond amounts in cents, read by hand from each saved source. null: the source gives no single amount (tiered, per location, or set by the agency within a range). mo-title-lender was 2000000 until 2026-12-07; changed to null after the first run because '$20,000 per location' is a formula under the schema.",
 	"mo-credit-services-organization": [1000000],
 	"mo-debt-adjuster": [null],
 	"mo-mortgage-loan-broker": [null],
 	"mo-motor-vehicle-dealer": [5000000],
 	"mo-notary-public": [1000000],
 	"mo-public-adjuster": [1000000, 100000],
-	"mo-title-lender": [2000000],
+	"mo-title-lender": [null],
 	"us-freight-broker": [7500000]
 }
