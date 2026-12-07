@@ -21,31 +21,35 @@
 	and the statute it comes from.
 </p>
 
-<form method="GET" action="/" class="search" role="search">
-	<div>
-		<label for="state">State</label>
-		<select id="state" name="state" value={data.state}>
-			{#each data.states as s (s.state)}
-				<option value={s.state}>{STATE_NAMES[s.state]}</option>
-			{/each}
-		</select>
-	</div>
-	<div class="grow">
-		<label for="q">What does your business do?</label>
-		<input
-			id="q"
-			name="q"
-			type="search"
-			value={data.q}
-			placeholder="e.g. used car dealer, notary, mortgage broker"
-			autocomplete="off"
-			maxlength="100"
-		/>
-	</div>
-	<div class="submit">
-		<button type="submit">Search</button>
-	</div>
-</form>
+{#if data.states.length === 0}
+	<p>No bonds are published yet. Records appear here after they are reviewed and approved.</p>
+{:else}
+	<form method="GET" action="/" class="search" role="search">
+		<div>
+			<label for="state">State</label>
+			<select id="state" name="state" value={data.state}>
+				{#each data.states as s (s.state)}
+					<option value={s.state}>{STATE_NAMES[s.state]}</option>
+				{/each}
+			</select>
+		</div>
+		<div class="grow">
+			<label for="q">What does your business do?</label>
+			<input
+				id="q"
+				name="q"
+				type="search"
+				value={data.q}
+				placeholder="e.g. used car dealer, notary, mortgage broker"
+				autocomplete="off"
+				maxlength="100"
+			/>
+		</div>
+		<div class="submit">
+			<button type="submit">Search</button>
+		</div>
+	</form>
+{/if}
 
 <section aria-live="polite" aria-labelledby="results-heading">
 	{#if data.invalid}
