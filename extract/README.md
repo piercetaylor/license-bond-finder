@@ -1,6 +1,6 @@
 # extract
 
-Reads a saved government page, asks Claude for the bond requirements it states, checks each answer against the text, and writes the results to Postgres for review. Runs on a laptop. Never in the request path.
+Reads a saved government page, asks Claude for the bond requirements it states, checks each answer against the text, and writes the results to Postgres for review. Runs on a laptop or from the **Extract** workflow in GitHub Actions. Never in the request path.
 
 ```sh
 cp extract/.env.example extract/.env   # add ANTHROPIC_API_KEY
@@ -24,3 +24,7 @@ Rule 3 parses "$75,000" and "fifty thousand dollars" alike, so a model that misr
 Obligee, agency, and citation are not rejected on a mismatch. The review screen shows a warning instead.
 
 Records that pass are stored as `extracted`. Nothing is public until a person approves it in `/admin/review`.
+
+## Eval
+
+`eval/expected.json` holds the bond amounts for each source, read by hand. `npm run eval -- --model <id> --model <id>` sends every source to each model, keeps only records that pass the grounding check, and counts how many expected amounts were matched. No database. Run it from GitHub with the **Eval** workflow; the table lands in the job summary.
