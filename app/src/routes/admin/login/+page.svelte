@@ -11,7 +11,10 @@
 <h1>Admin sign in</h1>
 
 {#if !data.enabled}
-	<p>Admin is not configured. Set <code>ADMIN_PASSWORD</code> and <code>SESSION_SECRET</code>.</p>
+	<p>
+		Admin is not configured. Set <code>ADMIN_PASSWORD</code>, and <code>SESSION_SECRET</code> to at least
+		32 characters.
+	</p>
 {:else}
 	<form method="POST" class="login">
 		<label for="password">Password</label>
