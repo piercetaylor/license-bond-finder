@@ -47,6 +47,12 @@ On Windows, run step 3 in WSL. Copy the SSH key into WSL rather than pointing at
 mkdir -p ~/.ssh && cp /mnt/c/Users/<you>/.ssh/id_ed25519 ~/.ssh/ && chmod 600 ~/.ssh/id_ed25519
 ```
 
+Ansible ignores `ansible.cfg` in a world-writable directory, which includes anything under `/mnt/c`. Point at it explicitly from `infra/ansible`:
+
+```sh
+export ANSIBLE_CONFIG=$PWD/ansible.cfg
+```
+
 ## Later deploys
 
 Push a `v*` tag. `deploy.yml` builds the release, runs the `app` role, and checks `/api/bonds?state=MO` over HTTPS.
