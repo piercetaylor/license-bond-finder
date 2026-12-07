@@ -1,6 +1,7 @@
 import { jurisdiction } from '$lib/schema';
 import { coveredStates, searchBonds } from '$lib/server/bonds';
 import { db } from '$lib/server/db';
+import { stateShapes } from '$lib/server/map';
 import type { PageServerLoad } from './$types';
 
 export const load: PageServerLoad = async ({ url }) => {
@@ -10,10 +11,18 @@ export const load: PageServerLoad = async ({ url }) => {
 	const searched = url.searchParams.has('state');
 
 	if (!searched || !parsed.success) {
-		return { states, state: states[0]?.state ?? 'MO', q, results: null, invalid: searched };
+		return {
+			states,
+			shapes: stateShapes(),
+			state: states[0]?.state ?? 'MO',
+			q,
+			results: null,
+			invalid: searched
+		};
 	}
 	return {
 		states,
+		shapes: stateShapes(),
 		state: parsed.data,
 		q,
 		results: await searchBonds(db(), parsed.data, q),
