@@ -43,7 +43,17 @@ A second `ansible-playbook site.yml` run should report `changed=0`.
 
 Push a `v*` tag. `deploy.yml` builds the release, runs the `app` role, and checks `/api/bonds?state=MO` over HTTPS.
 
-GitHub `production` environment needs secrets `DEPLOY_SSH_KEY`, `DEPLOY_HOST`, `DB_PASSWORD`, `ADMIN_PASSWORD`, `SESSION_SECRET` and variable `APP_HOSTNAME`.
+GitHub `production` environment needs:
+
+- Secrets: `DEPLOY_SSH_KEY`, `DEPLOY_HOST`, `DB_PASSWORD`, `ADMIN_PASSWORD`, `SESSION_SECRET`, `AWS_DEPLOY_ROLE_ARN` (Terraform output `deploy_role_arn`)
+- Variables: `APP_HOSTNAME`, `AWS_REGION`, `SECURITY_GROUP_ID` (Terraform output `security_group_id`)
+
+## SSH access
+
+Port 22 is open only to `admin_cidr`. The site itself is served from the EC2 host; your IP is only an SSH allow-list entry.
+
+- Your IP changed (campus or home DHCP): set the new `/32` in `terraform.tfvars` and run `terraform apply`. Only the SSH rule changes.
+- GitHub runners have no fixed IP. `deploy.yml` assumes the `license-bond-finder-deploy` role through GitHub OIDC (no stored AWS keys), adds a rule for the runner's IP, deploys, and removes the rule in an `always()` step. That role can only add and remove rules on this one security group, and only jobs in the `production` environment can assume it.
 
 ## Backups
 

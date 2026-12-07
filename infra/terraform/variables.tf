@@ -10,7 +10,7 @@ variable "instance_type" {
 }
 
 variable "admin_cidr" {
-  description = "Your public IP as a /32. Only this address can reach SSH."
+  description = "Your current public IP as a /32. Only this address can reach SSH. Update and re-apply when it changes."
   type        = string
 
   validation {

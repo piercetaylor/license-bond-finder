@@ -7,6 +7,7 @@ on:
 
 permissions:
   contents: read
+  id-token: write # AWS OIDC
 
 concurrency:
   group: deploy
@@ -45,6 +46,21 @@ jobs:
           printf '[app]\n%s ansible_user=ubuntu\n[app:vars]\napp_hostname=%s\n' \
             "$DEPLOY_HOST" "$APP_HOSTNAME" > infra/ansible/inventory/production.ini
 
+      # SSH is closed to everyone but the admin IP. Open it to this runner for the job only.
+      - uses: aws-actions/configure-aws-credentials@v6
+        with:
+          role-to-assume: ${{ secrets.AWS_DEPLOY_ROLE_ARN }}
+          aws-region: ${{ vars.AWS_REGION }}
+
+      - name: Allow this runner through the security group
+        env:
+          SG: ${{ vars.SECURITY_GROUP_ID }}
+        run: |
+          ip=$(curl -fsS https://checkip.amazonaws.com)
+          echo "RUNNER_CIDR=$ip/32" >> "$GITHUB_ENV"
+          aws ec2 authorize-security-group-ingress --group-id "$SG" \
+            --ip-permissions "IpProtocol=tcp,FromPort=22,ToPort=22,IpRanges=[{CidrIp=$ip/32,Description=deploy-run-${{ github.run_id }}}]"
+
       - name: Run the app role
         working-directory: infra/ansible
         env:
@@ -63,3 +79,11 @@ jobs:
         run: |
           curl -fsS --retry 5 --retry-delay 3 "https://$APP_HOSTNAME/api/bonds?state=MO" | tee /tmp/smoke.json
           python3 -c "import json; d=json.load(open('/tmp/smoke.json')); assert d['state']=='MO', d"
+
+      - name: Remove the runner rule
+        if: always() && env.RUNNER_CIDR != ''
+        env:
+          SG: ${{ vars.SECURITY_GROUP_ID }}
+        run: |
+          aws ec2 revoke-security-group-ingress --group-id "$SG" \
+            --protocol tcp --port 22 --cidr "$RUNNER_CIDR"
