@@ -11,6 +11,19 @@ npm run extract -- --source extract/sources/mo-notary-public.txt --replay    # n
 
 Each live call saves the raw response to `recordings/<model>/<source>.json`. `--replay` reads it back, so the grounding check and the eval can be rerun for free.
 
+## Finding Missouri sources
+
+`npm run capture` scans every chapter on revisor.mo.gov (one request a second, about 20 minutes), fetches sections whose caption mentions a bond or surety, and saves those that tie a bond to a licence, permit, registration, or surety as `sources/mo-rsmo-<section>.txt`.
+
+```sh
+npm run capture -- --chapter 486            # one chapter
+npm run capture -- --section 301.560        # a section whose caption does not say "bond"
+```
+
+Saved full sections are rewritten only if the page text changed. Hand-saved excerpts are never rewritten; the run lists any whose text is no longer on the page. Captions on chapter pages are shortened, so a section can be missed; add it with `--section` or by hand.
+
+The **Sources** workflow runs this every Monday (or from the Actions tab) and opens a pull request with the changes. Merging it runs **Extract** on the added and changed files.
+
 ## Grounding check
 
 `app/src/lib/grounding.ts` (shared with the review screen). No model involved. A record is stored as `rejected`, with the reason, if:

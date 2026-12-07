@@ -20,6 +20,8 @@ sha256: <hash of everything after the --- line>
 
 ## Saving a page
 
+Missouri statutes are found and saved by `npm run capture` (see `extract/README.md`). For any other page, save it by hand.
+
 In the browser console on the source page:
 
 ```js
