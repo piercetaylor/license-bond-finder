@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { dollarAmounts } from '../src/amount';
+import { dollarAmounts } from '../../app/src/lib/amount';
 
 describe('dollarAmounts', () => {
 	it.each([

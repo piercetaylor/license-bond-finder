@@ -8,7 +8,7 @@ import { join } from 'node:path';
 import postgres from 'postgres';
 import { slugify, type ExtractedBond } from '../../app/src/lib/schema';
 import { bondRequirement, sourceDocument } from '../../app/src/lib/server/db/schema';
-import { checkGrounding } from './grounding';
+import { checkGrounding } from '../../app/src/lib/grounding';
 import { loadSource } from './source';
 import { stateOf } from './store';
 

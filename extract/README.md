@@ -13,7 +13,7 @@ Each live call saves the raw response to `recordings/<model>/<source>.json`. `--
 
 ## Grounding check
 
-`src/grounding.ts`. No model involved. A record is stored as `rejected`, with the reason, if:
+`app/src/lib/grounding.ts` (shared with the review screen). No model involved. A record is stored as `rejected`, with the reason, if:
 
 1. `evidenceQuote` is not in the source, word for word (whitespace ignored), or
 2. `amountText` is not inside `evidenceQuote`, or

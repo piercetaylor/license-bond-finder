@@ -8,13 +8,17 @@
 		"skipLibCheck": true,
 		"noEmit": true,
 		"allowImportingTsExtensions": true,
-		"types": ["node"]
+		"types": [
+			"node"
+		]
 	},
 	"include": [
 		"src",
 		"test",
 		"*.config.ts",
 		"../app/src/lib/schema.ts",
+		"../app/src/lib/grounding.ts",
+		"../app/src/lib/amount.ts",
 		"../app/src/lib/server/db/schema.ts"
 	]
 }

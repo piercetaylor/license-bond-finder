@@ -3,7 +3,10 @@
 declare global {
 	namespace App {
 		// interface Error {}
-		// interface Locals {}
+		interface Locals {
+			/** Signed-in admin user, set by hooks for /admin routes. */
+			admin?: string | null;
+		}
 		// interface PageData {}
 		// interface PageState {}
 		// interface Platform {}

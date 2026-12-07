@@ -1,4 +1,4 @@
-import type { ExtractedBond } from '../../app/src/lib/schema';
+import type { ExtractedBond } from './schema';
 import { dollarAmounts } from './amount';
 
 export type Grounding = { ok: true; warnings: string[] } | { ok: false; reason: string };
