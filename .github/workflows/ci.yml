@@ -38,7 +38,7 @@ jobs:
       - run: npm ci
       - run: npm run lint
       - run: npm run check
-      - run: npm test
       - name: Apply migrations to a clean database
         run: npm run db:migrate
+      - run: npm test
       - run: npm run build
