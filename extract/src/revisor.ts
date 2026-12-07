@@ -34,7 +34,7 @@ const NAMED: Record<string, string> = {
 
 /** Decode HTML entities. Throws on an unknown named entity rather than guess. */
 export function decode(s: string): string {
-	return s.replace(/&(#x[0-9a-f]+|#\d+|[a-z]+);/gi, (_, e: string) => {
+	return s.replace(/&(#x[0-9a-f]+|#\d+|[a-z][a-z0-9]*);/gi, (_, e: string) => {
 		if (e[0] === '#') {
 			const n = e[1] === 'x' || e[1] === 'X' ? parseInt(e.slice(2), 16) : parseInt(e.slice(1), 10);
 			return String.fromCodePoint(n);
@@ -45,7 +45,7 @@ export function decode(s: string): string {
 	});
 }
 
-const text = (html: string) =>
+export const text = (html: string) =>
 	decode(html.replace(/<[^>]*>/g, ''))
 		.replace(/\s+/g, ' ')
 		.trim();

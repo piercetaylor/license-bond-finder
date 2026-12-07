@@ -3,6 +3,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { capture, isLicenseBond, summary } from '../src/capture';
+import { mo } from '../src/states/mo';
 import { loadSource } from '../src/source';
 import { REVISOR, chapterUrl, sectionUrl } from '../src/revisor';
 
@@ -49,7 +50,7 @@ async function setup() {
 describe('capture', () => {
 	it('adds licence bond sections, skips public finance, keeps unchanged files', async () => {
 		const { dir, fetched, fetchText } = await setup();
-		const report = await capture({ fetchText, dir, today: '2026-12-08' });
+		const report = await capture({ adapter: mo, fetchText, dir, today: '2026-12-08' });
 
 		expect(report).toMatchObject({
 			added: ['mo-rsmo-900.010.txt'],
@@ -78,7 +79,13 @@ describe('capture', () => {
 			'486.615. Commission.',
 			'A fifteen thousand dollar bond.'
 		);
-		const report = await capture({ fetchText, dir, today: '2026-12-08', chapters: ['486'] });
+		const report = await capture({
+			adapter: mo,
+			fetchText,
+			dir,
+			today: '2026-12-08',
+			chapters: ['486']
+		});
 
 		expect(report.updated).toEqual(['mo-notary-public.txt']);
 		const s = await loadSource(join(dir, 'mo-notary-public.txt'));
@@ -96,19 +103,26 @@ describe('capture', () => {
 		);
 		const before = await readFile(join(dir, 'mo-notary-public.txt'), 'utf8');
 
-		let report = await capture({ fetchText, dir, today: '2026-12-08', chapters: ['486'] });
+		let report = await capture({
+			adapter: mo,
+			fetchText,
+			dir,
+			today: '2026-12-08',
+			chapters: ['486']
+		});
 		expect(report.unchanged).toEqual(['mo-notary-public.txt']);
 
 		pages[sectionUrl('486.615')] = section('486.615. Commission.', 'Different text.');
-		report = await capture({ fetchText, dir, today: '2026-12-08', chapters: ['486'] });
+		report = await capture({ adapter: mo, fetchText, dir, today: '2026-12-08', chapters: ['486'] });
 		expect(report.staleExcerpts).toEqual(['mo-notary-public.txt']);
 		expect(await readFile(join(dir, 'mo-notary-public.txt'), 'utf8')).toBe(before);
-		expect(summary(report)).toContain('Excerpts to check by hand');
+		expect(summary('mo', report)).toContain('Excerpts to check by hand');
 	});
 
 	it('records fetch failures and carries on', async () => {
 		const { dir, fetchText } = await setup();
 		const report = await capture({
+			adapter: mo,
 			fetchText,
 			dir,
 			today: '2026-12-08',
