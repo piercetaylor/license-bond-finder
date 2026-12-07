@@ -5,6 +5,7 @@ build/
 dist/
 app/drizzle/meta/
 extract/sources/
+extract/test/fixtures/
 *.md
 infra/ansible/
 app/static/widget/

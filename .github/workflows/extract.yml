@@ -2,8 +2,12 @@ name: Extract
 
 # Run the Claude extraction against saved sources and store results in the production
 # database as `extracted`, for review at /admin/review. Nothing is published until approved.
+# Runs by hand, and on pushes to main that add or change source files (only those files).
 
 on:
+  push:
+    branches: [main]
+    paths: [extract/sources/*.txt]
   workflow_dispatch:
     inputs:
       sources:
@@ -29,9 +33,11 @@ jobs:
   extract:
     runs-on: ubuntu-24.04
     environment: production
-    timeout-minutes: 20
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
       - uses: actions/setup-node@v6
         with:
           node-version-file: .nvmrc
@@ -80,9 +86,14 @@ jobs:
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           SOURCES: ${{ inputs.sources }}
-          MODEL: ${{ inputs.model }}
+          MODEL: ${{ inputs.model || 'claude-haiku-5-5' }}
           DRY_RUN: ${{ inputs.dry_run }}
+          BEFORE: ${{ github.event.before }}
         run: |
+          if [ "$GITHUB_EVENT_NAME" = push ]; then
+            SOURCES=$(git diff --name-only --diff-filter=AM "$BEFORE" HEAD -- 'extract/sources/*.txt')
+          fi
+          if [ -z "$SOURCES" ]; then echo 'No source files to extract.'; exit 0; fi
           args=()
           for f in $SOURCES; do args+=(--source "$f"); done
           if [ "$DRY_RUN" = true ]; then args+=(--dry-run); fi
@@ -91,7 +102,7 @@ jobs:
       - uses: actions/upload-artifact@v7
         if: always()
         with:
-          name: recordings-${{ inputs.model }}
+          name: recordings-${{ inputs.model || 'claude-haiku-5-5' }}
           path: extract/recordings
           if-no-files-found: ignore
           retention-days: 30

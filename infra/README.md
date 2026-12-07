@@ -63,6 +63,8 @@ To configure the whole host from GitHub instead of a laptop (first deploy, or af
 
 Run **Extract** from the Actions tab. It runs the extraction CLI on the chosen sources and model, writes results to the production database as `extracted` through an SSH tunnel, and uploads the raw responses as an artifact. Approve records at `/admin/review`. Check **dry_run** to print results without writing.
 
+Extract also runs by itself when a push to `main` adds or changes files in `extract/sources/`, on those files only, with Haiku. The **Sources** workflow opens those pull requests. For it to open them, turn on Settings → Actions → General → "Allow GitHub Actions to create and approve pull requests".
+
 ## GitHub settings
 
 The `production` environment needs:
