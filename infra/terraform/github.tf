@@ -6,6 +6,22 @@ variable "github_repo" {
   default = "piercetaylor/license-bond-finder"
 }
 
+# Repos created after 2026-07-15 get immutable OIDC subjects: owner@id/repo@id.
+# gh api repos/OWNER/REPO --jq '"\(.owner.id) \(.id)"'
+variable "github_ids" {
+  type    = object({ owner = number, repo = number })
+  default = { owner = 75853675, repo = 1487370652 }
+}
+
+locals {
+  github_owner = split("/", var.github_repo)[0]
+  github_name  = split("/", var.github_repo)[1]
+  github_subjects = [
+    "repo:${local.github_owner}@${var.github_ids.owner}/${local.github_name}@${var.github_ids.repo}:environment:production",
+    "repo:${var.github_repo}:environment:production",
+  ]
+}
+
 resource "aws_iam_openid_connect_provider" "github" {
   url            = "https://token.actions.githubusercontent.com"
   client_id_list = ["sts.amazonaws.com"]
@@ -27,7 +43,7 @@ data "aws_iam_policy_document" "assume_github" {
     condition {
       test     = "StringEquals"
       variable = "token.actions.githubusercontent.com:sub"
-      values   = ["repo:${var.github_repo}:environment:production"]
+      values   = local.github_subjects
     }
   }
 }
