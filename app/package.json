@@ -20,6 +20,7 @@
 		"test:e2e": "playwright test",
 		"build:migrate": "esbuild scripts/migrate.ts --bundle --platform=node --format=esm --target=node22 --outfile=build/migrate.js && rm -rf build/drizzle && cp -r drizzle build/drizzle",
 		"release": "npm run build && tar -czf release.tar.gz -C build ."
+		"test:e2e": "playwright test"
 	},
 	"devDependencies": {
 		"@axe-core/playwright": "^4.14.1",
