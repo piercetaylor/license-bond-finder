@@ -3,7 +3,8 @@
 	"private": true,
 	"type": "module",
 	"workspaces": [
-		"app"
+		"app",
+		"extract"
 	],
 	"engines": {
 		"node": ">=22"
@@ -17,7 +18,8 @@
 		"test": "npm run test --workspaces --if-present",
 		"db:up": "docker compose up -d db",
 		"db:generate": "npm run db:generate -w @lbf/app",
-		"db:migrate": "npm run db:migrate -w @lbf/app"
+		"db:migrate": "npm run db:migrate -w @lbf/app",
+		"extract": "npm run extract -w @lbf/extract --"
 	},
 	"devDependencies": {
 		"prettier": "^3.8.3",
