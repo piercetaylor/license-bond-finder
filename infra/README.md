@@ -30,16 +30,28 @@ cp terraform.tfvars.example terraform.tfvars  # fill in
 terraform init -backend-config=backend.hcl
 terraform apply                               # writes ../ansible/inventory/production.ini
 
-# 3. Configure the host and deploy
+# 3. Configure the host and deploy (Linux, macOS, or WSL; Ansible does not run on Windows)
 cd ../ansible
 cp group_vars/app/vault.yml.example group_vars/app/vault.yml   # fill in
 ansible-vault encrypt group_vars/app/vault.yml
 ansible-galaxy collection install -r requirements.yml
-npm run release -w @lbf/app                   # from the repo root: builds app/release.tar.gz
+(cd ../.. && npm run release)                 # builds widget + app into app/release.tar.gz
 ansible-playbook site.yml --ask-vault-pass
 ```
 
 A second `ansible-playbook site.yml` run should report `changed=0`.
+
+On Windows, run step 3 in WSL. Copy the SSH key into WSL rather than pointing at `/mnt/c`, since SSH rejects keys with open permissions there:
+
+```sh
+mkdir -p ~/.ssh && cp /mnt/c/Users/<you>/.ssh/id_ed25519 ~/.ssh/ && chmod 600 ~/.ssh/id_ed25519
+```
+
+Ansible ignores `ansible.cfg` in a world-writable directory, which includes anything under `/mnt/c`. Point at it explicitly from `infra/ansible`:
+
+```sh
+export ANSIBLE_CONFIG=$PWD/ansible.cfg
+```
 
 ## Later deploys
 
