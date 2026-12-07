@@ -1,5 +1,4 @@
 import { fail, redirect } from '@sveltejs/kit';
-import { dev } from '$app/environment';
 import {
 	COOKIE,
 	SESSION_SECONDS,
@@ -39,7 +38,7 @@ export const actions: Actions = {
 			path: '/admin',
 			httpOnly: true,
 			sameSite: 'strict',
-			secure: !dev,
+			secure: url.protocol === 'https:',
 			maxAge: SESSION_SECONDS
 		});
 		redirect(303, safeNext(url.searchParams.get('next')));
