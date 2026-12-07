@@ -1,0 +1,44 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  app:
+    runs-on: ubuntu-24.04
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_USER: bonds
+          POSTGRES_PASSWORD: bonds
+          POSTGRES_DB: bonds
+        ports: ['5432:5432']
+        options: >-
+          --health-cmd "pg_isready -U bonds"
+          --health-interval 2s
+          --health-retries 15
+    env:
+      DATABASE_URL: postgres://bonds:bonds@localhost:5432/bonds
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - run: npm run lint
+      - run: npm run check
+      - run: npm test
+      - name: Apply migrations to a clean database
+        run: npm run db:migrate
+      - run: npm run build

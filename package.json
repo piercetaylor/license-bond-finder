@@ -1,0 +1,26 @@
+{
+	"name": "license-bond-finder",
+	"private": true,
+	"type": "module",
+	"workspaces": [
+		"app"
+	],
+	"engines": {
+		"node": ">=22"
+	},
+	"scripts": {
+		"dev": "npm run dev -w @lbf/app",
+		"build": "npm run build --workspaces --if-present",
+		"check": "npm run check --workspaces --if-present",
+		"lint": "prettier --check . && npm run lint --workspaces --if-present",
+		"format": "prettier --write .",
+		"test": "npm run test --workspaces --if-present",
+		"db:up": "docker compose up -d db",
+		"db:generate": "npm run db:generate -w @lbf/app",
+		"db:migrate": "npm run db:migrate -w @lbf/app"
+	},
+	"devDependencies": {
+		"prettier": "^3.8.3",
+		"prettier-plugin-svelte": "^4.1.0"
+	}
+}
