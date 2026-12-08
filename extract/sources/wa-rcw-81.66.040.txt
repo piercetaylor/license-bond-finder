@@ -1,0 +1,19 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=81.66.040
+title: RCW 81.66.040, Certificate required—Transferability—Application—Carried in vehicle
+retrieved: 2026-12-08
+scope: full section
+sha256: e72b544511c9a13e7171ddc976b76e98381f2ab29f01bfc6305f3a0ef5aa14b0
+---
+RCW 81.66.040
+
+Certificate required—Transferability—Application—Carried in vehicle.
+
+A private, nonprofit transportation provider may not operate in this state without first having obtained from the commission under this chapter a certificate. Any right, privilege, or certificate held, owned, or obtained by a private, nonprofit transportation provider may be sold, assigned, leased, transferred, or inherited as other property only upon authorization by the commission. The commission shall issue a certificate to any person or corporation who files an application, in a form to be determined by the commission, which sets forth:
+
+(1) Satisfactory proof of its status as a private, nonprofit corporation;
+
+(2) The kind of service to be provided;
+
+(3) The number and type of vehicles to be operated, together with satisfactory proof that the vehicles are adequate for the proposed service and that drivers of such vehicles will be adequately trained and qualified;
+
+(4) Satisfactory proof of insurance or surety bond, in accordance with RCW 81.66.050.

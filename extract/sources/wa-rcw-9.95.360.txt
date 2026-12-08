@@ -1,0 +1,13 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=9.95.360
+title: RCW 9.95.360, Assistance for parolees, work release, and discharged prisoners—Community services revolving fund
+retrieved: 2026-12-08
+scope: full section
+sha256: 6e9670cbdba207d753234f5d82654f4788a0df82781c6dd4bd63b4472965ad6d
+---
+RCW 9.95.360
+
+Assistance for parolees, work release, and discharged prisoners—Community services revolving fund.
+
+The department of corrections shall create, maintain, and administer outside the state treasury a permanent revolving fund to be known as the "community services revolving fund" into which shall be deposited all moneys received by it under RCW 9.95.310 through 9.95.370 and any appropriation made for the purposes of RCW 9.95.310 through 9.95.370. All expenditures from this revolving fund shall be made by check or voucher signed by the secretary of corrections or his or her designee. The community services revolving fund shall be deposited by the department of corrections in such banks or financial institutions as it may select which shall give to the department a surety bond executed by a surety company authorized to do business in this state, or collateral eligible as security for deposit of state funds in at least the full amount of deposit.
+
+This section applies to persons convicted of a felony committed before July 1, 1984.

@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=18.44.231
+title: RCW 18.44.231, Corporation for insuring where bond or policy not reasonably available
+retrieved: 2026-12-08
+scope: full section
+sha256: 90a27249691f33c788a8b14110464e4fa845c0dffce87b9fff582f4ba5ca4a73
+---
+RCW 18.44.231
+
+Corporation for insuring where bond or policy not reasonably available.
+
+After a written determination by the director, with the consent of the insurance commissioner, that the fidelity bond, the surety bond, and/or the errors and omissions policy required under RCW 18.44.201 is cost-prohibitive, or after a determination as provided in RCW 18.44.221 that such bond or policy is not reasonably available, an association comprised of licensed escrow agents, with the consent of the insurance commissioner, may organize a corporation pursuant to chapter 24.06 RCW, exempt from the provisions of Title 48 RCW, for the purpose of insuring or self-insuring against claims arising out of escrow transactions. The insurance commissioner may limit the authority of the corporation to the insuring or self-insuring of claims which would be within the coverage specified in RCW 18.44.201. The insurance commissioner may revoke the authority of the corporation to transact insurance or self-insurance if he or she determines, pursuant to chapter 34.05 RCW, that the corporation is not acting in a financially responsible manner or for the benefit of the public.

@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=18.44.221
+title: RCW 18.44.221, Waiver of bond or policy where not reasonably available—Determination procedure—Waiver period
+retrieved: 2026-12-08
+scope: full section
+sha256: 34ad9f65dc40058d6718a9a63062987ccf29a0241529aa0078c5a03e9a2a6444
+---
+RCW 18.44.221
+
+Waiver of bond or policy where not reasonably available—Determination procedure—Waiver period.
+
+The director shall, within thirty days after a written request, hold a public hearing to determine whether the fidelity bond, surety bond, and/or the errors and omissions policy specified in RCW 18.44.201 is reasonably available to a substantial number of licensed escrow agents. If the director determines and the insurance commissioner concurs that such bond or bonds and/or policy is not reasonably available, the director shall waive the requirements for such bond or bonds and/or policy for a fixed period of time.

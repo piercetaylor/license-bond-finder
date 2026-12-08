@@ -1,0 +1,15 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0100-0199/0189/Sections/0189.051.html
+title: Fla. Stat. 189.051, Bond issuance
+retrieved: 2026-12-08
+scope: full section
+sha256: 369e34953a6e1e3b8b3d7fb259d230b3509981b87adbed9820a0eaf6b0b3f0c8
+---
+189.051 Bond issuance.—If a referendum is not required, the district shall ensure that, at the time of the closing, the bonds met at least one of the following criteria:
+
+(1) The bonds were rated in one of the highest four ratings by a nationally recognized rating service;
+
+(2) The bonds were privately placed with or otherwise sold to accredited investors;
+
+(3) The bonds were backed by a letter of credit from a bank, savings and loan association, or other creditworthy guarantor, or by bond insurance, guaranteeing payment of principal and interest on the bonds; or
+
+(4) The bonds were accompanied by an independent financial advisory opinion stating that estimates of debt service coverage and probability of debt repayment are reasonable, which opinion was provided by an independent financial advisory, consulting, or accounting firm registered where professional registration is required by law and which is in good standing with the state and in conformance with all applicable professional standards for such opinions.

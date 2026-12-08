@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=67.16.012
+title: RCW 67.16.012, Washington horse racing commission—Creation—Terms—Vacancies—Bonds—Oaths
+retrieved: 2026-12-08
+scope: full section
+sha256: d476f92645186c74541b39bf58b74ae043bf45f71625220736f2d3508b92c8f6
+---
+RCW 67.16.012
+
+Washington horse racing commission—Creation—Terms—Vacancies—Bonds—Oaths.
+
+There is hereby created the Washington horse racing commission, to consist of three commissioners, appointed by the governor and confirmed by the senate. The commissioners shall be citizens, residents, and qualified electors of the state of Washington. The terms of the members shall be six years. Each member shall hold office until his or her successor is appointed and qualified. Vacancies in the office of commissioner shall be filled by appointment to be made by the governor for the unexpired term. Any commissioner may be removed at any time at the pleasure of the governor. Before entering upon the duties of his or her office, each commissioner shall enter into a surety company bond, to be approved by the governor and attorney general, payable to the state of Washington, in the penal sum of five thousand dollars, conditioned upon the faithful performance of his or her duties and the correct accounting and payment of all sums received and coming within his or her control under this chapter, and in addition thereto each commissioner shall take and subscribe to an oath of office of the same form as that prescribed by law for elective state officers.

@@ -1,0 +1,7 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0600-0699/0629/Sections/0629.141.html
+title: Fla. Stat. 629.141, Action on bond
+retrieved: 2026-12-08
+scope: full section
+sha256: 31d0207c895c5701e94f90ac4dcd3e47a3e9bbb3dbcd0cf0929dad33d2d45590
+---
+629.141 Action on bond.—Action on the attorney’s bond or to recover against any such deposit made in lieu thereof may be brought at any time by one or more subscribers suffering loss through a violation of its conditions or by a receiver or liquidator of the insurer. Amounts recovered on the bond shall be deposited in and become part of the insurer’s funds. The total aggregate liability of the surety shall be limited to the amount of the penalty of such bond.

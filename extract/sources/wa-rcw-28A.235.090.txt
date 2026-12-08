@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=28A.235.090
+title: RCW 28A.235.090, Revolving fund—Depositories for fund, bond or security for—Manner of payments from fund
+retrieved: 2026-12-08
+scope: full section
+sha256: 84da97d28872f4d86fb46b3109a331e4ca56a303325653e76901ead9d8eceec3
+---
+RCW 28A.235.090
+
+Revolving fund—Depositories for fund, bond or security for—Manner of payments from fund.
+
+The surplus and donated food commodities revolving fund shall be deposited by the superintendent in such banks as he or she may select, but any such depository shall furnish a surety bond executed by a surety company or companies authorized to do business in the state of Washington, or collateral eligible as security for deposit of state funds, in at least the full amount of the deposit in each depository bank. Moneys shall be paid from the surplus and donated food commodities revolving fund by voucher and check in such form and in such manner as shall be prescribed by the superintendent.

@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=19.72.170
+title: RCW 19.72.170, Bonds not to fail for want of form or substance
+retrieved: 2026-12-08
+scope: full section
+sha256: 7b385e85e63520f2bfbb2d9b74ddc1de5690706a13cbe2ff1dca7595152c14fc
+---
+RCW 19.72.170
+
+Bonds not to fail for want of form or substance.
+
+No bond required by law, and intended as such bond, shall be void for want of form or substance, recital, or condition; nor shall the principal or surety on such account be discharged, but all the parties thereto shall be held and bound to the full extent contemplated by the law requiring the same, to the amount specified in such bond. In all actions on such defective bond, the plaintiff may state its legal effect, in the same manner as though it were a perfect bond.

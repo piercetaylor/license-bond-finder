@@ -1,0 +1,7 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0000-0099/0083/Sections/0083.18.html
+title: Fla. Stat. 83.18, Distress for rent; trial; verdict; judgment
+retrieved: 2026-12-08
+scope: full section
+sha256: 90eda6a3a9161106f3bab8416e05ff0782c0530c7c78cf130f29d98c13fed72c
+---
+83.18 Distress for rent; trial; verdict; judgment.—If the verdict or the finding of the court is for plaintiff, judgment shall be rendered against defendant for the amount or value of the rental or advances, including interest and costs, and against the surety on defendant’s bond as provided for in s. 83.14, if the property has been restored to defendant, and execution shall issue. If the verdict or the finding of the court is for defendant, the action shall be dismissed and defendant shall have judgment and execution against plaintiff for costs.

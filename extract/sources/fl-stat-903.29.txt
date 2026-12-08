@@ -1,0 +1,7 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0900-0999/0903/Sections/0903.29.html
+title: Fla. Stat. 903.29, Arrest of principal by surety after forfeiture
+retrieved: 2026-12-08
+scope: full section
+sha256: 727773ea7e633186e2523c8f65efa0d0ff6dc31300bf1a52c5e62fedc3387a5d
+---
+903.29 Arrest of principal by surety after forfeiture.—Within 2 years from the date of forfeiture of a bond, the surety may arrest the principal for the purpose of surrendering the principal to the official in whose custody she or he was at the time bail was taken or in whose custody the principal would have been placed had she or he been committed.

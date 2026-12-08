@@ -1,0 +1,7 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0600-0699/0648/Sections/0648.24.html
+title: Fla. Stat. 648.24, Declaration of public policy
+retrieved: 2026-12-08
+scope: full section
+sha256: ae0dc4935333b3c8b86cd8e5d0c3ec37be1593ed72be97afdb9b2c97b6684f07
+---
+648.24 Declaration of public policy.—It is the public policy of this state and the intent of the Legislature that a bond for which fees or premiums are charged must be executed by a bail bond agent licensed pursuant to this chapter in connection with the pretrial or appellate release of a criminal defendant and shall be construed as a commitment by and obligation upon the bail bond agent to ensure that the defendant appears at all subsequent criminal proceedings.

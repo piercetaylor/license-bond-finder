@@ -1,0 +1,11 @@
+url: https://revisor.mo.gov/main/OneSection.aspx?section=108.210
+title: RSMo 108.210, Sale of bonds and purchase of new bonds
+retrieved: 2026-12-08
+scope: full section
+sha256: 757c4399c827eb1a459f75c817d2101fa1208d06b0c93888013e39195a3104b5
+---
+108.210. Sale of bonds and purchase of new bonds. — Whenever the county commission or the governing authorities of any county, city, incorporated town or village, school district, or other political corporation or subdivision of the state shall deem it to be for the best interest of such county, city, incorporated town or village, school district, or other political corporation or subdivision of the state, to sell any bond, note, certificate, or security, so held by it, and to invest the proceeds derived therefrom in other bonds, notes, certificates, or securities authorized by law, they may order their treasurer to make such sale and collect the proceeds therefrom and to invest the same, within the limitations authorized by law, upon such terms and conditions as said county commission or said governing authorities may authorize; provided, that such sale may be ordered without ordering the purchase of any other bonds, notes, certificates or securities.
+
+(RSMo 1939 § 3288, A.L. 1945 p. 1389 § 4)
+
+Prior revisions: 1929 § 2901; 1919 § 1049; 1909 § 1256

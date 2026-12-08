@@ -1,0 +1,9 @@
+url: https://revisor.mo.gov/main/OneSection.aspx?section=411.276
+title: RSMo 411.276, Liability of surety not cumulative
+retrieved: 2026-12-08
+scope: full section
+sha256: 257d45755f4b2e5e5d89452df107bf7a84abee24c81b48a472cb7e553fd7cfb8
+---
+411.276. Liability of surety not cumulative. — In no event shall the liability of the surety on any bond required by section 411.275 accumulate for each successive license period during which the bond is in force. The liability of the surety shall be limited in the aggregate to the face amount of the bond.
+
+(L. 1971 H.B. 180 § 3)

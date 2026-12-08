@@ -1,0 +1,7 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0700-0799/0744/Sections/0744.638.html
+title: Fla. Stat. 744.638, Clerk of the circuit court; fees; duties
+retrieved: 2026-12-08
+scope: full section
+sha256: 69502170a32ca87b805933c2183289eca269a46c412f87cd8a33d1a74a525035
+---
+744.638 Clerk of the circuit court; fees; duties.—Upon the filing of the petition for guardianship, granting of same, and entering decree thereon, the clerk of the circuit court is entitled to the service charge as provided by law, which shall include the cost of recording the petition, bond, and decree and the issuing of letters of guardianship. The certificate of the secretary or the secretary’s authorized representative provided for in s. 744.613 need not be recorded but must be kept in the file. Upon issuing letters of guardianship or letters appointing a guardian for the estate of a minor or incompetent, the clerk of the circuit court shall send to the regional office of the United States Department of Veterans Affairs having jurisdiction in this state two certified copies of the letters and two certified copies of the bond approved by the court, without charge or expense to the estate involved. The clerk of the circuit court shall also send a certified copy of such letters to the property appraiser and to the tax collector in each county in which the ward owns real property.

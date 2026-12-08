@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=18.185.005
+title: RCW 18.185.005, Declaration, intent, construction
+retrieved: 2026-12-08
+scope: full section
+sha256: 3ae6ab18fbe4d14eb3e111b772884942785a37d8de6e2d7682fa9e2b5f6f7241
+---
+RCW 18.185.005
+
+Declaration, intent, construction.
+
+The legislature declares that the licensing of bail bond agents should be uniform throughout the state. Therefore, it is the intent of the legislature to preempt any local regulation of bail bond agents, including licensing fees, but not including local business license fees. Nothing in this chapter limits the discretion of the courts of this state to accept or reject a particular surety or recognizance bond in a particular case.

@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=28B.30.742
+title: RCW 28B.30.742, Washington State University bond retirement fund—Disposition of certain revenues from agricultural college lands
+retrieved: 2026-12-08
+scope: full section
+sha256: 20029c9a36bcfd81484990125a52a9c27f4b209f6045fe3fdfa4d1fc9152b0db
+---
+RCW 28B.30.742
+
+Washington State University bond retirement fund—Disposition of certain revenues from agricultural college lands.
+
+Whenever federal law shall permit all moneys received from the lease or rental of lands set apart by the enabling act for an agricultural college, all interest or income arising from the proceeds of the sale of such lands or of the timber, fallen timber, stone, gravel or other valuable material thereon, except for investment income derived pursuant to RCW 43.84.080 and, less the allocation to the state investment board expense account pursuant to RCW 43.33A.160; and all moneys received as interest on deferred payments on contracts for the sale of such lands shall be deposited in the Washington State University bond retirement fund to be expended for the purposes set forth in RCW 28B.30.740.

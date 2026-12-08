@@ -1,0 +1,13 @@
+url: https://revisor.mo.gov/main/OneSection.aspx?section=324.2166
+title: RSMo 324.2166, Bonds of one thousand dollars or less — fee — additional fee — prohibited
+retrieved: 2026-12-08
+scope: full section
+sha256: 2f0fec37a66aa2d614197e05dbfa6c834ae89363b0889f4d41afd09de0a63843
+---
+324.2166. Bonds of one thousand dollars or less — fee — additional fee — prohibited. — When issuing bonds of one thousand dollars or less, licensed bail bond agents or general bail bond agents may charge a minimum premium of fifty dollars. In connection with such bonds no bail bond agent, general bail bond agent, or corporation shall charge or receive any additional fee for investigations or services rendered in connection with the execution of the bond.
+
+(L. 1983 S.B. 363 § 11, A.L. 2026 S.B. 1421)
+
+Transferred 2026; formerly 374.775
+
+Severability clause, see § 1.1010

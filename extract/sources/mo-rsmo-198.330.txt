@@ -1,0 +1,9 @@
+url: https://revisor.mo.gov/main/OneSection.aspx?section=198.330
+title: RSMo 198.330, Records of district — officers and employees to give bond
+retrieved: 2026-12-08
+scope: full section
+sha256: 262e91213dd0530805949bc1f46697d33fb273d538a09746b01e1eeeafb9ae62
+---
+198.330. Records of district — officers and employees to give bond. — The board shall provide for the proper and safe keeping of its permanent records and for the recording of the corporate action of the district. It shall keep a true and accurate account of its receipts and an annual audit shall be made of its books, records and accounts. All officers and employees authorized to receive or retain the custody of money or to sign vouchers, checks, warrants or evidences of indebtedness binding upon the district shall furnish surety bond for the faithful performance of their duties and the faithful accounting for all moneys that may come into their hands in an amount to be fixed and in a form to be approved by the board.
+
+(L. 1963 p. 368 § 15)

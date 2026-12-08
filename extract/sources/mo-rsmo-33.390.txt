@@ -1,0 +1,11 @@
+url: https://revisor.mo.gov/main/OneSection.aspx?section=33.390
+title: RSMo 33.390, Bond to accompany statement — nature and amount of obligation
+retrieved: 2026-12-08
+scope: full section
+sha256: 999ab8f5e939238ac3689b106f9b02f084a66ca1b805ebc9169228fe5c4c4e70
+---
+33.390. Bond to accompany statement — nature and amount of obligation. — The said application shall also be accompanied by a bond, to be given by such owner or owners, on unencumbered real estate within this state, or bonds of the United States or of the state of Missouri, or indemnity or surety bond in double the amount of the principal and unpaid interest of said bond or bonds at the time of application, conditioned to save the state harmless from all damages or loss by reason of such issue of duplicates or warrants, which said bonds shall be approved by the board of fund commissioners, and shall be filed in the office of the fund commissioners; and suit may be brought upon said bond in behalf of the state at any time within ten years after the original bond or coupons shall be presented for payment.
+
+(RSMo 1939 § 13076, A.L. 1945 p. 1428 § 93)
+
+Prior revisions: 1929 § 11459; 1919 § 13365; 1909 § 11866

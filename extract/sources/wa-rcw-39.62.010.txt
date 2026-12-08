@@ -1,0 +1,19 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=39.62.010
+title: RCW 39.62.010, Definitions
+retrieved: 2026-12-08
+scope: full section
+sha256: deb944b574bd5889f7df1422b03c352e9e5abd927867cc8a352a45ab85f1c5a1
+---
+RCW 39.62.010
+
+Definitions.
+
+As used in this chapter:
+
+(1) "Public security" means a bond, note, certificate of indebtedness, or other obligation for the payment of money, issued by this state or by any of its departments, agencies, counties, cities, towns, municipal corporations, junior taxing districts, school districts, or other instrumentalities or by any of its political subdivisions.
+
+(2) "Instrument of payment" means a check, draft, warrant, or order for the payment, delivery, or transfer of funds.
+
+(3) "Authorized officer" means any official of this state or any of its departments, agencies, counties, cities, towns, municipal corporations, junior taxing districts, school districts, or other instrumentalities or any of its political subdivisions whose signature to a public security or instrument of payment is required or permitted.
+
+(4) "Facsimile signature" means a reproduction by engraving, imprinting, stamping, or other means of the manual signature of an authorized officer.

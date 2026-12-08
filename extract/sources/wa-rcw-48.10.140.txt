@@ -1,0 +1,15 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=48.10.140
+title: RCW 48.10.140, Attorney's bond
+retrieved: 2026-12-08
+scope: full section
+sha256: dece0acd7d7effe16b60fb0f736fe9c05bab09b28b6237e2e1b360847a7a46f0
+---
+RCW 48.10.140
+
+Attorney's bond.
+
+(1) Concurrently with the filing of the declaration provided for in RCW 48.10.090, (or, if an existing domestic reciprocal insurer, within ninety days after the effective date of this code) the attorney of a domestic reciprocal shall file with the commissioner a bond running to the state of Washington. The bond shall be executed by the attorney and by an authorized corporate surety, and shall be subject to the commissioner's approval.
+
+(2) The bond shall be in the penal sum of twenty-five thousand dollars, conditioned that the attorney will faithfully account for all moneys and other property of the insurer coming into his or her hands, and that he or she will not withdraw or appropriate for his or her own use from the funds of the insurer any moneys or property to which he or she is not entitled under the power of attorney.
+
+(3) The bond shall provide that it is not subject to cancellation unless thirty days advance notice in writing of intent to cancel is given to both the attorney and the commissioner.

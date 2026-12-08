@@ -1,0 +1,13 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0800-0899/0817/Sections/0817.706.html
+title: Fla. Stat. 817.706, Actions for damages
+retrieved: 2026-12-08
+scope: full section
+sha256: 647e626a9d61947b24d1acbcd7374bd68cf76bf1e9c31d6e732922e0f5eed1d4
+---
+817.706 Actions for damages.—
+
+(1) Any buyer injured by a violation of this part may bring an action for recovery of damages. Judgment shall be entered for actual damages, but in no case less than the amount paid by the buyer to the credit service organization, plus reasonable attorney’s fees and costs. An award may also be entered for punitive damages.
+
+(2) Any buyer injured by a violation of this part may bring an action against the surety bond or trust account of the credit service organization.
+
+(3) The remedies provided under this part are in addition to any other procedures or remedies for any violation or conduct provided for in any other law.

@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=7.40.090
+title: RCW 7.40.090, Bond for injunction after temporary restraining order
+retrieved: 2026-12-08
+scope: full section
+sha256: bf37fefc75f937f6f16753a514220d8e24e34a89ca5f95010ad96700418c04e9
+---
+RCW 7.40.090
+
+Bond for injunction after temporary restraining order.
+
+When an injunction is granted upon the hearing, after a temporary restraining order, the plaintiff shall not be required to enter into a second bond, unless the former shall be deemed insufficient, but the plaintiff and his or her surety shall remain liable upon his or her original bond.

@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=48.28.030
+title: RCW 48.28.030, Judicial bonds—Premium as part of recoverable costs
+retrieved: 2026-12-08
+scope: full section
+sha256: d62b43e80a6769802708a2a71f159d3e443413211bf4fa93d08403b80173db24
+---
+RCW 48.28.030
+
+Judicial bonds—Premium as part of recoverable costs.
+
+In any proceeding the party entitled to recover costs may include therein such reasonable sum as was paid to such surety insurer as premium for any bond or undertaking required therein, and as may be allowed by the court having jurisdiction of such proceeding.

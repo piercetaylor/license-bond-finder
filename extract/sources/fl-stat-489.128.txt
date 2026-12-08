@@ -1,0 +1,19 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0400-0499/0489/Sections/0489.128.html
+title: Fla. Stat. 489.128, Contracts entered into by unlicensed contractors unenforceable
+retrieved: 2026-12-08
+scope: full section
+sha256: cab527cf1c73250e927b6ee066b4413b02fa6971be2aa54d3ef4d5cebe02ab26
+---
+489.128 Contracts entered into by unlicensed contractors unenforceable.—
+
+(1) As a matter of public policy, contracts entered into on or after October 1, 1990, by an unlicensed contractor shall be unenforceable in law or in equity by the unlicensed contractor.
+
+(a) For purposes of this section, an individual is unlicensed if the individual does not have a license required by this part concerning the scope of the work to be performed under the contract. A business organization is unlicensed if the business organization does not have a primary or secondary qualifying agent in accordance with this part concerning the scope of the work to be performed under the contract. For purposes of this section, if a state license is not required for the scope of work to be performed under the contract, the individual performing that work is not considered unlicensed.
+
+(b) For purposes of this section, an individual or business organization may not be considered unlicensed for failing to have a business tax receipt issued under the authority of chapter 205.
+
+(c) For purposes of this section, a contractor shall be considered unlicensed only if the contractor was unlicensed on the effective date of the original contract for the work, if stated therein, or, if not stated, the date the last party to the contract executed it, if stated therein. If the contract does not establish such a date, the contractor shall be considered unlicensed only if the contractor was unlicensed on the first date upon which the contractor provided labor, services, or materials under the contract.
+
+(2) Notwithstanding any other provision of law to the contrary, if a contract is rendered unenforceable under this section, no lien or bond claim shall exist in favor of the unlicensed contractor for any labor, services, or materials provided under the contract or any amendment thereto.
+
+(3) This section shall not affect the rights of parties other than the unlicensed contractor to enforce contract, lien, or bond remedies. This section shall not affect the obligations of a surety that has provided a bond on behalf of an unlicensed contractor. It shall not be a defense to any claim on a bond or indemnity agreement that the principal or indemnitor is unlicensed for purposes of this section.

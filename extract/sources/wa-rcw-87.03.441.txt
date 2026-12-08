@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=87.03.441
+title: RCW 87.03.441, Temporary funds
+retrieved: 2026-12-08
+scope: full section
+sha256: cc8fe7334190a27f4c143e1691923224cfe6d133bab7df4ae25282465824ece1
+---
+RCW 87.03.441
+
+Temporary funds.
+
+The directors may provide by resolution that the secretary may deposit the following temporary funds in a local bank in the name of the district: (1) A fund to be known as "general fund" in which shall be deposited all moneys received from the sale of land, except such portion thereof as may be obligated for bond redemption, and all rentals, tolls, and all miscellaneous collections. This fund shall be transmitted to the district treasurer or disbursed in such manner as the directors may designate. (2) A fund to be known as "fiscal fund" in which shall be deposited all collections made by the district as fiscal agent of the United States. (3) A "revolving fund" in such amount as the directors shall by resolution determine, acquired by the issue of coupon or registered warrants or by transfer of funds by warrant drawn upon the expense fund. This fund may be disbursed by check signed by the secretary or such other person as the board may designate, in the payment of such expenditures as the board may deem necessary. This fund shall be reimbursed by submitting copies of approved vouchers and/or copy of payrolls to the county auditor with a claim voucher specifying the fund upon which warrants for such reimbursements shall be drawn. The warrants for such reimbursements shall be made out by the auditor to the "secretary's revolving fund."

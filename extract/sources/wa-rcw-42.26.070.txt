@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=42.26.070
+title: RCW 42.26.070, Custodian of petty cash account—Bond
+retrieved: 2026-12-08
+scope: full section
+sha256: a14ae0acffcf100d0d1cbcc14c4170675d904f5b4bb0e3f5062a13b7fa932fe2
+---
+RCW 42.26.070
+
+Custodian of petty cash account—Bond.
+
+The head of the agency or an employee designated by him or her shall have full responsibility as custodian for the petty cash account and its proper use under this chapter and applicable regulations of the director of financial management. The custodian of the petty cash account shall be covered by a surety bond in the full amount of the account at all times and all advances to it, conditioned upon the proper accounting for and legal expenditure of all such funds, in addition to other conditions required by law.

@@ -1,0 +1,11 @@
+url: https://revisor.mo.gov/main/OneSection.aspx?section=644.511
+title: RSMo 644.511, Additional bonds, how registered
+retrieved: 2026-12-08
+scope: full section
+sha256: c29c1a58ae2e92f3578d9e1f7b42912953a0019d2ebcfeabbf1d3c728bb1ed76
+---
+644.511. Additional bonds, how registered. — When the bonds shall have been issued, they shall be registered in the office of the state auditor in a book to be provided by him for that purpose, and he shall endorse on each bond his certificate that in the issuance thereof all of the conditions of the law have been complied with, and shall sign such certificate and authenticate the same with the seal of his office.
+
+(L. 1973 S.B. 286 § 3)
+
+Effective 7-23-73

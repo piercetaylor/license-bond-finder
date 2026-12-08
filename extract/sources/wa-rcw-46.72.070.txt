@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=46.72.070
+title: RCW 46.72.070, Certificate—Fee
+retrieved: 2026-12-08
+scope: full section
+sha256: c742c23e19b31f21f06196be58740403643dccedc6a3e96561ff90da9082b845
+---
+RCW 46.72.070
+
+Certificate—Fee.
+
+The director shall approve and file all bonds and policies of insurance. The director shall, upon receipt of fees and after approving the bond or policy, furnish the owner with an appropriate certificate which must be carried in a conspicuous place in the vehicle at all times during for hire operation. A for hire operator shall secure a certificate for each for hire vehicle operated and pay therefor a fee for each vehicle so registered. Such permit or certificate shall expire on June 30th of each year, and may be annually renewed upon payment of a fee.

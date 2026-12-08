@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=46.80.100
+title: RCW 46.80.100, Cancellation of bond
+retrieved: 2026-12-08
+scope: full section
+sha256: 1dac019ecfb817697ef0e8a2b53120e2109d0a42ce0737a3cde116d6a40ba228
+---
+RCW 46.80.100
+
+Cancellation of bond.
+
+If, after issuing a vehicle wrecker's license, the bond is canceled by the surety in a method provided by law, the department shall immediately notify the principal covered by the bond and afford the principal the opportunity of obtaining another bond before the termination of the original. If the principal fails, neglects, or refuses to obtain a replacement, the director may cancel or suspend the vehicle wrecker's license. Notice of cancellation of the bond may be accomplished by sending a notice by first-class mail using the last known address in department records for the principal covered by the bond and recording the transmittal on an affidavit of first-class mail.

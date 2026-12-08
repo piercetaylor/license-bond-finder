@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=46.30.040
+title: RCW 46.30.040, Providing false evidence of financial responsibility—Penalty
+retrieved: 2026-12-08
+scope: full section
+sha256: b4d3581462f96a6ba3dd99d679d553b0bd736b33a4318b059ed3c7d3d27f925e
+---
+RCW 46.30.040
+
+Providing false evidence of financial responsibility—Penalty.
+
+Any person who knowingly provides false evidence of financial responsibility to a law enforcement officer or to a court, including an expired or canceled insurance policy, bond, or certificate of deposit is guilty of a misdemeanor.

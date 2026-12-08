@@ -1,0 +1,15 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=36.88.330
+title: RCW 36.88.330, Warrants—Issuance—Priority—Acceptance
+retrieved: 2026-12-08
+scope: full section
+sha256: b6224b3b8405b6f70dc41c38116363e3c387259afbf8df5d7d6de427e470a499
+---
+RCW 36.88.330
+
+Warrants—Issuance—Priority—Acceptance.
+
+The board may provide by resolution for the issuance of warrants in payment of the costs and expenses of any project, payable out of the county road improvement fund. The warrants shall be redeemed either in cash or by bonds for the same project authorized by the resolution.
+
+All warrants issued against any such improvement fund shall be claims and liens against said fund prior and superior to any right, lien or claim of any surety upon the bond given to the county by or for the contract to secure the performance of his or her contract or to secure the payment of persons who have performed work thereon, furnished materials therefor, or furnished provisions and supplies for the carrying on of the work.
+
+The county treasurer may accept warrants against any county road improvement fund upon such conditions as the board may prescribe in payment of: (1) Assessments levied to supply that fund in due order of priority; (2) judgments rendered against property owners who have become delinquent in the payment of assessments to that fund; and (3) certificates of purchase in cases where property of delinquents has been sold under execution or at tax sale for failure to pay assessments levied to supply that fund.

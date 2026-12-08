@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=7.40.080
+title: RCW 7.40.080, Injunction bond
+retrieved: 2026-12-08
+scope: full section
+sha256: 4e2ca6171d7a34c4871413bfc45ecfb4c04a46fd4d9534c0112ef5501a4eda78
+---
+RCW 7.40.080
+
+Injunction bond.
+
+No injunction or restraining order shall be granted until the party asking it shall enter into a bond, in such a sum as shall be fixed by the court or judge granting the order, with surety to the satisfaction of the clerk of the superior court, to the adverse party affected thereby, conditioned to pay all damages and costs which may accrue by reason of the injunction or restraining order. The sureties shall, if required by the clerk, justify as provided by law, and until they so justify, the clerk shall be responsible for their sufficiency. The court in its sound discretion may waive the required bond in situations in which a person's health or life would be jeopardized.

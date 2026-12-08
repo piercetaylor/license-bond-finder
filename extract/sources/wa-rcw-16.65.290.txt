@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=16.65.290
+title: RCW 16.65.290, Licensee's failure to pay vendor, consignor—Settlement, compromise of claims—Demand on bond—Discharge
+retrieved: 2026-12-08
+scope: full section
+sha256: 88de3510f7359061fa177e9cdd532df407ca657402c4d6c726deb0926efbc314
+---
+RCW 16.65.290
+
+Licensee's failure to pay vendor, consignor—Settlement, compromise of claims—Demand on bond—Discharge.
+
+Upon ascertaining all claims and statements in the manner herein set forth, the director may then make demand upon the bond on behalf of those claimants whose statements have been filed, and shall have the power to settle or compromise said claims with the surety company on the bond, and is empowered in such cases to execute and deliver a release and discharge of the bond involved.

@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=68.50.080
+title: RCW 68.50.080, Certificate and bond before receiving bodies
+retrieved: 2026-12-08
+scope: full section
+sha256: 8185a2e57135bf1f1176f5642f1c94a04e7f2a555e0b540b200c1529b50e822b
+---
+RCW 68.50.080
+
+Certificate and bond before receiving bodies.
+
+Every physician or surgeon before receiving the dead body must give to the board or officer surrendering the same to him or her a certificate from the medical society of the county in which he or she resides, or if there is none, from the board of supervisors of the same, that he or she is a fit person to receive such dead body. He or she must also give a bond with two sureties, that each body so by him or her received will be used only for the promotion of anatomical science, and that it will be used for such purpose in this state only, and so as in no event to outrage the public feeling.

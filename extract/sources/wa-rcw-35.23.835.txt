@@ -1,0 +1,15 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=35.23.835
+title: RCW 35.23.835, Code city retaining former second-class city plan—Oath and bond of officers
+retrieved: 2026-12-08
+scope: full section
+sha256: 1d381fa6760aac6c035086e09d259c6930d1af789ac038a58c530da00b3c0604
+---
+RCW 35.23.835
+
+Code city retaining former second-class city plan—Oath and bond of officers.
+
+Before entering upon official duties and within ten days after receiving notice of being elected or appointed to city office, every officer of a city initially classified as a second-class city prior to January 1, 1993, that retained its second-class city plan of government when the city reorganized as a noncharter code city shall qualify by taking the oath of office and by filing such bond duly approved as may be required. The oath of office shall be filed with the county auditor. If no notice of election or appointment was received, the officer must qualify on or before the date fixed for the assumption of the duties of the office. The city council shall fix the amount of all official bonds and may designate what officers shall be required to give bonds in addition to those required to do so by statute.
+
+All official bonds shall be approved by the city council and when so approved shall be filed with the city clerk except the city clerk's which shall be filed with the mayor. No city officer shall be eligible as a surety upon any bond running to the city as obligee.
+
+The city council may require a new or additional bond of any officer whenever it deems it expedient.

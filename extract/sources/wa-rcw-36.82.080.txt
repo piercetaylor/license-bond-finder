@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=36.82.080
+title: RCW 36.82.080, Purpose for which road fund can be used—Payment of bond or warrant interest and principal
+retrieved: 2026-12-08
+scope: full section
+sha256: f200afb235ed6ccdf2ffa6cc4ed65969714d0e1e777e6fc21c20c8f6bcbc7792
+---
+RCW 36.82.080
+
+Purpose for which road fund can be used—Payment of bond or warrant interest and principal.
+
+The payment of interest or principal on general obligation county road bonds, or retirement of registered warrants both as to principal and interest when such warrants have been issued for a proper county road purpose, are declared to be a proper county road purpose.

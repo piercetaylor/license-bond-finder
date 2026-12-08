@@ -1,0 +1,13 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0600-0699/0631/Sections/0631.1521.html
+title: Fla. Stat. 631.1521, Actions by and against the receiver
+retrieved: 2026-12-08
+scope: full section
+sha256: 631c965a2e1ac8aa4a260c0b551bd88813e2dcb92d84c5fee8a795b6c801e210
+---
+631.1521 Actions by and against the receiver.—
+
+(1) An allegation by the receiver of improper or fraudulent conduct against any person may not be the basis of a defense by a third party to the enforcement of a contractual obligation owed to the insurer. This section does not bar a third party from the right to raise a defense that the conduct was materially and substantially related to the contractual obligation for which enforcement is sought.
+
+(2) A prior wrongful or negligent action of any present or former officer, manager, director, trustee, owner, employee, or agent of the insurer may not be asserted as a defense to a claim by the receiver under a theory of estoppel, comparative fault, intervening cause, proximate cause, reliance, mitigation of damages, or otherwise. However, the affirmative defense of fraud in the inducement may be asserted against the receiver in a claim based on a contract; and a principal under a surety bond or a surety undertaking is entitled to credit for the value of any property pledged to secure the reimbursement obligation against any reimbursement obligation to the receiver, to the extent that the receiver has possession or control of the property, or that the insurer or its agents misappropriated such property, which includes, but is not limited to, the commingling of such property. Evidence of fraud in the inducement is admissible only if it is contained in the records of the insurer.
+
+(3) An action or inaction by an insurance regulatory authority may not be asserted as a defense to a claim by the department.

@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=47.28.090
+title: RCW 47.28.090, Opening of bids and award of contract—Deposit
+retrieved: 2026-12-08
+scope: full section
+sha256: a150d0fc82eeb42e7feb5f64fdf08137001461954b7573e601d836402fc6265b
+---
+RCW 47.28.090
+
+Opening of bids and award of contract—Deposit.
+
+At the time and place named in the call for bids the department of transportation shall publicly open and read the final figure in each of the bid proposals that have been properly filed and read only the unit prices of the three lowest bids, and shall award the contract to the lowest responsible bidder unless the department has, for good cause, continued the date of opening bids to a day certain, or rejected that bid. Any bid may be rejected if the bidder has previously defaulted in the performance of and failed to complete a written public contract, or has been convicted of a crime arising from a previous public contract. If the lowest responsible bidder fails to meet the provisions or specifications requiring compliance with chapter 39.19 RCW and the rules adopted to implement that chapter, the department may award the contract to the next lowest responsible bidder which does meet the provisions or specifications or may reject all bids and readvertise. All bids shall be under sealed cover and accompanied by deposit in cash, certified check, cashier's check, or surety bond in an amount equal to five percent of the amount of the bid, and a bid shall not be considered unless the deposit is enclosed with it.

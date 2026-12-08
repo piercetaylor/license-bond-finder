@@ -1,0 +1,7 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0900-0999/0903/Sections/0903.045.html
+title: Fla. Stat. 903.045, Nature of criminal surety bail bonds
+retrieved: 2026-12-08
+scope: full section
+sha256: a3ea84457d5ca36d7f63816752049bf93dce511fea3f9e87badf1165d4444323
+---
+903.045 Nature of criminal surety bail bonds.—It is the public policy of this state and the intent of the Legislature that a criminal surety bail bond, executed by a bail bond agent licensed pursuant to chapter 648 in connection with the pretrial or appellate release of a criminal defendant, shall be construed as a commitment by and an obligation upon the bail bond agent to ensure that the defendant appears at all criminal proceedings for which the surety bond is posted.

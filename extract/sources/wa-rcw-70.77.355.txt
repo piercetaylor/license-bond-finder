@@ -1,0 +1,13 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=70.77.355
+title: RCW 70.77.355, General license for public display—Surety bond or insurance—Filing of license certificate with local permit application
+retrieved: 2026-12-08
+scope: full section
+sha256: c97ae28db2fc87effd92f98b6933927a35ae61ed1c2504ad3f02b98e5ed23a50
+---
+RCW 70.77.355
+
+General license for public display—Surety bond or insurance—Filing of license certificate with local permit application.
+
+(1) Any adult person may secure a general license from the chief of the Washington state patrol, through the director of fire protection, for the public display of fireworks within the state of Washington. A general license is subject to the provisions of this chapter relative to the securing of local permits for the public display of fireworks in any city or county, except that in lieu of filing the bond or certificate of public liability insurance with the appropriate local official under RCW 70.77.260 as required in RCW 70.77.285, the same bond or certificate shall be filed with the chief of the Washington state patrol, through the director of fire protection. The bond or certificate of insurance for a general license in addition shall provide that: (a) The insurer will not cancel the insured's coverage without fifteen days prior written notice to the chief of the Washington state patrol, through the director of fire protection; (b) the duly licensed pyrotechnic operator required by law to supervise and discharge the public display, acting either as an employee of the insured or as an independent contractor and the state of Washington, its officers, agents, employees, and servants are included as additional insureds, but only insofar as any operations under contract are concerned; and (c) the state is not responsible for any premium or assessments on the policy.
+
+(2) The chief of the Washington state patrol, through the director of fire protection, may issue such general licenses. The holder of a general license shall file a certificate from the chief of the Washington state patrol, through the director of fire protection, evidencing the license with any application for a local permit for the public display of fireworks under RCW 70.77.260.

@@ -1,0 +1,17 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=15.54.470
+title: RCW 15.54.470, Violations—Department discretion—Duty of prosecuting attorney—Injunctions
+retrieved: 2026-12-08
+scope: full section
+sha256: 05c4b3b7cddbca65eccf1a20ff800f6a3a463262608a1785e61194f838e368b9
+---
+RCW 15.54.470
+
+Violations—Department discretion—Duty of prosecuting attorney—Injunctions.
+
+(1) Except for violations of RCW 15.54.500, any person who violates any provision of this chapter shall be guilty of a misdemeanor, and the fines collected shall be disposed of as provided under RCW 15.54.480.
+
+(2) Nothing in this chapter shall be considered as requiring the department to report for prosecution or to cancel the registration of a commercial fertilizer product or to stop the sale of fertilizers for violations of this chapter, when violations are of a minor character, and/or when the department believes that the public interest will be served and protected by a suitable notice of the violation in writing.
+
+(3) It shall be the duty of each prosecuting attorney to whom any violation of this chapter is reported, to cause appropriate proceedings to be instituted and prosecuted in a court of competent jurisdiction without delay. Before the department reports a violation of this chapter for such prosecution, an opportunity shall be given the distributor to present his or her view in writing or orally to the department.
+
+(4) The department is hereby authorized to apply for, and the court authorized to grant, a temporary or permanent injunction restraining any person from violating or continuing to violate any of the provisions of this chapter or any rule adopted under this chapter, notwithstanding the existence of any other remedy at law. Any such injunction shall be issued without bond.

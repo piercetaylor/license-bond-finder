@@ -1,0 +1,9 @@
+url: https://revisor.mo.gov/main/OneSection.aspx?section=512.100
+title: RSMo 512.100, Supersedeas bond — enforcement
+retrieved: 2026-12-08
+scope: full section
+sha256: f03ee2ea4900935a47cd1970a7583b2c34c60180153b739575b89dbbe83ada95
+---
+512.100. Supersedeas bond — enforcement. — By entering into a supersedeas bond, the surety submits himself to the jurisdiction of the trial court and his liability may be enforced on motion for judgment thereon, without the necessity of an independent action. A copy of the motion, and such additional notice of the motion as the court requires shall be served like a summons upon a surety who resides and can be found in the county where the judgment was entered, or who maintains an office and agent in said county where and upon whom such service may be made. If the surety is not a resident who can be found in said county, or if he maintains no office and agent for service there, at the time such motion is filed, by entering into such bond he shall be deemed to have irrevocably appointed the clerk of the trial court his agent upon whom any papers affecting his liability on the bond may be served; and the clerk shall forthwith mail copies of any such papers to such surety to his last known address, by registered mail.
+
+(L. 1943 p. 353 § 134)

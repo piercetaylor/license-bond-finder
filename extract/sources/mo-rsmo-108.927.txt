@@ -1,0 +1,11 @@
+url: https://revisor.mo.gov/main/OneSection.aspx?section=108.927
+title: RSMo 108.927, Bonds, how registered
+retrieved: 2026-12-08
+scope: full section
+sha256: f134bba196016e22e81170f0ec96366f5a598094537d4fb289ffd7dfaeb67306
+---
+108.927. Bonds, how registered. — When the bonds shall have been issued, they shall be registered in the office of the state auditor in a book to be provided by him for that purpose, and he shall endorse on each bond his certificate that in the issuance thereof all of the conditions of the law have been complied with, and shall sign such certificate and authenticate the same with the seal of his office.
+
+(L. 1995 S.B. 21)
+
+Effective 2-09-95

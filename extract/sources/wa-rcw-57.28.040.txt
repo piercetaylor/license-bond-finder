@@ -1,0 +1,13 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=57.28.040
+title: RCW 57.28.040, Notice of hearing—Bond for costs
+retrieved: 2026-12-08
+scope: full section
+sha256: ece570c60f0230eb9817d2d4597ee655f51cdda70037d6857d9f20807a215631
+---
+RCW 57.28.040
+
+Notice of hearing—Bond for costs.
+
+Upon receipt by the board of commissioners of a petition and certificate of sufficiency of the auditor, or if the petition is signed by landowners and the board of commissioners is satisfied as to the sufficiency of the signatures thereon, it shall at a regular or special meeting fix a date for hearing on the petition and give notice that the petition has been filed, stating the time and place of the meeting of the board of commissioners at which the petition will be heard and setting forth the boundaries of the territory proposed to be withdrawn. The notice shall be published at least once a week for two successive weeks in a newspaper of general circulation therein, and if no such newspaper is printed in the county, then in some newspaper of general circulation in the county and district. Any additional notice of the hearing may be given as the board of commissioners may by resolution direct.
+
+Prior to fixing the time for a hearing on any such petition, the board of commissioners in its discretion may require the petitioners to furnish a satisfactory bond conditioned that the petitioners shall pay all costs incurred by the district in connection with the petition, including the cost of an election if one is held pursuant thereto, and should the petitioners fail or refuse to post such a bond, if one is required by the district board of commissioners, then there shall be no duty on the part of the board of commissioners to act upon the petition.

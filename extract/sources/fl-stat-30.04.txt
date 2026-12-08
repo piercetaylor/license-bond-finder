@@ -1,0 +1,7 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0000-0099/0030/Sections/0030.04.html
+title: Fla. Stat. 30.04, Justification of sureties
+retrieved: 2026-12-08
+scope: full section
+sha256: 07eff31826f05111c807f1ee197903002cc54d367dfd0d253d966d2f3105de49
+---
+30.04 Justification of sureties.—Each surety upon such bond shall make an affidavit that he or she is a resident of the county for which the officer is to be commissioned, and that the surety has sufficient visible property therein, unencumbered and not exempt from sale under legal process, to make good his or her bond.

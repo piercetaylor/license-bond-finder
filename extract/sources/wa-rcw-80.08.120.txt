@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=80.08.120
+title: RCW 80.08.120, Penalty against individuals
+retrieved: 2026-12-08
+scope: full section
+sha256: 3f3cbee0b6a8e2e52abae902de26b3a6db9ed4d6e555eff65a1155779bc10302
+---
+RCW 80.08.120
+
+Penalty against individuals.
+
+Every officer, agent, or employee of a public service company, and every other person who knowingly authorizes, directs, aids in, issues or executes, or causes to be issued or executed, any stock or stock certificate or other evidence of interest or ownership, or bond, note or other evidence of indebtedness contrary to the provisions of this chapter, or who knowingly makes any false statement or representation or with knowledge of its falsity files or causes to be filed with the commission any false statement or representation, or causes or assists to be applied the proceeds or any part thereof, from the sale of any stock or stock certificate or other evidence of interest or ownership, or bond, note or other evidence of indebtedness, to any purpose not allowed by this chapter, or who, with knowledge that any stock or stock certificate or other evidence of interest or ownership, or bond, note or other evidence of indebtedness, has been issued or executed in violation of any of the provisions of this chapter, negotiates, or causes the same to be negotiated, shall be guilty of a gross misdemeanor.

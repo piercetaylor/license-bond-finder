@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=10.19.150
+title: RCW 10.19.150, Liability of surety, limitation
+retrieved: 2026-12-08
+scope: full section
+sha256: 7b4693c7c429510bceb710340593e4e5d0a7f92f4c3ef90cae3ef469ece8a72a
+---
+RCW 10.19.150
+
+Liability of surety, limitation.
+
+The liability of the surety is limited to the amount of the bond when acting within the scope of the surety's duties in issuing the bond.

@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=17.21.180
+title: RCW 17.21.180, Commercial pesticide applicator license—Suspension of license for failure to meet financial responsibility criteria
+retrieved: 2026-12-08
+scope: full section
+sha256: a50e0585394e55330c8fb4c6e6cd167c0837ede757108f38f36ee57e19a1107a
+---
+RCW 17.21.180
+
+Commercial pesticide applicator license—Suspension of license for failure to meet financial responsibility criteria.
+
+The commercial pesticide applicator license shall, whenever the licensee's surety bond or insurance policy is reduced below the requirements of RCW 17.21.170 or whenever the commercial applicator has not supplied evidence of financial responsibility, as required by RCW 17.21.160 and 17.21.170, by the expiration date of the previous policy or surety bond, be automatically suspended until such licensee's surety bond or insurance policy again meets the requirements of RCW 17.21.170. In addition, the director may pick up such licensee's license plates during such period of automatic suspension and return them only at such time as the licensee has furnished written proof that he or she is in compliance with the provisions of RCW 17.21.170.

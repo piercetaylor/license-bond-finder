@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=42.08.050
+title: RCW 42.08.050, Recoveries limited to amount of bond
+retrieved: 2026-12-08
+scope: full section
+sha256: 3f3f20f260911600cb34abfcc03e1b671a1668520c33b4b0c9adb446787cc473
+---
+RCW 42.08.050
+
+Recoveries limited to amount of bond.
+
+In an action upon an official bond, if judgments have been recovered against the surety therein other than by confession, equal in the aggregate to the penalty or any part thereof of such bond, and if such recovery be established on the trial, judgment shall not be given against such surety for an amount exceeding such penalty, or such portion thereof as is not already recovered against him or her.

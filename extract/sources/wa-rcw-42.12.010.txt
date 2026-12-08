@@ -1,0 +1,29 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=42.12.010
+title: RCW 42.12.010, Causes of vacancy
+retrieved: 2026-12-08
+scope: full section
+sha256: 545de0d70b5b37f5ac63f53bbd4f6a9ac06a51e7df9106efae6c61c2968b0f7d
+---
+RCW 42.12.010
+
+Causes of vacancy.
+
+Every elective office shall become vacant on the happening of any of the following events:
+
+(1) The death of the incumbent;
+
+(2) The resignation of the incumbent. A vacancy caused by resignation shall be deemed to occur upon the effective date of the resignation;
+
+(3) The removal of the incumbent;
+
+(4) Except as provided in *RCW 3.46.067 and 3.50.057, the incumbent ceasing to be a legally registered voter of the district, county, city, town, or other municipal or quasi municipal corporation from which the incumbent shall have been elected or appointed, including where applicable the council district, commissioner district, or ward from which the incumbent shall have been elected or appointed;
+
+(5) The incumbent's conviction of a felony, or of any offense involving a violation of the incumbent's official oath;
+
+(6) The incumbent's refusal or neglect to take their oath of office, or to give or renew their official bond, or to deposit such oath or bond within the time prescribed by law;
+
+(7) The decision of a competent tribunal declaring void the incumbent's election or appointment;
+
+(8) Whenever a judgment shall be obtained against that incumbent for breach of the condition of their official bond; or
+
+(9) Whenever an elected law enforcement official does not maintain certification as required under chapter 43.101 RCW, has been decertified pursuant to a final decision by the criminal justice training commission under chapter 43.101 RCW or a final decision on appeal, or if the other requirements of RCW 36.28.025 have not been met or have not been complied with while in office.

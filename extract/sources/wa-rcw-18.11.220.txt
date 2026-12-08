@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=18.11.220
+title: RCW 18.11.220, Rights of clients
+retrieved: 2026-12-08
+scope: full section
+sha256: f7f7ee4aa9c6c408f32b6031d621aedc4800942704af06c32da99de87dea3896
+---
+RCW 18.11.220
+
+Rights of clients.
+
+The client of an auctioneer or auction company has a right to (1) an accounting for any money that the auctioneer or auction company receives from the sale of the client's goods, (2) payment of all money due to the client within twenty-one calendar days unless the parties have mutually agreed in writing to another time of payment, and (3) bring an action against the surety bond or other security filed in lieu of the surety bond for any violation of this chapter or the rules adopted pursuant to this chapter.

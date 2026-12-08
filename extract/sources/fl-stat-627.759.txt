@@ -1,0 +1,7 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0600-0699/0627/Sections/0627.759.html
+title: Fla. Stat. 627.759, Estoppel to deny power
+retrieved: 2026-12-08
+scope: full section
+sha256: 4c79d13abb23e8c4eef0be48eac7b6610abd67bb06305792541e8f520312465d
+---
+627.759 Estoppel to deny power.—Any surety insurer which executes any bond or undertaking of surety under this part shall be estopped from denying its corporate or other power to execute such bond or assume such liability in any proceeding to enforce the liability which it has assumed.

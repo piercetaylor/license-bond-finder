@@ -1,0 +1,7 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0500-0599/0561/Sections/0561.371.html
+title: Fla. Stat. 561.371, Bond for payment of taxes by spirituous liquor distributors
+retrieved: 2026-12-08
+scope: full section
+sha256: fa984aebc0caf4ed5ae8b3ebdedceb1dd98a784a396fb2fcedbc35e179593fe1
+---
+561.371 Bond for payment of taxes by spirituous liquor distributors.—Each distributor of spirituous liquors shall file with the division a surety bond acceptable to the division in the sum of $100,000 as surety for the payment of all taxes provided under the provisions of this chapter.

@@ -1,0 +1,13 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=35A.21.250
+title: RCW 35A.21.250, Building construction projects—Code city prohibited from requiring state agencies or local governments to provide bond or other security as a condition for issuance of permit
+retrieved: 2026-12-08
+scope: full section
+sha256: 02aecf30b76f071e5d213ec63d5e276bd894dc5ba580e72bb83539a5d6298467
+---
+RCW 35A.21.250
+
+Building construction projects—Code city prohibited from requiring state agencies or local governments to provide bond or other security as a condition for issuance of permit.
+
+A code city may not require any state agency or unit of local government to secure the performance of a permit requirement with a surety bond or other financial security device, including cash or assigned account, as a condition of issuing a permit to that unit of local government for a building construction project.
+
+As used in this section, "building construction project" includes, in addition to its usual meaning, associated landscaping, street alteration, pedestrian or vehicular access alteration, or other amenities or alterations necessarily associated with the project.

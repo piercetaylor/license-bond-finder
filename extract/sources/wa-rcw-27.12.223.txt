@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=27.12.223
+title: RCW 27.12.223, Bonds—Sale—Security for deposit
+retrieved: 2026-12-08
+scope: full section
+sha256: 20712ec754d04dffa4496212a2e640001f9bd20c248158e0a93096613de99c29
+---
+RCW 27.12.223
+
+Bonds—Sale—Security for deposit.
+
+Bonds authorized by RCW 27.12.222 shall be issued and sold in accordance with chapter 39.46 RCW. All such bonds shall be legal securities for any bank or trust company for deposit with the state treasurer or any county or city treasurer as security for deposits in lieu of a surety bond under any law relating to deposits of public moneys.

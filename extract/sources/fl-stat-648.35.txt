@@ -1,0 +1,11 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0600-0699/0648/Sections/0648.35.html
+title: Fla. Stat. 648.35, Professional bail bond agent; qualifications
+retrieved: 2026-12-08
+scope: full section
+sha256: 46e3ad4685767e4179e7f6b9350202464fd226d705360e331c3457e56a50b7c1
+---
+648.35 Professional bail bond agent; qualifications.—In addition to the qualifications prescribed in s. 648.34, to qualify as a professional bail bond agent an applicant shall:
+
+(1) File with his or her application for licensure and with each application for renewal or continuation of his or her appointment a detailed financial statement under oath; and
+
+(2) File with his or her application for licensure the rating plan proposed for use in writing bail bonds. Such rating plan must be approved by the office prior to issuance of the license.

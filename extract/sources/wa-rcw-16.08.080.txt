@@ -1,0 +1,39 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=16.08.080
+title: RCW 16.08.080, Dangerous dogs—Notice to owners—Right of appeal—Certificate of registration required—Surety bond—Liability insurance—Restrictions
+retrieved: 2026-12-08
+scope: full section
+sha256: cd82c929b4a11981eaac0e185823baad78ef3f0669e66dca54eac39b3ee81ec6
+---
+RCW 16.08.080
+
+Dangerous dogs—Notice to owners—Right of appeal—Certificate of registration required—Surety bond—Liability insurance—Restrictions.
+
+(1) Any city or county that has a notification and appeal procedure with regard to determining a dog within its jurisdiction to be dangerous may continue to utilize or amend its procedure. A city or county animal control authority that does not have a notification and appeal procedure in place as of June 13, 2002, and seeks to declare a dog within its jurisdiction, as defined in subsection (7) of this section, to be dangerous must serve notice upon the dog owner in person or by regular and certified mail, return receipt requested.
+
+(2) The notice must state: The statutory basis for the proposed action; the reasons the authority considers the animal dangerous; a statement that the dog is subject to registration and controls required by this chapter, including a recitation of the controls in subsection (6) of this section; and an explanation of the owner's rights and of the proper procedure for appealing a decision finding the dog dangerous.
+
+(3) Prior to the authority issuing its final determination, the authority shall notify the owner in writing that he or she is entitled to an opportunity to meet with the authority, at which meeting the owner may give, orally or in writing, any reasons or information as to why the dog should not be declared dangerous. The notice shall state the date, time, and location of the meeting, which must occur prior to expiration of fifteen calendar days following delivery of the notice. The owner may propose an alternative meeting date and time, but such meeting must occur within the fifteen-day time period set forth in this section. After such meeting, the authority must issue its final determination, in the form of a written order, within fifteen calendar days. In the event the authority declares a dog to be dangerous, the order shall include a recital of the authority for the action, a brief concise statement of the facts that support the determination, and the signature of the person who made the determination. The order shall be sent by regular and certified mail, return receipt requested, or delivered in person to the owner at the owner's last address known to the authority.
+
+(4) If the local jurisdiction has provided for an administrative appeal of the final determination, the owner must follow the appeal procedure set forth by that jurisdiction. If the local jurisdiction has not provided for an administrative appeal, the owner may appeal a municipal authority's final determination that the dog is dangerous to the municipal court, and may appeal a county animal control authority's or county sheriff's final determination that the dog is dangerous to the district court. The owner must make such appeal within twenty days of receiving the final determination. While the appeal is pending, the authority may order that the dog be confined or controlled in compliance with RCW 16.08.090. If the dog is determined to be dangerous, the owner must pay all costs of confinement and control.
+
+(5) It is unlawful for an owner to have a dangerous dog in the state without a certificate of registration issued under this section. This section and RCW 16.08.090 and 16.08.100 shall not apply to police dogs as defined in RCW 4.24.410.
+
+(6) Unless a city or county has a more restrictive code requirement, the animal control authority of the city or county in which an owner has a dangerous dog shall issue a certificate of registration to the owner of such animal if the owner presents to the animal control unit sufficient evidence of:
+
+(a) A proper enclosure to confine a dangerous dog and the posting of the premises with a clearly visible warning sign that there is a dangerous dog on the property. In addition, the owner shall conspicuously display a sign with a warning symbol that informs children of the presence of a dangerous dog;
+
+(b) A surety bond issued by a surety insurer qualified under chapter 48.28 RCW in a form acceptable to the animal control authority in the sum of at least two hundred fifty thousand dollars, payable to any person injured by the dangerous dog; or
+
+(c) A policy of liability insurance, such as homeowner's insurance, issued by an insurer qualified under Title 48 RCW in the amount of at least two hundred fifty thousand dollars, insuring the owner for any personal injuries inflicted by the dangerous dog.
+
+(7)(a)(i) If an owner has the dangerous dog in an incorporated area that is serviced by both a city and a county animal control authority, the owner shall obtain a certificate of registration from the city authority;
+
+(ii) If an owner has the dangerous dog in an incorporated or unincorporated area served only by a county animal control authority, the owner shall obtain a certificate of registration from the county authority;
+
+(iii) If an owner has the dangerous dog in an incorporated or unincorporated area that is not served by an animal control authority, the owner shall obtain a certificate of registration from the office of the local sheriff.
+
+(b) This subsection does not apply if a city or county does not allow dangerous dogs within its jurisdiction.
+
+(8) Cities and counties may charge an annual fee, in addition to regular dog licensing fees, to register dangerous dogs.
+
+(9) Nothing in this section limits a local authority in placing additional restrictions upon owners of dangerous dogs. This section does not require a local authority to allow a dangerous dog within its jurisdiction.

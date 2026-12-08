@@ -1,0 +1,11 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0600-0699/0648/Sections/0648.40.html
+title: Fla. Stat. 648.40, Application for appointment of professional bail bond agents; termination
+retrieved: 2026-12-08
+scope: full section
+sha256: 74f789dfa67b3a228e8661284e1276b4975f48b287d61994e69b99688135531a
+---
+648.40 Application for appointment of professional bail bond agents; termination.—
+
+(1) Upon licensure as a professional bail bond agent, the licensee shall file an application for appointment with the department together with the required appointment fees and taxes as prescribed in s. 624.501.
+
+(2) Any professional bail bond agent who discontinues writing bail bonds during the period for which he or she is appointed must notify each clerk of the circuit court and each sheriff with whom he or she is registered and the department within 30 days after such discontinuance.

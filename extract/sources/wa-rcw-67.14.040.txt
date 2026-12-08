@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=67.14.040
+title: RCW 67.14.040, Retail liquor license
+retrieved: 2026-12-08
+scope: full section
+sha256: c13eaad4c945ac6844bf871345b6ea26abae0b432d87bcb77d5ec44e147de467
+---
+RCW 67.14.040
+
+Retail liquor license.
+
+The legislative authorities of each county, in their respective counties, shall have the power to grant license to persons to keep drinking houses or saloons therein, at which spirituous, malt, or fermented liquors and wines may be sold in less quantities than one gallon; and such license shall be called a retail license upon the payment, by the person applying for such license, of the sum of three hundred dollars a year into the county treasury, and the execution of a good and sufficient bond, executed to such county in the sum of one thousand dollars, to be approved by such legislative authority or the county auditor of the county in which such license is granted, conditioned that he or she will keep such drinking saloon or house in a quiet, peaceable, and orderly manner: PROVIDED, The foregoing shall not be so construed as to prevent the legislative authority of any county from granting licenses to drinking saloons or houses therein, when there is but little business doing, for less than three hundred dollars, but in no case for less than one hundred dollars per annum: AND PROVIDED FURTHER, That such license shall be used only in the precinct to which it shall be granted; PROVIDED FURTHER, That no license shall be used in more than one place at the same time. AND FURTHER PROVIDED, That no license shall be granted to any person to retail spirituous liquors until he or she shall furnish to the legislative authority satisfactory proof that he or she is a person of good moral character.

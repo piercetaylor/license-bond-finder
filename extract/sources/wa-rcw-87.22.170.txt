@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=87.22.170
+title: RCW 87.22.170, Bond contents—Transferability—Priority
+retrieved: 2026-12-08
+scope: full section
+sha256: 382af2670c350725d1a479a7cb31f3b914e42806cb3ece7e4591ce29f98e1216
+---
+RCW 87.22.170
+
+Bond contents—Transferability—Priority.
+
+Said bonds shall express upon their face that they were issued by authority of this chapter, stating its title and date of approval, that the district reserves the right to pay on account of the principal thereof annual installments at a greater rate than the minimum rate stated in the bonds, that said bonds are transferable only on the registration book of the county treasurer's office at which said bonds are payable; that any attempted transfer of said bonds not recorded in said registration book shall be void so far as the rights of the district are concerned and that said bonds are of equal priority, payable with interest on a pro rata basis from revenues derived from annual assessments levied against the irrigable benefited lands within the district.

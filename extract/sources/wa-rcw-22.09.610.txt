@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=22.09.610
+title: RCW 22.09.610, Action on bond by director—When authorized—New bond, when required—Penalty for failure to file
+retrieved: 2026-12-08
+scope: full section
+sha256: 9923873adfb5ffd22bcb13a1bd7cf7428c50af834343343536297c1e138877f3
+---
+RCW 22.09.610
+
+Action on bond by director—When authorized—New bond, when required—Penalty for failure to file.
+
+Upon the refusal of the surety company to pay the demand, the director may thereupon bring an action on the warehouse operator's or grain dealer's bond in behalf of the depositor creditors. Upon any action being commenced on the bond, the director may require the filing of a new bond, and immediately upon the recovery in any action on the bond, a new bond shall be filed. The failure to file the new bond or otherwise satisfy the security requirements of this chapter within ten days in either case constitutes grounds for the suspension or revocation of the license of any principal on the bond.

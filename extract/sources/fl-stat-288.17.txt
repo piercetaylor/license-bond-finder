@@ -1,0 +1,7 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0200-0299/0288/Sections/0288.17.html
+title: Fla. Stat. 288.17, Revenue certificates
+retrieved: 2026-12-08
+scope: full section
+sha256: 2a9bab8c3f92b21e21232a8e29ab54c9d658130bd47036031267fd99da9d2318
+---
+288.17 Revenue certificates.—The Division of Bond Finance of the State Board of Administration is authorized to issue interest-bearing revenue certificates for construction of all state buildings approved by the Legislature in its appropriation acts and requested by the Department of Management Services or by the Board of Governors of the State University System.

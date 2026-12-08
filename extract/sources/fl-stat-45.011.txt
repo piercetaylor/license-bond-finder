@@ -1,0 +1,13 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0000-0099/0045/Sections/0045.011.html
+title: Fla. Stat. 45.011, Definitions
+retrieved: 2026-12-08
+scope: full section
+sha256: c83ce826640d2b389e7548cdd2aae971074b031d13c3cc95677ea0cec72f65e9
+---
+45.011 Definitions.—In all statutes about practice and procedure:
+
+(1) “Bond with surety” means a bond with two good and sufficient sureties, each with unencumbered property not subject to any exemption afforded by law equal in value to the penal sum of the bond or a bond with a licensed surety company as surety or a cash deposit conditioned as for a bond.
+
+(2) “Defendant” means any party against whom relief as referenced in subsection (3) is sought.
+
+(3) “Plaintiff” means any party seeking affirmative relief whether plaintiff, counterclaimant, cross-claimant; or third-party plaintiff, counterclaimant or cross-claimant.

@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=36.48.050
+title: RCW 36.48.050, Depositaries to be designated by treasurer—Treasurer's liability and bond additional
+retrieved: 2026-12-08
+scope: full section
+sha256: a6b540b900a80a054bc907e747207995776a28709c31e0d90bdaedad5e947b70
+---
+RCW 36.48.050
+
+Depositaries to be designated by treasurer—Treasurer's liability and bond additional.
+
+The provisions of RCW 36.48.010 through 36.48.060 shall in no way relieve or release the county treasurer from any liability upon his or her official bond as such treasurer, or any surety upon such bond, and shall in no way affect the duty of the several county treasurers to give bond as required by law.

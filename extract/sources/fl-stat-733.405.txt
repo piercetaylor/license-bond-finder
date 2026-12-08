@@ -1,0 +1,15 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0700-0799/0733/Sections/0733.405.html
+title: Fla. Stat. 733.405, Release of surety
+retrieved: 2026-12-08
+scope: full section
+sha256: 5d6bce6d149cb1592e1d581b4a5176bc44207e91ecf457025b96b4feb8f53c4f
+---
+733.405 Release of surety.—
+
+(1) Subject to the limitations of this section, on the petition of any interested person, the surety is entitled to be released from liability for the future acts and omissions of the fiduciary.
+
+(2) Pending the hearing of the petition, the court may restrain the fiduciary from acting, except to preserve the estate.
+
+(3) On hearing, the court shall enter an order prescribing the amount of the new bond for the fiduciary and the date when the bond shall be filed. If the fiduciary fails to give the new bond, the fiduciary shall be removed at once, and further proceedings shall be had as in cases of removal.
+
+(4) The original surety shall remain liable in accordance with the terms of its original bond for all acts and omissions of the fiduciary that occur prior to the approval of the new surety and filing and approval of the bond. The new surety shall be liable on its bond only after the filing and approval of the new bond.

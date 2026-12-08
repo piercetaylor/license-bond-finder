@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=22.09.431
+title: RCW 22.09.431, Grain indemnity fund program—Additional security
+retrieved: 2026-12-08
+scope: full section
+sha256: 86bd61f682262515afb7a6ea36e04a9e835538b33f723877ab9cad8171f57eae
+---
+RCW 22.09.431
+
+Grain indemnity fund program—Additional security.
+
+The department may, when it has reason to believe that a licensee does not have the ability to pay producers for grain purchased, or when it determines that the licensee does not have a sufficient net worth to outstanding financial obligations ratio, require from the licensee the payment of an additional assessment or, at the department's option, the posting of a bond or other additional security in an amount to be prescribed by rule. The additional assessment or other security may exceed the maximum amount set forth in RCW 22.09.416. Failure of the licensee to timely pay the additional assessment or post the additional bond or other security constitutes grounds for suspension or revocation of a license issued under this chapter.

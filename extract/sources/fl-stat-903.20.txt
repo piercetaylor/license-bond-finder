@@ -1,0 +1,7 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0900-0999/0903/Sections/0903.20.html
+title: Fla. Stat. 903.20, Surrender of defendant
+retrieved: 2026-12-08
+scope: full section
+sha256: 8771d243c598be575c3043020e3618dad6790ba7ffc97ad9af1c704d98c0193b
+---
+903.20 Surrender of defendant.—The defendant may surrender himself or herself or a surety may surrender the defendant any time before a breach of the bond.

@@ -1,0 +1,7 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0000-0099/0055/Sections/0055.13.html
+title: Fla. Stat. 55.13, Judgments; rights of sureties, etc
+retrieved: 2026-12-08
+scope: full section
+sha256: 524d9624cfa3f7384e11369fe3a547962a91dba85180dea157dd67c75a98fe40
+---
+55.13 Judgments; rights of sureties, etc.—Any person paying money as surety for the principal in any bond or note, which he or she has signed as surety, upon which judgment has been obtained, shall have the same right to control the said judgment and collect the same, with principal, interest and costs, as the plaintiff creditor would have had if the debt had not been paid. Such judgment, and execution thereon, shall have the same lien on property of the principal as though the surety were the original plaintiff.

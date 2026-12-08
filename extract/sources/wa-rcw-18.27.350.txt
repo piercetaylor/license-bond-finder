@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=18.27.350
+title: RCW 18.27.350, Violations—Consumer Protection Act
+retrieved: 2026-12-08
+scope: full section
+sha256: 863ac64c3e6a8d18fbae073190dd698a0dbfe847c916bdc5c69641183add17fc
+---
+RCW 18.27.350
+
+Violations—Consumer Protection Act.
+
+The consumers of this state have a right to be protected from unfair or deceptive acts or practices when they enter into contracts with contractors. The fact that a contractor is found to have committed a misdemeanor or infraction under this chapter shall be deemed to affect the public interest and shall constitute a violation of chapter 19.86 RCW. The surety bond shall not be liable for monetary penalties or violations of chapter 19.86 RCW.

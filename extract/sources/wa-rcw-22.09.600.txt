@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=22.09.600
+title: RCW 22.09.600, Action on bond by director—Powers of director
+retrieved: 2026-12-08
+scope: full section
+sha256: 2e3f6df5211a754aecd64c96f27411f92678a50255733036d8814f73ebe30f02
+---
+RCW 22.09.600
+
+Action on bond by director—Powers of director.
+
+Upon ascertaining all claims and statements in the manner set forth in this chapter, the director may then make demand upon the warehouse operator's or grain dealer's bond on behalf of those claimants whose claims and statements have been filed, and has the power to settle or compromise the claims with the surety company on the bond, and is empowered in such cases to execute and deliver a release and discharge of the bond involved.

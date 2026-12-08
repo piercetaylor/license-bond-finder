@@ -1,0 +1,19 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0600-0699/0648/Sections/0648.4425.html
+title: Fla. Stat. 648.4425, Notice
+retrieved: 2026-12-08
+scope: full section
+sha256: 9b62746d12788348ffd9ff1bf1c5b0e956b00f315416e71fe9bc9702667aeb26
+---
+648.4425 Notice.—
+
+(1) Upon issuing a bond, the bail bond agent shall provide to the principal and, if applicable, to the party rendering collateral or indemnifying the surety an informational notice which shall include:
+
+(a) A statement noting with particularity the restrictions, if any, placed on the principal as a condition of the bond;
+
+(b) A statement of the bail bond agent’s powers relating to the cancellation of the bond and recommitment of the principal; and
+
+(c) The name, address, and telephone number of the department for complaints or inquiries.
+
+(2) Any bail bond agent that surrenders or recommits a defendant must provide the defendant with a statement of surrender on a department-prescribed form. The statement must be signed by the agent and must state the reason for surrender. The statement must be attached to the surrender form with a copy provided to the defendant and a copy maintained by the agent in the defendant’s file.
+
+(3) The department shall prescribe forms to administer this section.

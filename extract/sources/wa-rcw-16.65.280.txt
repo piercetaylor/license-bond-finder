@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=16.65.280
+title: RCW 16.65.280, Licensee's failure to pay vendor, consignor—Duties of director when names of creditors not available
+retrieved: 2026-12-08
+scope: full section
+sha256: f14dd76f44c9b7c292ce1d96b86f8b14c688023faca520ee16f883889f635ab6
+---
+RCW 16.65.280
+
+Licensee's failure to pay vendor, consignor—Duties of director when names of creditors not available.
+
+Where by reason of the absence of records, or other circumstances making it impossible or unreasonable for the director to ascertain the names and addresses of all vendor and consignor creditors, the director, after exerting due diligence and making reasonable inquiry to secure the information from all reasonable and available sources, may make demand on the bond on the basis of information then in his or her possession, and thereafter shall not be liable or responsible for claims or the handling of claims which may subsequently appear or be discovered.

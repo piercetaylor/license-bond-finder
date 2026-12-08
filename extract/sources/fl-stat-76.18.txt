@@ -1,0 +1,7 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0000-0099/0076/Sections/0076.18.html
+title: Fla. Stat. 76.18, Return of property upon forthcoming bond
+retrieved: 2026-12-08
+scope: full section
+sha256: f95babed8870b85ec5edfeca6dc243f6d29383dfeab4020bba3ccd8dfadcd48d
+---
+76.18 Return of property upon forthcoming bond.—At any time after execution of the writ, property attached may be restored to defendant or some other person for him or her on defendant or such other person giving bond with surety to the officer levying the attachment to be approved by the officer payable to plaintiff in an amount which shall exceed by one-fourth the value of the property, as determined by the court, or which shall exceed by one-fourth the amount of the claim, whichever is less, conditioned for the forthcoming of the property restored to abide the final order of the court.

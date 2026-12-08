@@ -1,0 +1,13 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0100-0199/0106/Sections/0106.27.html
+title: Fla. Stat. 106.27, Determinations by commission; legal disposition
+retrieved: 2026-12-08
+scope: full section
+sha256: 9f5b2d675c627ad2993ed2f3f8ce18080acc6103a2ae67bee010540e20d70a58
+---
+106.27 Determinations by commission; legal disposition.—
+
+(1) Criminal proceedings for violations of this chapter or chapter 104 may be brought in the appropriate court of competent jurisdiction. Any such action brought under this chapter or chapter 104 shall be advanced on the docket of the court in which filed and put ahead of all other actions.
+
+(2) Civil actions may be brought by the commission for relief, including permanent or temporary injunctions, restraining orders, or any other appropriate order for the imposition of civil penalties provided by this chapter. Such civil actions shall be brought by the commission in the appropriate court of competent jurisdiction, and the venue shall be in the county in which the alleged violation occurred or in which the alleged violator or violators are found, reside, or transact business. Upon a proper showing that such person, political committee, affiliated party committee, or political party has engaged, or is about to engage, in prohibited acts or practices, a permanent or temporary injunction, restraining order, or other order shall be granted without bond by such court, and the civil fines provided by this chapter may be imposed.
+
+(3) Civil actions may be brought to enjoin temporarily the issuance of certificates of election to successful candidates who are alleged to have violated the provisions of this chapter or chapter 104. Such injunctions shall issue upon a showing of probable cause that such violation has occurred. Such actions shall be brought in the circuit court for the circuit in which is located the officer before whom the candidate qualified for office.

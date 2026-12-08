@@ -1,0 +1,21 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0600-0699/0626/Sections/0626.022.html
+title: Fla. Stat. 626.022, Scope of part
+retrieved: 2026-12-08
+scope: full section
+sha256: 1e3f5dbb3964a2cdf6d2b6aab26734e167e3a70c309b1f7ed514ee833db28258
+---
+626.022 Scope of part.—
+
+(1) This part applies as to insurance agents, service representatives, adjusters, and insurance agencies; as to any and all kinds of insurance; and as to stock insurers, mutual insurers, reciprocal insurers, and all other types of insurers, except that:
+
+(a) It does not apply as to reinsurance, except that ss. 626.011-626.022, ss. 626.112-626.181, ss. 626.191-626.211, ss. 626.291-626.301, s. 626.331, ss. 626.342-626.511, ss. 626.541-626.591, and ss. 626.601-626.711 shall apply as to reinsurance intermediaries as defined in s. 626.7492.
+
+(b) The applicability of this chapter as to fraternal benefit societies shall be as provided in chapter 632.
+
+(c) It does not apply to a bail bond agent, as defined in s. 648.25, except as provided in chapter 648 or chapter 903.
+
+(d) This part does not apply to a certified public accountant licensed under chapter 473 who is acting within the scope of the practice of public accounting, as defined in s. 473.302, provided that the activities of the certified public accountant are limited to advising a client of the necessity of obtaining insurance, the amount of insurance needed, or the line of coverage needed, and provided that the certified public accountant does not directly or indirectly receive or share in any commission or referral fee.
+
+(2) For the purposes of this part, “insurance” also includes annuity contracts.
+
+(3) Provisions of this part that apply to general lines agents and applicants also apply to personal lines agents and applicants, except where otherwise provided.

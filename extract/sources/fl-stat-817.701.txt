@@ -1,0 +1,7 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0800-0899/0817/Sections/0817.701.html
+title: Fla. Stat. 817.701, Surety bonds; exemption
+retrieved: 2026-12-08
+scope: full section
+sha256: fd5e86b4edb9651a32fc3fbecb084743156cd58386f0a60cd450280fde553415
+---
+817.701 Surety bonds; exemption.—The requirement to obtain a surety bond and establish a trust account as provided in s. 817.7005(1) shall be waived for any salesperson, agent, or representative of a credit service organization where the credit service organization obtains such surety bond and establishes such trust account.

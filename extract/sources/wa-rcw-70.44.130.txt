@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=70.44.130
+title: RCW 70.44.130, Bonds—Payment—Security for deposits
+retrieved: 2026-12-08
+scope: full section
+sha256: 9079e6461f6109ff54158caa77f2662e34f2bd75fd1c197b4bbe58a9176563a4
+---
+RCW 70.44.130
+
+Bonds—Payment—Security for deposits.
+
+The principal and interest of such general bonds shall be paid by levying each year a tax upon the taxable property within the district sufficient, together with other revenues of the district available for such purpose, to pay said interest and principal of said bonds, which tax shall be due and collectible as any other tax. All bonds and warrants issued under the authority of this chapter shall be legal securities, which may be used by any bank or trust company for deposit with the state treasurer, or any county or city treasurer, as security for deposits, in lieu of a surety bond, under any law relating to deposits of public moneys.

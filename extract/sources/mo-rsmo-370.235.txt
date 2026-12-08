@@ -1,0 +1,9 @@
+url: https://revisor.mo.gov/main/OneSection.aspx?section=370.235
+title: RSMo 370.235, Employees handling funds of credit union to give surety bond
+retrieved: 2026-12-08
+scope: full section
+sha256: e90ed3ebaf4def914bd7f3879087420e62e46cd0ff996abc9959976e265c530f
+---
+370.235. Employees handling funds of credit union to give surety bond. — As a condition precedent to qualification or entry upon the discharge of his or her duties, every person appointed or elected to any position requiring the receipt, payment of money or other personal property owned by a credit union or in its custody or control as collateral or otherwise, shall give a bond with some surety company, licensed to do business in this state, as surety thereon in such reasonably adequate sum as the director shall require and approve. The term "reasonably adequate" as used herein, requires the director to have reasonable regard for the protection of the accounts and assets of the credit union. In lieu of individual bonds, the director may accept a schedule or blanket bond which covers all of the officers and employees of any credit union whose duties include the receipt, payment or custody of money or other personal property on behalf of the credit union. All bonds shall be in the form prescribed by the director.
+
+(L. 1959 S.B. 127, A.L. 2020 S.B. 599)

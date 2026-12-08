@@ -1,0 +1,11 @@
+url: https://revisor.mo.gov/main/OneSection.aspx?section=433.010
+title: RSMo 433.010, Surety may require obligee to sue principal — notice
+retrieved: 2026-12-08
+scope: full section
+sha256: 5a5c7468e178faaeb48aafbc806c9fe2b0a1ad048964633af2558edec7632573
+---
+433.010. Surety may require obligee to sue principal — notice. — Any person bound as surety for another in any bond, bill or note, for the payment of money or delivery of property, may, at any time after an action has accrued thereon, require, in writing, the person having such right of action forthwith to commence suit against the principal debtor and other parties liable.
+
+(RSMo 1939 § 3318)
+
+Prior revisions: 1929 § 2931; 1919 § 12687; 1909 § 11269

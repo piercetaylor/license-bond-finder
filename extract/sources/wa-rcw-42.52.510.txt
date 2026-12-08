@@ -1,0 +1,13 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=42.52.510
+title: RCW 42.52.510, Rescission of state action
+retrieved: 2026-12-08
+scope: full section
+sha256: 14d24fa9517c78d052ba770c1dfeeec2419acef60096524d8bcd559a97872e13
+---
+RCW 42.52.510
+
+Rescission of state action.
+
+(1) The attorney general may, on request of the governor or the appropriate agency, and in addition to other available rights of rescission, bring an action in the superior court of Thurston county to cancel or rescind state action taken by a state officer or state employee, without liability to the state of Washington, contractual or otherwise, if the governor or ethics board has reason to believe that: (a) A violation of this chapter or rules adopted under it has substantially influenced the state action, and (b) the interest of the state requires the cancellation or rescission. The governor may suspend state action pending the determination of the merits of the controversy under this section. The court may permit persons affected by the governor's actions to post an adequate bond pending such resolution to ensure compliance by the defendant with the final judgment, decree, or other order of the court.
+
+(2) This section does not limit other available remedies.

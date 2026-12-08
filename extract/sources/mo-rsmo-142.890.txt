@@ -1,0 +1,15 @@
+url: https://revisor.mo.gov/main/OneSection.aspx?section=142.890
+title: RSMo 142.890, Transporter's license, when required — transporter's bond — required reports
+retrieved: 2026-12-08
+scope: full section
+sha256: 8e692bb480c54e023e8f8eb9fe3e5dcc2135985e1ecc0d257bc9bf7c415b8f0d
+---
+142.890. Transporter's license, when required — transporter's bond — required reports. — 1. Each person who is not licensed as a supplier or distributor shall obtain a transporter's license before transporting motor fuel by whatever manner from a point outside this state to a point inside this state, or from a point inside this state to a point outside this state, regardless of whether the person is engaged for hire in interstate commerce or for hire in intrastate commerce.
+
+2. Transporters shall be required to post a bond of not less than three months' potential tax liability based on the number of gallons handled as estimated by the director, but in no event shall the bond be more than one hundred thousand dollars.
+
+3. Each person licensed as a transporter in this state shall file by the last day of each month reports providing information from the preceding calendar month as prescribed by the director on forms prescribed and furnished by the director concerning the amount of motor fuel transported within or across the borders of this state.
+
+(L. 1998 S.B. 619)
+
+Effective 1-1-99

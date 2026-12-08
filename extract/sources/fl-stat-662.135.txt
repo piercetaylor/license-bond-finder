@@ -1,0 +1,7 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0600-0699/0662/Sections/0662.135.html
+title: Fla. Stat. 662.135, Service as court-appointed fiduciary; bond requirement
+retrieved: 2026-12-08
+scope: full section
+sha256: dc187506110a5b2d8fd60acac4f4b476fc099c7c1537d8be350720c518b0c45b
+---
+662.135 Service as court-appointed fiduciary; bond requirement.—A licensed family trust company is not required to provide or otherwise post a bond or other surety to serve as a court-appointed fiduciary in a proceeding brought or conducted in this state.

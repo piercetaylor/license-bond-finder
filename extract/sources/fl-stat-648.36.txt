@@ -1,0 +1,7 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0600-0699/0648/Sections/0648.36.html
+title: Fla. Stat. 648.36, Bail bond agent’s records
+retrieved: 2026-12-08
+scope: full section
+sha256: 2fed96f3d1f8a83b1fb70ecb16593eeadec414d2900f8763863d77a52bef08d5
+---
+648.36 Bail bond agent’s records.—Each licensee must maintain in his or her office such records of bail bonds executed or countersigned by him or her to enable the department to obtain all necessary information concerning such bail bonds for at least 3 years after the liability of the surety has been terminated. Such records shall be open to examination, inspection, and photographic reproduction by the department or an authorized representative of the insurer or managing general agent, or agents of the department, at all times, and the department may at any time require the licensee to furnish to it, in such manner or form as it requires, any information concerning the bail bond business of such licensee.

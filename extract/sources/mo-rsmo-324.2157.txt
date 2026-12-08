@@ -1,0 +1,17 @@
+url: https://revisor.mo.gov/main/OneSection.aspx?section=324.2157
+title: RSMo 324.2157, Collection from surety after forfeiture — list of qualified bail bond agents to be furnished monthly to circuit courts
+retrieved: 2026-12-08
+scope: full section
+sha256: 2e6e0ce3af2034e2d7151d912d90ecd2f4c6681bda567aa530fe31e6fab5dab8
+---
+324.2157. Collection from surety after forfeiture — list of qualified bail bond agents to be furnished monthly to circuit courts. — 1. If any final judgment ordering forfeiture of a defendant's bond is not paid within a six-month period of time, the court shall extend the judgment date or notify the board of the failure to satisfy such judgment. The board shall draw upon the assets of the surety, remit the sum to the court, and obtain a receipt of such sum from the court. The board may take action as provided by section 324.2145, regarding the license of the surety and any bail bond agents writing upon the surety's liability.
+
+2. The board shall furnish to the presiding judge of each circuit court of this state, on at least a monthly basis, a list of all duly licensed and qualified bail bond agents and general bail bond agents whose licenses are not subject to pending suspension or revocation proceedings, and who are not subject to unsatisfied bond forfeiture judgments. In lieu of such list, the board may provide this information to each presiding judge in an electronic format.
+
+3. All duly licensed and qualified bail bond agents and general bail bond agents shall be qualified, without further requirement, to write bail upon a surety's liability in all courts of this state as provided in rules promulgated by the supreme court of Missouri and not by any circuit court rule.
+
+(L. 1997 S.B. 248, A.L. 2004 S.B. 1122, A.L. 2026 S.B. 1421)
+
+Transferred 2026; formerly 374.763
+
+Severability clause, see § 1.1010

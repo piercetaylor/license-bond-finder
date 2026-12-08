@@ -1,0 +1,7 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0600-0699/0609/Sections/0609.05.html
+title: Fla. Stat. 609.05, Qualification with Office of Financial Regulation
+retrieved: 2026-12-08
+scope: full section
+sha256: 21a65093070063c2ca5cc8f099d4682f5712589ca6bdc1f699e354320c0aadfe
+---
+609.05 Qualification with Office of Financial Regulation.—Before any person may offer for sale, barter or sell any unit, share, contract, note, bond, mortgage, oil or mineral lease or other security of an association doing business under what is known as a “declaration of trust” in this state, such person shall procure from the Office of Financial Regulation of the Financial Services Commission a permit to offer for sale and sell such securities, which permit shall be applied for and granted under the same conditions as like permits are applied for and granted to corporations.

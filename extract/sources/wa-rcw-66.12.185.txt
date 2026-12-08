@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=66.12.185
+title: RCW 66.12.185, Beer commission—Beer or malt donations—Promotional activities
+retrieved: 2026-12-08
+scope: full section
+sha256: 45bb8df84708a31414fe5283c9d72f1b252434cd3546f2136f805ee6fa837235
+---
+RCW 66.12.185
+
+Beer commission—Beer or malt donations—Promotional activities.
+
+The Washington beer commission created under RCW 15.89.030 may purchase or receive donations of beer or malt beverages from any brewery, in any state, or in any country and may use such beer or malt beverages for any promotional purposes as outlined in RCW 15.89.070. Beer and malt beverages that are furnished to the commission under this section that are used within the state are subject to the taxes imposed under RCW 66.24.290. No license, permit, or bond is required of the Washington beer commission under this title for promotional activities conducted under chapter 15.89 RCW.

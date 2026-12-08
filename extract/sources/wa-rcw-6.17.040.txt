@@ -1,0 +1,27 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=6.17.040
+title: RCW 6.17.040, Stay of execution—Bond—Time periods
+retrieved: 2026-12-08
+scope: full section
+sha256: cd4ec7261ace156f2640122e171a8b5f58a5e6b5190c5e794a681334dc8e55af
+---
+RCW 6.17.040
+
+Stay of execution—Bond—Time periods.
+
+In addition to any stay of execution provided by court rule, stay of execution shall be allowed on judgments of the courts of this state for the following periods upon the judgment debtor filing with the clerk of the court in which the judgment was entered a bond in double the amount of the judgment and costs, with surety to the satisfaction of the clerk, conditioned to pay the judgment, interests, costs, and increased costs, at the expiration of the stay period. If execution is issued before elapse of the stay period, the judgment debtor may nevertheless stay execution for the balance of the period by filing the required bond.
+
+(1) In the supreme court and the court of appeals, the period of stay, measured from date of entry of judgment, shall be:
+
+(a) On all sums under five thousand dollars, thirty days;
+
+(b) On all sums over five and under fifteen thousand dollars, sixty days; and
+
+(c) On all sums over fifteen thousand dollars, ninety days.
+
+(2) On judgments rendered in the superior court or a district court of this state, the period of stay shall be:
+
+(a) On all sums under three thousand dollars, two months;
+
+(b) On all sums over three thousand and under ten thousand dollars, five months; and
+
+(c) On all sums over ten thousand dollars, six months.

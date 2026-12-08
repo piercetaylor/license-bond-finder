@@ -1,0 +1,19 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0500-0599/0548/Sections/0548.014.html
+title: Fla. Stat. 548.014, Promoters; bonds or other security
+retrieved: 2026-12-08
+scope: full section
+sha256: 3677026c827e32f26d189001b8cb41de2e5241c4863853c7f4600c9ba6a52440
+---
+548.014 Promoters; bonds or other security.—
+
+(1)(a) Before a license is issued or renewed to a promoter and before a permit is issued to a promoter, she or he must file a surety bond with the commission in a reasonable amount determined by the commission of at least $15,000.
+
+(b) All bonds must be upon forms approved and supplied by the commission.
+
+(c) The sufficiency of any surety is subject to approval of the commission.
+
+(d) The surety bond must be conditioned upon the faithful performance by the promoter of her or his obligations under this chapter and upon the fulfillment of her or his contracts with any other licensees under this chapter. However, the aggregate annual liability of the surety for all obligations and fees may not exceed the amount of the bond.
+
+(2) In lieu of a surety bond, the promoter may deposit with the commission cash or a certified check, in an equivalent amount and subject to the same conditions as the bond. Such security may not be returned to the promoter until 1 year after the date it was deposited with the commission unless a surety bond is substituted for it. If no claim against the deposit is outstanding, it shall be returned to the depositor 1 year after the date it was deposited.
+
+(3) Recovery may be made against any bond, cash, or other security in the same manner as penalties are recoverable at law.

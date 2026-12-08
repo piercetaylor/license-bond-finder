@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=20.01.220
+title: RCW 20.01.220, Action on bond for fraud
+retrieved: 2026-12-08
+scope: full section
+sha256: c20f25d2e7a59e9a4528bcd6959cdfb01b04b32b05c5b91fbb7e0eeaf3c09652
+---
+RCW 20.01.220
+
+Action on bond for fraud.
+
+Any consignor of an agricultural product claiming to be injured by the fraud of any commission merchant and/or dealer or their agents may bring action upon said bond against principal, surety, and agent in any court of competent jurisdiction to recover the damages caused by such fraud. Any consignor undertaking such an action shall name the director as a party.

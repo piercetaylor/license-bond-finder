@@ -1,0 +1,11 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0600-0699/0648/Sections/0648.315.html
+title: Fla. Stat. 648.315, Number of applications for licensure required
+retrieved: 2026-12-08
+scope: full section
+sha256: c89d3c80ad0658ca2cfb491dc4515d835125ef7eac673817ef81fad4dd584e0b
+---
+648.315 Number of applications for licensure required.—After a license as a bail bond agent has been issued to an individual, the same individual is not required to file another application for a similar license unless:
+
+(1) Specifically ordered by the department to complete a new application; or
+
+(2) A period of 48 months transpires between the time the licensee’s last limited surety agent or professional bail bond agent’s appointment is terminated and the date an application for a similar appointment is received by the department.

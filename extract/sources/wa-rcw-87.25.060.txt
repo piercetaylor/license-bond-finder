@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=87.25.060
+title: RCW 87.25.060, Supplemental report
+retrieved: 2026-12-08
+scope: full section
+sha256: b301b02ad3fd1644c1dce905ed7aecd1619ea89a2fefe3bc09c14472d4544266
+---
+RCW 87.25.060
+
+Supplemental report.
+
+When the proposed bond issue has been finally approved by the director, he or she shall file a supplemental report with the secretary of state giving the numbers, date or dates of issue, and denominations of said bonds which shall then be entitled to certification as herein provided.

@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=14.20.070
+title: RCW 14.20.070, Surety bonds
+retrieved: 2026-12-08
+scope: full section
+sha256: 52d859e6637d30716308a4fc1e4cdbca6ac91c8eaa5907c036d604f8db4a630f
+---
+RCW 14.20.070
+
+Surety bonds.
+
+Before issuing an aircraft dealer license, the secretary shall require the applicant to file with the secretary a surety bond in the amount of twenty-five thousand dollars running to the state, and executed by a surety company authorized to do business in the state. The bond shall be approved by the attorney general as to form and conditioned that the dealer shall conduct his or her business in conformity with the provisions of this chapter, RCW 47.68.250, and 82.48.100. Any person who has suffered any loss or damage by reason of any act by a dealer which constitutes ground for refusal, suspension, or revocation of license under RCW 14.20.090 has a right of action against the aircraft dealer and the surety upon the bond. Successive recoveries against the bond shall be permitted, but the aggregate liability of the surety to all persons shall in no event exceed the amount of the bond.

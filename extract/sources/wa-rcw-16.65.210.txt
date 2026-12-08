@@ -1,0 +1,17 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=16.65.210
+title: RCW 16.65.210, Licensee's bond to operate market—Amount determined by prior business operations—Minimum amount
+retrieved: 2026-12-08
+scope: full section
+sha256: 2e801d9ba4387752889f9ed5c29e70c1dd75cc98db4f76c4e53428b126e57639
+---
+RCW 16.65.210
+
+Licensee's bond to operate market—Amount determined by prior business operations—Minimum amount.
+
+The sum of the bond to be executed by an applicant for a public livestock market license shall be determined in the following manner:
+
+(1) Determine the dollar volume of business carried on, at, or through, such applicant's public livestock market in the twelve-month period prior to such applicant's application for a license.
+
+(2) Divide such dollar volume of business by the number of official sale days granted such applicant's public livestock market, as herein provided, in the same twelve-month period provided for in subsection (1).
+
+(3) Bond amount shall be that amount obtained by the formula in subsection (2) except that it shall not be an amount less than ten thousand dollars and if that amount shall exceed fifty thousand then that portion above fifty thousand shall be at the rate of ten percent of that value, except that the amount of the bond shall be to the nearest five thousand figure above that arrived at in the formula.

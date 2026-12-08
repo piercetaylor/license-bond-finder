@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=15.44.050
+title: RCW 15.44.050, Manager—Secretary-treasurer—Treasurer's bond
+retrieved: 2026-12-08
+scope: full section
+sha256: d54e6491c49bf76774e781312eef61e2851dc838bf9f3ab6112f5ba5ff8506ce
+---
+RCW 15.44.050
+
+Manager—Secretary-treasurer—Treasurer's bond.
+
+The commission shall elect a manager, who is not a member, and fix his or her compensation; and shall appoint a secretary-treasurer, who shall sign all vouchers and receipts for all moneys received by the commission. The treasurer shall file with the commission a fidelity bond in the sum of one hundred thousand dollars, executed by a surety company authorized to do business in the state, in favor of the state and the commission, conditioned for the faithful performance of his or her duties and strict accounting of all funds to the commission.

@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=70A.310.110
+title: RCW 70A.310.110, Acceptable bonds
+retrieved: 2026-12-08
+scope: full section
+sha256: 03956d5f6e7073e5c9b679dfda66a3a76a28202b2aba285a17ec46368024720a
+---
+RCW 70A.310.110
+
+Acceptable bonds.
+
+A bond shall be accepted by the department if it is a bond issued by a fidelity or surety company admitted to do business in the state of Washington and the fidelity or surety company is found by the state finance commission to be financially secure at licensing and licensing renewals, if it is a personal bond secured by such collateral as the secretary deems satisfactory and in accordance with RCW 70A.310.100, or if it is a cash bond.

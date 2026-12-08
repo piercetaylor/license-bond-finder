@@ -1,0 +1,7 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0000-0099/0076/Sections/0076.12.html
+title: Fla. Stat. 76.12, Attachment bond
+retrieved: 2026-12-08
+scope: full section
+sha256: e0d4a548b4402732a89a63f91f46ebdc263c87af35debccd50be4b07f89f7d28
+---
+76.12 Attachment bond.—No attachment shall issue until the person applying for it, the person’s agent or attorney, makes a bond with surety to be approved by the clerk payable to defendant in at least double the debt demanded conditioned to pay all costs and damages which defendant sustains in consequence of plaintiff’s improperly suing out the attachment. In foreclosure of a mortgage on personal property if the motion states that the property or part of it has been disposed of without the consent of the party holding the mortgage and that plaintiff does not know who has the property or part of it, the bond shall be made payable to the state for the use and benefit of all parties interested, conditioned to pay all costs and damages which are sustained in consequence of plaintiff’s improperly suing out the attachment. Any party aggrieved may sue on the bond but the state is not liable for any costs, damages, or expenses that are incurred. Any bond in attachment is not void as against the obligors, nor are they discharged therefrom on account of any informality, although the attachment is dissolved because of the informality.

@@ -1,0 +1,13 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0700-0799/0713/Sections/0713.76.html
+title: Fla. Stat. 713.76, Release of lien by filing bond
+retrieved: 2026-12-08
+scope: full section
+sha256: 69b2a840a1520b3b0b2b41ca928b7d96a2fb5bdbcc6ca73850d5786bab097ac0
+---
+713.76 Release of lien by filing bond.—
+
+(1) Any lienee may release his or her property from any lien claimed thereon under this part by filing with the clerk of the circuit court a cash or surety bond, payable to the person claiming the lien, in the amount of the final bill, and conditioned for the payment of any judgment which may be recovered on said lien, with costs.
+
+(2) Whenever a lienee brings an action in the appropriate court with respect to any property which has been wrongfully detained by a lienor in violation of this section, the lienee, upon a judgment in the lienee’s favor, shall be entitled to damages, reasonable court costs, and attorney’s fees sustained by the lienee by reason of such wrongful detention.
+
+(3) Any lienor who, upon the posting of the bond, fails to release or return the property to the lienee pursuant to this section is guilty of a misdemeanor of the second degree, punishable as provided in s. 775.082 or s. 775.083.

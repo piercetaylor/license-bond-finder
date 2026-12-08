@@ -1,0 +1,13 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=35.61.180
+title: RCW 35.61.180, Designation of district treasurer
+retrieved: 2026-12-08
+scope: full section
+sha256: ed54d6423d61652ee4e6469b2c291e8b317519c849229a3b029f80d0924f97a2
+---
+RCW 35.61.180
+
+Designation of district treasurer.
+
+(1) The county treasurer of the county within which all, or the major portion, of the district lies must be the ex officio treasurer of a metropolitan park district, but may receive no compensation other than his or her regular salary for receiving and disbursing the funds of a metropolitan park district.
+
+(2) A metropolitan park district may designate someone other than the county treasurer who has experience in financial or fiscal affairs to act as the district treasurer if the board has received the approval of the county treasurer to designate this person; or if the district boundaries are coterminous with the boundaries of a city, the city may act as the district treasurer. If the board designates someone other than a county or city treasurer to act as the district treasurer, the board must purchase a bond from a surety company operating in the state that is sufficient to protect the district from loss.

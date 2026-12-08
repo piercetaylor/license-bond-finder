@@ -1,0 +1,11 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0600-0699/0627/Sections/0627.756.html
+title: Fla. Stat. 627.756, Bonds for construction contracts; attorney fees in case of suit
+retrieved: 2026-12-08
+scope: full section
+sha256: 31e9fb734b56526a892a75d0b67e4ee921aca4f775c1aaee7b0ef8366734d5fb
+---
+627.756 Bonds for construction contracts; attorney fees in case of suit.—
+
+(1) In a suit brought by an owner, a contractor, a subcontractor, a laborer, or a materialman against a surety insurer under payment or performance bonds written by the insurer under the laws of this state to indemnify against pecuniary loss by breach of a building or construction contract, upon the rendition of a judgment or decree by any of the courts of this state against the surety insurer and in favor of the owner, contractor, subcontractor, laborer, or materialman, the trial court or, in the event of an appeal in which the owner, contractor, subcontractor, laborer, or materialman prevails, the appellate court, shall adjudge or decree against the surety insurer and in favor of the owner, contractor, subcontractor, laborer, or materialman a reasonable sum as fees or compensation for the attorney prosecuting the suit in which the recovery is had.
+
+(2) A surety who issues a bid, performance, or payment bond in connection with construction activities where hazardous substances exist or are discovered is liable under ss. 376.308 and 403.727 only to the extent provided in this subsection. In case of a default, the surety is liable only for the cost of completion of the contract work in accordance with the plans and specifications, less the balance of funds remaining to be paid under the contract, up to the penal sum of the bond. The surety is not liable on a bond to indemnify or compensate the obligee for loss or liability arising from personal injury or property damage, whether or not caused by a breach of the bonded contract. Further, a right of action does not accrue on a bond to or for the use of any person other than the obligee named in the bond.

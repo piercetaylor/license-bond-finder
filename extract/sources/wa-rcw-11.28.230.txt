@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=11.28.230
+title: RCW 11.28.230, Bond not void for want of form—Successive recoveries
+retrieved: 2026-12-08
+scope: full section
+sha256: 2cc4f284d7c126b978944dcefd21571e24c83b81900f45d4bfb62393990a29d4
+---
+RCW 11.28.230
+
+Bond not void for want of form—Successive recoveries.
+
+No bond required under the provisions of this chapter, and intended as such bond, shall be void for want of form, recital or condition; nor shall the principal or surety on such account be discharged, but all the parties thereto shall be held and bound to the full extent contemplated by the law requiring the same, to the amount specified in such bond. In all actions on such defective bond the plaintiff may state its legal effect in the same manner as though it were a perfect bond. The bond shall not be void upon the first recovery, but may be sued and recovered upon, from time to time, by any person aggrieved in his or her own name, until the whole penalty is exhausted.

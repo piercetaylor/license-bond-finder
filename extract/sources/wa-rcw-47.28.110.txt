@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=47.28.110
+title: RCW 47.28.110, Sureties—Qualifications—Additional sureties
+retrieved: 2026-12-08
+scope: full section
+sha256: 3617598ef2f483dc009772d48150e490f7ec834468f832b2580c1702fc7a7a0d
+---
+RCW 47.28.110
+
+Sureties—Qualifications—Additional sureties.
+
+At any time and as often as it may be deemed necessary, the department may require any or all sureties or any surety company to appear and qualify themselves upon any contractor's bond. Whenever the surety or sureties upon any contractor's bond become insufficient or are deemed by the department to have become insufficient, the department may demand in writing that the contracting person, firm, or corporation furnish such further contractor's bond or bonds or additional surety in an amount not exceeding that originally required as may be deemed necessary considering the extent of the work remaining to be done upon the contract. No further payments may be made on the contract until such additional surety as is required is furnished.

@@ -1,0 +1,11 @@
+url: https://revisor.mo.gov/main/OneSection.aspx?section=52.070
+title: RSMo 52.070, Bond — validity
+retrieved: 2026-12-08
+scope: full section
+sha256: c318dc93fb01080e71e2a837e096b5176dfeb3143935106ef34465262e1be8a7
+---
+52.070. Bond — validity. — Any bonds given in pursuance of sections 52.010 to 52.310 shall not be considered void, nor shall any surety be released from any liability thereon in consequence of any informality in the assessment, or in making out the assessment lists, nor of any change or alteration in the law made by the general assembly, although the same may be made after the execution of said bond.
+
+(RSMo 1939 § 11061)
+
+Prior revisions: 1929 § 9890; 1919 § 12882; 1909 § 11439

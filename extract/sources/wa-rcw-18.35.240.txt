@@ -1,0 +1,19 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=18.35.240
+title: RCW 18.35.240, Violations—Surety bond or security in lieu of surety bonds
+retrieved: 2026-12-08
+scope: full section
+sha256: e29620960108387d25e10c868b865c3a90e6661aa9c41b4a85a18d477ee55ede
+---
+RCW 18.35.240
+
+Violations—Surety bond or security in lieu of surety bonds.
+
+(1) Every individual engaged in the fitting and dispensing of hearing instruments shall be covered by a surety bond of ten thousand dollars or more, for the benefit of any person injured or damaged as a result of any violation by the licensee or permit holder, or their employees or agents, of any of the provisions of this chapter or rules adopted by the secretary.
+
+(2) In lieu of the surety bond required by this section, the licensee or permit holder may deposit cash or other negotiable security in a banking institution as defined in *chapter 30.04 RCW or a credit union as defined in chapter 31.12 RCW. All obligations and remedies relating to surety bonds shall apply to deposits and security filed in lieu of surety bonds.
+
+(3) If a cash deposit or other negotiable security is filed, the licensee or permit holder shall maintain such cash or other negotiable security for one year after discontinuing the fitting and dispensing of hearing instruments.
+
+(4) Each invoice for the purchase of a hearing instrument provided to a customer must clearly display on the first page the bond number covering the licensee or interim permit holder responsible for fitting/dispensing the hearing instrument.
+
+(5) All licensed hearing aid specialists, licensed audiologists, and permit holders must verify compliance with the requirement to hold a surety bond or cash or other negotiable security by submitting a signed declaration of compliance upon annual renewal of their license or permit. Up to twenty-five percent of the credential holders may be randomly audited for surety bond compliance after the credential is renewed. It is the credential holder's responsibility to submit a copy of the original surety bond or bonds, or documentation that cash or other negotiable security is held in a banking institution during the time period being audited. Failure to comply with the audit documentation request or failure to supply acceptable documentation within thirty days may result in disciplinary action.

@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=66.12.180
+title: RCW 66.12.180, Wine commission—Wine donations—Promotional activities
+retrieved: 2026-12-08
+scope: full section
+sha256: dd7a83900ee33139a3daf5657399c38ed0e9107408bf9d8dcda233196cb7d2fb
+---
+RCW 66.12.180
+
+Wine commission—Wine donations—Promotional activities.
+
+The Washington wine commission created under RCW 15.88.030 may purchase or receive donations of wine from wineries and may use such wine for promotional purposes. Wine furnished to the commission under this section which is used within the state is subject to the taxes imposed under RCW 66.24.210. No license, permit, or bond is required of the Washington wine commission under this title for promotional activities conducted under chapter 15.88 RCW.

@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=7.44.030
+title: RCW 7.44.030, Recognizance of defendant
+retrieved: 2026-12-08
+scope: full section
+sha256: 470531fc0454e4dec952244ba79d0c7c2141593f81788fbb48d97c65fe032ebd
+---
+RCW 7.44.030
+
+Recognizance of defendant.
+
+The sheriff shall require the defendant to enter into a bond, with sufficient surety, personally to appear within the time allowed by law for answering the complaint, and to abide the order of the court; and in default thereof the defendant shall be committed to prison until discharged in due course of law; such special bail shall be liable for the principal, and shall have a right to arrest and deliver him or her up, as in other cases, and the defendant may give other bail.

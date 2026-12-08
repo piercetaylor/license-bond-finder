@@ -1,0 +1,7 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0900-0999/0932/Sections/0932.64.html
+title: Fla. Stat. 932.64, Transfer of surety bond
+retrieved: 2026-12-08
+scope: full section
+sha256: 4e112a230e5781636c8ca2e84f74750d4eb06ce6ff15f42f2efb24204a0b3cbb
+---
+932.64 Transfer of surety bond.—With the written consent of the bond agent, surety bonds shall be transferred and made returnable to the court in which trial by jury is provided.

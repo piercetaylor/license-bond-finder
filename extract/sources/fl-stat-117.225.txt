@@ -1,0 +1,21 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0100-0199/0117/Sections/0117.225.html
+title: Fla. Stat. 117.225, Registration; qualifications
+retrieved: 2026-12-08
+scope: full section
+sha256: f9001700ebcedd2de6127fe1ec2143c3efa3e039b93c8da59b8b1caecce685a3
+---
+117.225 Registration; qualifications.—A notary public, a civil-law notary appointed under chapter 118, or a commissioner of deeds appointed under part IV of chapter 721 may complete registration as an online notary public with the Department of State by:
+
+(1) Holding a current commission as a notary public under part I of this chapter, an appointment as a civil-law notary under chapter 118, or an appointment as a commissioner of deeds under part IV of chapter 721, and submitting his or her commission or appointment number.
+
+(2) Certifying that the notary public, civil-law notary, or commissioner of deeds registering as an online notary public has completed a classroom or online course covering the duties, obligations, and technology requirements for serving as an online notary public.
+
+(3) Paying a notary public registration fee as required by s. 113.01.
+
+(4) Submitting a registration as an online notary public to the Department of State, signed and sworn to by the registrant.
+
+(5) Identifying the RON service provider or providers whose audio-video communication technology and processes for credential analysis and identity-proofing technologies the registrant intends to use for online notarizations.
+
+(6) Providing evidence satisfactory to the Department of State that the registrant has obtained a bond in the amount of $25,000, payable to any individual harmed as a result of a breach of duty by the registrant acting in his or her official capacity as an online notary public, conditioned for the due discharge of the office, and on such terms as are specified in rule by the Department of State as reasonably necessary to protect the public. The bond shall be approved and filed with the Department of State and executed by a surety company duly authorized to transact business in this state. Compliance by an online notary public with this requirement shall satisfy the requirement of obtaining a bond under s. 117.01(7).
+
+(7) Providing evidence satisfactory to the Department of State that the registrant acting in his or her capacity as an online notary public is covered by an errors and omissions insurance policy from an insurer authorized to transact business in this state, in the minimum amount of $25,000 and on such terms as are specified by rule by the Department of State as reasonably necessary to protect the public.

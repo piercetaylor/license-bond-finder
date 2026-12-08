@@ -1,0 +1,11 @@
+url: https://revisor.mo.gov/main/OneSection.aspx?section=57.070
+title: RSMo 57.070, Certificate, bond and oath to be recorded
+retrieved: 2026-12-08
+scope: full section
+sha256: 8c6b34d7a5df5ea412501ad6446d316cea105640306ed625f2683143d50cdaf4
+---
+57.070. Certificate, bond and oath to be recorded. — Every sheriff shall, before he enters upon the duties of his office, cause his certificate of election or appointment, with the oath of office endorsed thereon, and his official bond, with the approval endorsed thereon, to be recorded, at his own expense, in the office of the recorder of the county.
+
+(RSMo 1939 § 13131)
+
+Prior revisions: 1929 § 11511; 1919 § 11635; 1909 § 11206

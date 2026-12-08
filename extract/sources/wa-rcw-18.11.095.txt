@@ -1,0 +1,27 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=18.11.095
+title: RCW 18.11.095, Auction company certificate of registration—Requirements
+retrieved: 2026-12-08
+scope: full section
+sha256: 84b250d8b3a9b0d2afd57e17573e823ad2f0428ce9cb025e2d9f3ce11dad2755
+---
+RCW 18.11.095
+
+Auction company certificate of registration—Requirements.
+
+Every person, before operating an auction company as defined in RCW 18.11.050, shall obtain an auction company certificate of registration.
+
+(1) Except as provided in subsection (2) of this section, to be licensed as an auction company, a person shall meet all of the following requirements:
+
+(a) File with the department a completed application on a form prescribed by the director.
+
+(b) Sign a notarized statement included on the application form that all auctioneers hired by the auction company to do business in the state shall be properly registered under this chapter.
+
+(c) Be registered with the department of revenue pursuant to RCW 82.32.030 and, if an ownership entity other than sole proprietor or general partnership, be registered with the secretary of state.
+
+(d) Pay the auction company registration fee required under the agency rules adopted pursuant to this chapter.
+
+(e) File with the department an auction company surety bond in the amount and form required by RCW 18.11.121 and the agency rules adopted pursuant to this chapter.
+
+(f) Have no disqualifications under RCW 18.11.160 or 18.235.130.
+
+(2) An auction company shall not be charged a license fee if it is a sole proprietorship or a partnership owned by an auctioneer or auctioneers, each of whom is licensed under this chapter, and if it has in effect a surety bond or bonds or other security approved by the director in the amount that would otherwise be required for an auction company to be granted or to retain a license under RCW 18.11.121.

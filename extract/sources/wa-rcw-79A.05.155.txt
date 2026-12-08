@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=79A.05.155
+title: RCW 79A.05.155, Surety bond
+retrieved: 2026-12-08
+scope: full section
+sha256: 87ac788073abe4bd4c98f660a40249a2e15593c8aba4b90c765c55fa0da48c21
+---
+RCW 79A.05.155
+
+Surety bond.
+
+If the commission determines it necessary, the applicant shall execute and file with the secretary of state a bond payable to the state, in such penal sum as the commission shall require, with good and sufficient sureties to be approved by the commission, conditioned that the grantee of the permit will make the improvement in accordance with the plans and specifications contained in the permit, and, in case the improvement is made upon lands withdrawn from sale under the provisions of RCW 79A.05.105, will pay into the state treasury to the credit of the fund to which the proceeds of the sale of such lands would belong, the appraised value of all merchantable timber and material on the land, destroyed, or used in making such improvement.

@@ -1,0 +1,17 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=11.28.185
+title: RCW 11.28.185, Bond or other security of personal representative—When not required—Waiver—Corporate trustee—Additional bond—Reduction—Other security
+retrieved: 2026-12-08
+scope: full section
+sha256: 9212c7e75ea8bc2553c6ba7bde1fbf9520aa0be1a223a09f345367bb33daa38e
+---
+RCW 11.28.185
+
+Bond or other security of personal representative—When not required—Waiver—Corporate trustee—Additional bond—Reduction—Other security.
+
+When the terms of the decedent's will manifest an intent that the personal representative appointed to administer the estate shall not be required to furnish bond or other security, or when the personal representative is the surviving spouse or surviving domestic partner of the decedent and it appears to the court that the entire estate, after provision for expenses and claims of creditors, will be distributable to such spouse or surviving domestic partner, then such personal representative shall not be required to give bond or other security as a condition of appointment. In all cases where a bank or trust company authorized to act as personal representative is appointed as personal representative, no bond shall be required. In all cases where a personal representative is appointed under RCW 11.28.120(3) and is not an entity described under RCW 11.36.010 (2) or (3), bond shall be required in an amount commensurate with the major probate assets identified under RCW 11.28.110(1)(d). In all other cases, unless waived by the court, the personal representative shall give such bond or other security, in such amount and with such surety or sureties, as the court may direct.
+
+Every person required to furnish bond must, before receiving letters testamentary or of administration, execute a bond to the state of Washington conditioned that the personal representative shall faithfully execute the duty of the trust according to law.
+
+The court may at any time after appointment of the personal representative require said personal representative to give a bond or additional bond, the same to be conditioned and to be approved as provided in this section; or the court may allow a reduction of the bond upon a proper showing.
+
+In lieu of bond, the court may in its discretion, substitute other security or financial arrangements, such as provided under RCW 11.130.445, or as the court may deem adequate to protect the assets of the estate.

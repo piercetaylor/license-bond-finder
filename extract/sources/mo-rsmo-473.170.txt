@@ -1,0 +1,9 @@
+url: https://revisor.mo.gov/main/OneSection.aspx?section=473.170
+title: RSMo 473.170, Obligees of bond — liability of surety
+retrieved: 2026-12-08
+scope: full section
+sha256: aa807925df7ed634fe6022ad9135448a1d84be7bf376c258583233f50e4b76a1
+---
+473.170. Obligees of bond — liability of surety. — The bond of the executor or administrator shall run to the state of Missouri to the use of all persons interested in the estate and shall be for the security and benefit of such persons. The sureties shall be jointly and severally liable with the executor or administrator and with each other.
+
+(L. 1955 p. 385 § 78)

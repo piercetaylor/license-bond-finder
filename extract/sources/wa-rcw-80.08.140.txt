@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=80.08.140
+title: RCW 80.08.140, State not obligated
+retrieved: 2026-12-08
+scope: full section
+sha256: 1315c752dc4243a0dd71dc6baa6f4667f15701d8c866cdb0326f66ad72f55247
+---
+RCW 80.08.140
+
+State not obligated.
+
+No provision of this chapter, RCW 80.28.005, 80.28.303, 80.28.306, 80.28.309, 80.28.490, or 80.28.500, and no deed or act done or performed under or in connection therewith, shall be held or construed to obligate the state of Washington or any agency, instrumentality, political subdivision, or local government thereof to pay or guarantee, in any manner whatsoever, any stock or stock certificate or other evidence of interest or ownership, or bond, note or other evidence of indebtedness, authorized, issued or executed under the provisions of this chapter, RCW 80.28.005, 80.28.303, 80.28.306, 80.28.309, 80.28.490, or 80.28.500.

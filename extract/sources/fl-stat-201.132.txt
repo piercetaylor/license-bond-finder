@@ -1,0 +1,19 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0200-0299/0201/Sections/0201.132.html
+title: Fla. Stat. 201.132, Exceptions to use of stamps on recorded documents; county comptrollers and clerks of the circuit court
+retrieved: 2026-12-08
+scope: full section
+sha256: 0b005a4649a180de714d9206d0b74b2d600033eae66edaed2f8d8996127973db
+---
+201.132 Exceptions to use of stamps on recorded documents; county comptrollers and clerks of the circuit court.—
+
+(1) The county comptroller or, if there be none, the clerk of the circuit court of each county may collect the tax imposed by this chapter without affixing stamps to the document to be recorded under the following conditions:
+
+(a) A notation shall be placed on the document to be recorded showing the amount of tax paid and the county where payment is being made, and the notation shall be signed by, initialed, or otherwise stamped with the name or initials of the county comptroller or clerk of the circuit court, or designated agent thereof.
+
+(b) All stamp taxes collected on recorded documents during the preceding week, less the collection allowance provided in s. 201.11(2), shall be transmitted to the department no later than 7 working days after the end of the week in which the taxes were collected. A report certifying the amount of tax payable shall be submitted with the remittance. Report forms shall be furnished by the department.
+
+(c) A register approved by the department shall be maintained listing all recorded documents according to the clerk’s filing number assigned to each such document.
+
+(2) A county comptroller or clerk of the circuit court who elects to use the procedure authorized by this section shall be subject to audit and shall make all records available for ready inspection by the department and shall post a bond at his or her own expense as may be required by the department.
+
+(3) The authority provided by this section applies only to tax collected on documents to be recorded.

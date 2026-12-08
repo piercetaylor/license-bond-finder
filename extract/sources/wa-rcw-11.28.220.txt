@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=11.28.220
+title: RCW 11.28.220, Persons disqualified as sureties
+retrieved: 2026-12-08
+scope: full section
+sha256: 0a3724a99e6170aba13841381b42288a755534499d141e8c13fa552a9c6e4ddc
+---
+RCW 11.28.220
+
+Persons disqualified as sureties.
+
+No judge of the superior court, no sheriff, clerk of a court, or deputy of either, and no attorney-at-law shall be taken as surety on any bond required to be taken in any proceeding in probate.

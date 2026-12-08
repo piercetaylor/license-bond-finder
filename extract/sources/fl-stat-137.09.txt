@@ -1,0 +1,7 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0100-0199/0137/Sections/0137.09.html
+title: Fla. Stat. 137.09, Justification and approval of bonds
+retrieved: 2026-12-08
+scope: full section
+sha256: 6aaebfaac7c64f0f9d25f95ca59fd250076db4b5893619b04cfbd14859c080dc
+---
+137.09 Justification and approval of bonds.—Each surety upon every bond of any county officer shall make affidavit that he or she is a resident of the county for which the officer is to be commissioned, and that he or she has sufficient visible property therein unencumbered and not exempt from sale under legal process to make good his or her bond. Every such bond shall be approved by the board of county commissioners when the board is satisfied in its judgment that the bond is legal, sufficient, and proper to be approved.

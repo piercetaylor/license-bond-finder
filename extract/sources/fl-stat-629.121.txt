@@ -1,0 +1,13 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0600-0699/0629/Sections/0629.121.html
+title: Fla. Stat. 629.121, Attorney’s bond
+retrieved: 2026-12-08
+scope: full section
+sha256: 4f2cada1edbafb3e28e1ca597b5e262a87df870b50f11ba85cc76376fc700ddc
+---
+629.121 Attorney’s bond.—
+
+(1) Concurrently with the filing of the permit application provided for in s. 629.081, the attorney of a domestic reciprocal insurer shall file with the office a bond in favor of this state for the benefit of all persons damaged as a result of breach by the attorney of the conditions of his or her bond as set forth in subsection (2). The bond shall be executed by the attorney and by an authorized corporate surety and shall be subject to the approval of the office.
+
+(2) The bond shall be in the sum of $100,000, aggregate in form, the bond conditioned that the attorney will faithfully account for all moneys and other property of the insurer coming into his or her hands, and that he or she will not withdraw or appropriate to his or her own use from the funds of the insurer any moneys or property to which he or she is not entitled under the power of attorney.
+
+(3) The bond shall provide that it is not subject to cancellation unless 30 days’ advance notice in writing of cancellation is given both the attorney and the office.

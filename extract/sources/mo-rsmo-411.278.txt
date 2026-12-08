@@ -1,0 +1,13 @@
+url: https://revisor.mo.gov/main/OneSection.aspx?section=411.278
+title: RSMo 411.278, Amount of bond, how computed
+retrieved: 2026-12-08
+scope: full section
+sha256: 95b579d6f0c915b73c24d58575ada46c2a5792539a20cd19488ee1212e26f37b
+---
+411.278. Amount of bond, how computed. — 1. The amount of the bond required by section 411.275 shall be based upon the licensed capacity of the warehouse, but in no event shall such bond be less than twenty thousand dollars, and shall be based upon the following table of rates:
+
+2. Notwithstanding subsection 1 of this section, no bond required under section 411.275 shall exceed one million dollars; except, in the case of a deficiency in the net worth as set forth in section 411.280, the director may require additional bond as he shall deem necessary to provide security.
+
+(L. 1977 S.B. 75 § 4, A.L. 1997 H.B. 211)
+
+Effective 4-02-97

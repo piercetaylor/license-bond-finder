@@ -1,0 +1,17 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=86.09.619
+title: RCW 86.09.619, District directors to make provision for payment—Procedure on failure of directors
+retrieved: 2026-12-08
+scope: full section
+sha256: d54381740f6fe539c83e1c70f58980d825e48075e2547c3f39521b6e07527692
+---
+RCW 86.09.619
+
+District directors to make provision for payment—Procedure on failure of directors.
+
+It shall be the duty of the board of directors of the district to make adequate provision for the payment of all district bonds in accordance with their terms by levy and collection of assessments or otherwise and upon its failure so to do said levy and collection of assessments shall be made as follows:
+
+(1) If the annual assessment roll has not been delivered to the county treasurer on or before the fifteenth day of January, he or she shall notify the secretary by registered mail that the roll must be delivered to him or her forthwith.
+
+(2) If the roll is not delivered within ten days from the date of mailing the notice, or if the roll has not been equalized and the levy made, the treasurer shall immediately notify the county commissioners of the county in which the office of the directors is situated, and such commissioners shall cause an assessment roll for the district to be prepared and shall equalize it if necessary, and make the levy in the same manner and with like effect as if it had been made and equalized by the directors, and all expenses incident thereto shall be borne by the district.
+
+(3) In case of neglect or refusal of the secretary to perform his or her duties, the district treasurer shall perform them, and shall be accountable therefor, on his or her official bond, as in other cases.

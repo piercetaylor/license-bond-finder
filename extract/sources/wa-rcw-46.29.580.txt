@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=46.29.580
+title: RCW 46.29.580, Substitution of proof
+retrieved: 2026-12-08
+scope: full section
+sha256: 5d6cfc32e19bd12ed483d79dd333e28c27de549dd24c7e5414db0b57563cbcba
+---
+RCW 46.29.580
+
+Substitution of proof.
+
+The department shall consent to the cancellation of any bond or certificate of insurance or the department shall direct and return any money or securities to the person entitled thereto upon the substitution and acceptance of other adequate proof of financial responsibility pursuant to this chapter.

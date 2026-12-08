@@ -1,0 +1,11 @@
+url: https://revisor.mo.gov/main/OneSection.aspx?section=29.050
+title: RSMo 29.050, Surety company on bond responsible for acts of deputy state auditor
+retrieved: 2026-12-08
+scope: full section
+sha256: 5fb28ea319fd8d969a906974a3587f6888bd63192ccbce1808327859d15a8b3e
+---
+29.050. Surety company on bond responsible for acts of deputy state auditor. — The surety company or companies on the state auditor's bond shall be held responsible for all acts of the state auditor and the deputy state auditor until his successor is elected or appointed, commissioned and qualified; provided, that if a new bond be given by the state auditor and the new bond is approved by the governor, then the sureties on the first bond shall only be held liable for all acts or omissions of the state auditor and the deputy state auditor occurring prior to the giving and approving of the new bond.
+
+(RSMo 1939 § 13018, A.L. 1945 p. 584 § 7, A.L. 1961 p. 409)
+
+Prior revisions: 1929 § 11396; 1919 § 13293; 1909 § 11805

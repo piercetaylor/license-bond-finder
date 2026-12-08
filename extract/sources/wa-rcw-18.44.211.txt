@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=18.44.211
+title: RCW 18.44.211, Cancellation of fidelity bond or surety bond, or both—New bond required
+retrieved: 2026-12-08
+scope: full section
+sha256: 16877021f4b8fb22f57426f242a72e79ccbe84b9cda5aa02552fbcae18422ad8
+---
+RCW 18.44.211
+
+Cancellation of fidelity bond or surety bond, or both—New bond required.
+
+In the event of cancellation of either the fidelity bond, the surety bond, or both, the director shall require the filing of a new bond or bonds. Failure to provide the director with satisfactory evidence of a new bond after receipt by the director of notification that one is required or by the effective date of the cancellation notice, whichever is later, shall be sufficient grounds for the suspension or revocation of the escrow agent's license.

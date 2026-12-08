@@ -1,0 +1,15 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=19.72.109
+title: RCW 19.72.109, Release from official's, executor's, licensee's, etc., bond—Definitions
+retrieved: 2026-12-08
+scope: full section
+sha256: f0dc28c19775836294b5eb76ae3b58b5664a3305ddc777bcd9ccc4d71e6177ee
+---
+RCW 19.72.109
+
+Release from official's, executor's, licensee's, etc., bond—Definitions.
+
+Unless otherwise required by the context, words as used in RCW 19.72.110, and 19.72.130 shall mean:
+
+(1) "Bond" shall mean and include any bond, undertaking or writing executed by a principal and surety, required by law from the principal as an official or employee of the state, or any county, municipal corporation or taxing district, or as guardian, executor, administrator, receiver or trustee, or as a licensee or permittee as a condition to the right to receive, hold or exercise any license, permit or franchise;
+
+(2) "Surety" shall mean and include any person, firm or corporation that has executed as surety any bond.

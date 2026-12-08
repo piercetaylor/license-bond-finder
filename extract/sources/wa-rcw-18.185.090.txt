@@ -1,0 +1,19 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=18.185.090
+title: RCW 18.185.090, Notice concerning agent's status—Forced entry—Discharge of firearm
+retrieved: 2026-12-08
+scope: full section
+sha256: 6d34b84e0dbf5a848670d1b668fb303984a4e36c038c45938cee472be91309c2
+---
+RCW 18.185.090
+
+Notice concerning agent's status—Forced entry—Discharge of firearm.
+
+(1) A bail bond agency shall notify the director within thirty days after the death or termination of employment of any employee who is a licensed bail bond agent.
+
+(2) A bail bond agency shall notify the director within seventy-two hours upon receipt of information affecting a licensed bail bond agent's continuing eligibility to hold a license under the provisions of this chapter.
+
+(3) A bail bond agent or bail bond recovery agent shall notify the director within seventy-two hours upon receipt of information affecting the bail bond recovery agent's continuing eligibility to hold a bail bond recovery agent's license under the provisions of this chapter.
+
+(4) A bail bond recovery agent shall notify the director within ten business days following a forced entry for the purpose of apprehending a fugitive criminal defendant, whether planned or unplanned. The notification under this subsection must include information required by rule of the director.
+
+(5) A bail bond recovery agent shall notify the local law enforcement agency whenever the bail bond recovery agent discharges his or her firearm while on duty, other than on a supervised firearms range. The notification must be made within ten business days of the date the firearm is discharged.

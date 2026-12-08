@@ -1,0 +1,13 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=18.44.457
+title: RCW 18.44.457, Possession of property and business—Scope of director's authority
+retrieved: 2026-12-08
+scope: full section
+sha256: f5e8f6af7c83739839a7e2824d679d76fd4f53527ea3b3d6eb0983c178539969
+---
+RCW 18.44.457
+
+Possession of property and business—Scope of director's authority.
+
+(1) During the time that the director retains possession of the property and business of a licensee, the director has the power and authority to conduct the licensee's business and take any action on behalf of the licensee to protect consumers, including but not limited to discontinuing any violations and unsafe or injurious practices, making good any deficiencies, and making claims against the licensee's fidelity bond, errors and omissions bond, or surety bond on behalf of the company.
+
+(2) The director, the department, and its employees are not subject to liability for actions under this section and RCW 18.44.455 and no moneys from the department's fund may be required to be expended on behalf of the licensee or the licensee's clients, creditors, employees, shareholders, members, investors, or any other party or entity.

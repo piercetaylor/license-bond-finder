@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=20.01.040
+title: RCW 20.01.040, License—Generally
+retrieved: 2026-12-08
+scope: full section
+sha256: e25a0b85a6346ecad29b2f8209d85702d7c48f4954c178aacfd5add523fa0ef0
+---
+RCW 20.01.040
+
+License—Generally.
+
+No person may act as a commission merchant, dealer, broker, cash buyer, or agent without a license. Any person applying for such a license shall file an application with the director prior to conducting business pursuant to this chapter. No application shall be considered complete unless an effective bond or other acceptable form of security is also filed with the director, as provided under RCW 20.01.210, 20.01.211, or 20.01.212. Each license issued under this chapter shall require renewal on or before the renewal date prescribed by the director by rule. License fees shall be prorated where necessary to accommodate staggered renewals of a license or licenses. The application shall be accompanied by a license fee as prescribed by the director by rule.

@@ -1,0 +1,7 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0900-0999/0903/Sections/0903.17.html
+title: Fla. Stat. 903.17, Substitution of cash bail for other bail
+retrieved: 2026-12-08
+scope: full section
+sha256: cf02e1d9c5dc572678ff31912bf6114bb4090afea2359a85ed02efbe42b29906
+---
+903.17 Substitution of cash bail for other bail.—When bail other than a deposit of money or bonds has been given, the defendant or the surety may deposit money or bonds as provided in s. 903.16 and have the original bond canceled.

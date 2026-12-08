@@ -1,0 +1,15 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=47.10.896
+title: RCW 47.10.896, Bond issue authorized
+retrieved: 2026-12-08
+scope: full section
+sha256: 3fdf52bb3b67b5303e01040cd9c70c31d517095834aaf0996c7bd8ac4243d831
+---
+RCW 47.10.896
+
+Bond issue authorized.
+
+(a) One billion one hundred sixty million dollars for the Interstate 405 and state route number 167 express toll lanes; and
+
+(b) Three hundred forty million dollars for the Puget Sound Gateway facility.
+
+(2) For purposes of chapter 421, Laws of 2019, "vehicle-related fees" means vehicle-related fees imposed under Title 46 RCW that constitute license fees for motor vehicles to be used for highway purposes.

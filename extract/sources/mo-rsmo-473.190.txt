@@ -1,0 +1,11 @@
+url: https://revisor.mo.gov/main/OneSection.aspx?section=473.190
+title: RSMo 473.190, Sufficiency of bond to be shown on settlements
+retrieved: 2026-12-08
+scope: full section
+sha256: 17ea77009b5a3e806d8e0e569c5f4ba66b7a0d9348737eca7995cf9ea8fc75a9
+---
+473.190. Sufficiency of bond to be shown on settlements. — Whenever a final settlement is not made within one year, the court, before extending the time for making such settlement and before approving any annual settlement thereafter made, shall require the executor or administrator to establish the sufficiency of his bond and if the court has reason to believe that any surety thereon has become a nonresident of the state or has died or become insolvent or if, for any reason, the bond appears insufficient the court shall direct the executor or administrator to give new or additional security.
+
+(RSMo 1939 § 22, A.L. 1955 p. 385 § 84)
+
+Prior revisions: 1929 § 22; 1919 § 21; 1909 § 29

@@ -1,0 +1,13 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0000-0099/0078/Sections/0078.19.html
+title: Fla. Stat. 78.19, Judgment for plaintiff when goods retained by or redelivered to defendant
+retrieved: 2026-12-08
+scope: full section
+sha256: be8610df5a46462fe4537f1639ab4e3bffb8ae6376be07a561c56cc4f5d5667e
+---
+78.19 Judgment for plaintiff when goods retained by or redelivered to defendant.—
+
+(1) If it appears that the property was retained by, or redelivered to, defendant on his or her forthcoming bond, plaintiff shall take judgment for the property and against defendant and the surety on the forthcoming bond for the value of the property, but when plaintiff’s interest in the property is based on a claim of lien or some special interest therein, the judgment shall be only for the amount of the lien or the value of such special interest and costs, and the judgment shall be satisfied by the recovery of the property or the amount adjudged against defendant and defendant’s surety.
+
+(2) After rendition of judgment, plaintiff at his or her option may have a writ of possession for the property and execution for plaintiff’s costs or have execution against defendant and defendant’s surety for the amount recovered and costs. If plaintiff elects to have a writ of possession for the property and the officer returns that he or she is unable to find it or any of it, plaintiff may immediately have execution against defendant and defendant’s surety for the whole amount recovered against them or for the amount recovered less the value of the property found by the officer. If he or she has execution for the whole amount, the officer shall release all property taken under the writ of possession.
+
+(3) In any proceeding to ascertain the value of the property so that judgment for the value may be entered, the value of each article shall be found but it is not necessary to ascertain the value of each article of a lot of goods, wares, and merchandise when it has been replevied, but it is sufficient to ascertain the total value of the entire lot found.

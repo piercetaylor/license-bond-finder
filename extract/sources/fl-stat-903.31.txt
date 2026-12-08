@@ -1,0 +1,13 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0900-0999/0903/Sections/0903.31.html
+title: Fla. Stat. 903.31, Canceling the bond
+retrieved: 2026-12-08
+scope: full section
+sha256: 9e7d6ad66cfed146476e4d8f9d83f7e1860961a42c9ae17fe40ff1a315029448
+---
+903.31 Canceling the bond.—
+
+(1) Within 10 business days after the conditions of a bond have been satisfied or the forfeiture discharged or remitted, the court shall order the bond canceled and, if the surety has attached a certificate of cancellation to the original bond, the clerk of the court shall mail or electronically furnish an executed certificate of cancellation to the surety without cost. An adjudication of guilt or innocence or an acquittal, if a period of 36 months has passed since the original bond was posted, or a withholding of an adjudication of guilt shall satisfy the conditions of the bond. The original appearance bond shall expire 36 months after such bond has been posted for the release of the defendant from custody. This subsection does not apply to cases in which a bond has been declared forfeited before the 36-month expiration.
+
+(2) The original appearance bond does not guarantee a deferred sentence; appearance during or after a presentence investigation; appearance during or after appeals; conduct during or appearance after admission to a pretrial intervention program; placement in a court-ordered program, including a residential mental health facility; payment of fines; or attendance at educational or rehabilitation facilities the court otherwise provides in the judgment. If the original appearance bond has been forfeited or revoked, the bond shall not be reinstated without approval from the surety on the original bond.
+
+(3) If no formal charges are brought against the defendant within 365 days after arrest, the court shall order the bond canceled unless good cause is shown by the state.

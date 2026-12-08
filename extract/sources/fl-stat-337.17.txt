@@ -1,0 +1,7 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0337/Sections/0337.17.html
+title: Fla. Stat. 337.17, Bid guaranty
+retrieved: 2026-12-08
+scope: full section
+sha256: 872baacf9a094877965cdcebaa686ec975b1fc88705dbb0ea56955d8349430bd
+---
+337.17 Bid guaranty.—The department shall only require guaranty with each bid for a construction contract in excess of $150,000 in an amount to be specified by the department which shall not exceed 10 percent of the preliminary estimate of the cost of the work. The guaranty may, in the discretion of the bidder, be in the form of a cashier’s check, bank money order, bank draft of any national or state bank, certified check, or surety bond, payable to the department. The surety on any bid bond shall be a company recognized to execute bid bonds for contracts of the Federal Government.

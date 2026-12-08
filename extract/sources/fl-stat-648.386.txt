@@ -1,0 +1,59 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0600-0699/0648/Sections/0648.386.html
+title: Fla. Stat. 648.386, Qualifications for prelicensing and continuing education schools and instructors
+retrieved: 2026-12-08
+scope: full section
+sha256: 85e562a27e950145052a69bfcb096015c0a1f2c5ed505a76860d417d0cf7b4b6
+---
+648.386 Qualifications for prelicensing and continuing education schools and instructors.—
+
+(1) DEFINITION OF “CLASSROOM INSTRUCTION”.—As used in this section, the term “classroom instruction” means a course designed to be presented to a group of students by a live instructor using lecture, video, webcast, or virtual or other audio-video presentation.
+
+(2) SCHOOLS AND CURRICULUM FOR PRELICENSING SCHOOLS.—In order to be considered for approval and certification as an approved limited surety agent and professional bail bond agent prelicensing school, such entity must:
+
+(a)1. Offer a minimum of two 120-hour classroom-instruction basic certification courses in the criminal justice system per calendar year unless a reduced number of course offerings per calendar year is warranted in accordance with rules promulgated by the department; or
+
+2. Offer a department-approved correspondence course pursuant to department rules.
+
+(b) Submit a prelicensing course curriculum to the department for approval.
+
+(c) If applicable, offer prelicensing classes which are taught by instructors approved by the department.
+
+(3) SCHOOLS AND CURRICULUM FOR CONTINUING EDUCATION SCHOOLS.—In order to be considered for approval and certification as an approved limited surety agent and professional bail bond agent continuing education school, such entity must:
+
+(a) Provide a minimum of three classroom-instruction continuing education classes per calendar year.
+
+(b) Submit a course curriculum to the department for approval.
+
+(c) Offer continuing education classes that comprise a minimum of 2 hours of approved classroom-instruction coursework and are taught by an approved supervising instructor or guest lecturer approved by the entity or the supervising instructor.
+
+(4) GEOGRAPHIC REQUIREMENTS.—Any provider approved under this section by the department to offer prelicensing courses or continuing education courses shall be required to offer such courses in at least two geographic areas of the state until such time that the department determines that there are adequate providers statewide to provide these courses to applicants and licensees.
+
+(5) INSTRUCTOR’S DUTIES AND QUALIFICATIONS.—
+
+(a) Each course must have a supervising instructor who is approved by the department. The supervising instructor shall be present at all classes. The supervising instructor is responsible for:
+
+1. All course instructors.
+
+2. All guest lecturers.
+
+3. The course outlines and curriculum.
+
+4. Certification of each attending limited surety agent or professional bail bond agent.
+
+5. Completion of all required forms.
+
+6. Assuring that the course is approved.Either the entity or the supervising instructor may approve guest lecturers.
+
+(b) In order to obtain department approval as a supervising instructor, the following qualifications must be met:
+
+1. During the past 15 years, the person must have had at least 10 years’ experience as a manager or officer of a managing general agent in this state as prescribed in s. 648.388;
+
+2. During the past 15 years, the person must have had at least 10 years’ experience as a manager or officer of an insurance company authorized to and actively engaged in underwriting bail in this state, provided there is a showing that the manager’s or officer’s experience is directly related to the bail bond industry; or
+
+3. The person has been a licensed bail bond agent in this state for at least 10 years.
+
+(c) In order to obtain department approval as an instructor or guest lecturer, the person must be qualified by education or experience in the specific area of instruction as prescribed by department rules.
+
+(d) A person teaching any approved course of instruction or lecturing at any approved seminar and attending the entire course or seminar shall qualify for the same number of classroom hours as would be granted to a person taking and successfully completing such course, seminar, or program. Credit shall be limited to the number of hours actually taught unless a person attends the entire course or seminar.
+
+(e) The department shall adopt rules necessary to carry out the duties conferred upon it under this section.

@@ -1,0 +1,7 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0500-0599/0561/Sections/0561.38.html
+title: Fla. Stat. 561.38, Issuance of license prohibited until bond approved; cancellation or expiration of bond
+retrieved: 2026-12-08
+scope: full section
+sha256: e24a9159006b5d8d22938dd18162a5af7745b3ad9e6f9a80e1950b1d64bf0e81
+---
+561.38 Issuance of license prohibited until bond approved; cancellation or expiration of bond.—A license may not be issued to a manufacturer or distributor until the bond herein provided for has been approved by the division. If at any time the bond is canceled or expires, the licensee is enjoined from making any further purchases, sales, distribution, or exportation of alcoholic beverages until a new bond is secured and approved by the division.

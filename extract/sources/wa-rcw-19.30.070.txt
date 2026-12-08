@@ -1,0 +1,21 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=19.30.070
+title: RCW 19.30.070, License—Contents
+retrieved: 2026-12-08
+scope: full section
+sha256: 41e98d84be5cc8a1e42f27b25b1f58fb019e46db5bcbbf08030f66a1efd84818
+---
+RCW 19.30.070
+
+License—Contents.
+
+Each license shall contain, on the face thereof:
+
+(1) The name and address of the licensee and the fact that he or she is licensed to act as a farm labor contractor for the period upon the face of the license only;
+
+(2) The number, date of issuance, and date of expiration of the license;
+
+(3) The amount of the surety bond deposited by the licensee;
+
+(4) The fact that the license may not be transferred or assigned; and
+
+(5) A statement that the licensee is or is not licensed to transport workers.

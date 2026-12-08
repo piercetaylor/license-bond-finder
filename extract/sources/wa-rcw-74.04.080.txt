@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=74.04.080
+title: RCW 74.04.080, County administrator—Personnel—Bond
+retrieved: 2026-12-08
+scope: full section
+sha256: fbf001a8c9eebd09a409ceb1432191fb25d1757ff9431d7729ac4a765d246cf0
+---
+RCW 74.04.080
+
+County administrator—Personnel—Bond.
+
+The county administrator shall have the power to, and shall, employ such personnel as may be necessary to carry out the provisions of this title, which employment shall be in accordance with the rules and regulations of the state merit system, and in accordance with personnel and administrative standards established by the department. The county administrator before qualifying shall furnish a surety bond in such amount as may be fixed by the secretary, but not less than five thousand dollars, conditioned that the administrator will faithfully account for all money and property that may come into his or her possession or control. The cost of such bond shall be an administrative expense and shall be paid by the department.

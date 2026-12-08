@@ -1,0 +1,19 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=28B.50.340
+title: RCW 28B.50.340, Construction, reconstruction, equipping, and demolition of community and technical college facilities and acquisition of property—Financing by bonds secured by pledge of building fees, grants
+retrieved: 2026-12-08
+scope: full section
+sha256: 18175a461c463e79ea8008dcf091b2ea4d60a133c5823f892d8dd250218ce116
+---
+RCW 28B.50.340
+
+Construction, reconstruction, equipping, and demolition of community and technical college facilities and acquisition of property—Financing by bonds secured by pledge of building fees, grants.
+
+In addition to the powers conferred under RCW 28B.50.090, the college board is authorized and shall have the power:
+
+(1) To permit the district boards of trustees to contract for the construction, reconstruction, erection, equipping, maintenance, demolition and major alterations of buildings and other capital assets, and the acquisition of sites, rights-of-way, easements, improvements or appurtenances of the college as approved by the state board.
+
+(2) To finance the same by the issuance of bonds secured by the pledge of up to one hundred percent of the building fees.
+
+(3) Without limitation of the foregoing, to accept grants from the United States government, or any federal or state agency or instrumentality, or private corporation, association, or person to aid in defraying the costs of any such projects.
+
+(4) To retain bond counsel and professional bond consultants to aid it in issuing bonds pursuant to RCW 28B.50.340 through 28B.50.400.

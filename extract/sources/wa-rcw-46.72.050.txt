@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=46.72.050
+title: RCW 46.72.050, Liability coverage—Right of action saved
+retrieved: 2026-12-08
+scope: full section
+sha256: 7bd2b4738c78e4ae69daa8baf9b9c6193b770c0d3f1c5bc8ab2a268fdc982e52
+---
+RCW 46.72.050
+
+Liability coverage—Right of action saved.
+
+In lieu of the surety bond as provided in this chapter, there may be deposited and kept on file and in force with the director a public liability insurance policy covering each and every motor vehicle operated or intended to be so operated, executed by an insurance company licensed and authorized to write such insurance policies in the state of Washington, assuring the applicant for a permit against property damage and personal liability to the public, with the premiums paid and payment noted thereon. Said policy of insurance shall provide a minimum coverage equal and identical to the coverage required by the aforesaid surety bond, specified under the provisions of RCW 46.72.040. No provisions of this chapter shall be construed to limit the right of any injured person to any private right of action against a for hire operator as herein defined.

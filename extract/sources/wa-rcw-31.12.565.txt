@@ -1,0 +1,51 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=31.12.565
+title: RCW 31.12.565, Examination reports and specified other information confidential—Exceptions—Penalty
+retrieved: 2026-12-08
+scope: full section
+sha256: 5abc02abc0227074335b28ebdc392dc3e3170f3381415c06d7f969bc6b5726c1
+---
+RCW 31.12.565
+
+Examination reports and specified other information confidential—Exceptions—Penalty.
+
+(1) The following are confidential and privileged and not subject to public disclosure under chapter 42.56 RCW:
+
+(a) Examination reports and information obtained by the director in conducting examinations and investigations under this chapter and chapter 31.13 RCW;
+
+(b) Examination reports and related information from other financial institution regulators obtained by the director;
+
+(c) Reports or parts of reports accepted in lieu of an examination under RCW 31.12.545; and
+
+(d) Business plans and other proprietary information obtained by the director in connection with a credit union's application or notice to the director.
+
+(2) Notwithstanding subsection (1) of this section, the director may furnish examination reports, work papers, final orders, or other information obtained in the conduct of an examination or investigation prepared by the director to:
+
+(a) Federal agencies empowered to examine credit unions or other financial institutions;
+
+(b) Officials empowered to investigate criminal charges. The director may furnish only that part of the report which is necessary and pertinent to the investigation, and only after notifying the affected credit union and members of the credit union who are named in that part of the examination report, or other person examined, that the report is being furnished to the officials, unless the officials requesting the report obtain a waiver of the notice requirement for good cause from a court of competent jurisdiction;
+
+(c) The examined credit union or other person examined, solely for its confidential use;
+
+(d) A department licensee or regulated entity that uses a covered service as defined in RCW 43.320.500, by contract or otherwise, solely for its confidential use;
+
+(e) The attorney general in his or her role as legal advisor to the director;
+
+(f) Prospective merger partners or conservators, receivers, or liquidating agents of a distressed credit union;
+
+(g) Credit union regulators in other states or foreign jurisdictions regarding an out-of-state or foreign credit union conducting business in this state under this chapter, or regarding a credit union conducting business in the other state or jurisdiction;
+
+(h) A person officially connected with the credit union or other person examined, as officer, director, supervisory committee member, attorney, auditor, accountant, independent attorney, independent auditor, or independent accountant;
+
+(i) Organizations that have bonded the credit union to the extent that information is relevant to the renewal of the bond coverage or to a claim under the bond coverage;
+
+(j) Organizations insuring or guaranteeing the shares of, or deposits in, the credit union; or
+
+(k) Other persons as the director may determine necessary to protect the public interest and confidence.
+
+(3) Examination reports, work papers, temporary and final orders, consent orders, and other information obtained in the conduct of an examination or investigation furnished under subsection (2) of this section remain the property of the director and no person to whom reports are furnished or any officer, director, or employee thereof may disclose or make public the reports or information contained in the reports except in published statistical information that does not disclose the affairs of a person, except that nothing prevents the use in a criminal prosecution of reports furnished under subsection (2)(b) of this section.
+
+(4) In a civil action in which the reports or information are sought to be discovered or used as evidence, a party may, upon notice to the director, petition the court for an in-camera review of the reports or information. The court may permit discovery and introduction of only those portions of the report or information which are relevant and otherwise unobtainable by the requesting party. This subsection does not apply to an action brought or defended by the director.
+
+(5) This section does not apply to investigation reports prepared by the director concerning an application for a new credit union or a notice of intent to establish a branch of a credit union, except that the director may adopt rules making portions of the reports confidential, if in the director's opinion the public disclosure of that portion of the report would impair the ability to obtain information the director considers necessary to fully evaluate the application.
+
+(6) Any person who knowingly violates a provision of this section is guilty of a gross misdemeanor.

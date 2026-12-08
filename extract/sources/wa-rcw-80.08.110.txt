@@ -1,0 +1,13 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=80.08.110
+title: RCW 80.08.110, Penalty against companies
+retrieved: 2026-12-08
+scope: full section
+sha256: f98a2ea6b6a4105a9f68924ef57470580fd7b58e822eec63fb9bb1aca5b43343
+---
+RCW 80.08.110
+
+Penalty against companies.
+
+Every public service company which, directly or indirectly, issues or causes to be issued, any stock or stock certificate or other evidence of interest or ownership, or bond, note, or other evidence of indebtedness, in nonconformity with the provisions of this chapter, or which applies the proceeds from the sale thereof, or any part thereof, to any purpose other than the purpose or purposes allowed by this chapter, shall be subject to a penalty of not more than one thousand dollars for each offense. Every violation shall be a separate and distinct offense and in case of a continuing violation every day's continuance thereof shall be deemed to be a separate and distinct offense.
+
+The act, omission, or failure of any officer, agent, or employee of any public service company acting within the scope of his or her official duties or employment, shall in every case be deemed to be the act, omission, or failure of such public service company.

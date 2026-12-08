@@ -1,0 +1,11 @@
+url: https://revisor.mo.gov/main/OneSection.aspx?section=237.050
+title: RSMo 237.050, Bond required
+retrieved: 2026-12-08
+scope: full section
+sha256: f82e7a2a9d6f3495f7f6370fb7efdfe5cb39ef5c368cc89c69e43772938a9815
+---
+237.050. Bond required. — Before the delivery of the license such person shall give bond to the state, with sufficient security, approved by such clerk, in such sum as the commission shall order, conditioned for the faithful performance of the duties required by law at such ferry; which bond shall be filed in the office of such clerk.
+
+(RSMo 1939 § 15290)
+
+Prior revisions: 1929 § 14202; 1919 § 5536; 1909 § 6479

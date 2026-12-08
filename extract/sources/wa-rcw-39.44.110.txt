@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=39.44.110
+title: RCW 39.44.110, Registration—Payment—Assignment
+retrieved: 2026-12-08
+scope: full section
+sha256: 8f57db50aa9911575a48d7c0fedea4f3dd2a8c847966a5e84f899f71892bb151
+---
+RCW 39.44.110
+
+Registration—Payment—Assignment.
+
+Upon the presentation at the office of the officer or agent hereinafter provided for, any bond which is bearer in form that has heretofore been or may hereafter be issued by any county, city, town, port, school district, or other municipal or quasi municipal corporation in this state, may, if so provided in the proceedings authorizing the issuance of the same, be registered as to principal in the name of the owner upon the books of such municipality to be kept in said office, such registration to be noted on the reverse of the bond by such officer or agent. The principal of any bond so registered shall be payable only to the payee, his or her legal representative, successors or assigns, and such bond shall be transferable to another registered holder or back to bearer only upon presentation to such officer or agent, with a written assignment duly acknowledged or proved. The name of the assignee shall be written upon any bond so transferred and in the books so kept in the office of such officer or agent.

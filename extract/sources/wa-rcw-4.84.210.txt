@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=4.84.210
+title: RCW 4.84.210, Security for costs
+retrieved: 2026-12-08
+scope: full section
+sha256: ed1a6248b9c56bb6c64acc81bc71b1294788d6123b5f9168ee6fe874f9b40c99
+---
+RCW 4.84.210
+
+Security for costs.
+
+When a plaintiff in an action, or in a garnishment or other proceeding, resides out of the county, or is a foreign corporation, or begins such action or proceeding as the assignee of some other person or of a firm or corporation, as to all causes of action sued upon, security for the costs and charges which may be awarded against such plaintiff may be required by the defendant or garnishee defendant. When required, all proceedings in the action or proceeding shall be stayed until a bond, executed by two or more persons, or by a surety company authorized to do business in this state be filed with the clerk, conditioned that they will pay such costs and charges as may be awarded against the plaintiff by judgment, or in the progress of the action or proceeding, not exceeding the sum of two hundred dollars. A new or additional bond may be ordered by the court or judge, upon proof that the original bond is insufficient security, and proceedings in the action or proceeding stayed until such new or additional bond be executed and filed. The plaintiff may deposit with the clerk the sum of two hundred dollars in lieu of a bond.

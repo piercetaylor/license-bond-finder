@@ -1,0 +1,51 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0200-0299/0215/Sections/0215.32.html
+title: Fla. Stat. 215.32, State funds; segregation
+retrieved: 2026-12-08
+scope: full section
+sha256: 607d1620fbae782eb208b1d04221a20733cd4dc6829ba80a5bf9431911a45f8f
+---
+215.32 State funds; segregation.—
+
+(1) All moneys received by the state shall be deposited in the State Treasury unless specifically provided otherwise by law and shall be deposited in and accounted for by the Chief Financial Officer within the following funds, which funds are hereby created and established:
+
+(a) General Revenue Fund.
+
+(b) Trust funds.
+
+(c) Budget Stabilization Fund.
+
+(2) The source and use of each of these funds shall be as follows:
+
+(a) The General Revenue Fund shall consist of all moneys received by the state from every source whatsoever, except as provided in paragraphs (b) and (c). Such moneys shall be expended pursuant to General Revenue Fund appropriations acts, transferred as provided in paragraph (c), or maintained as unallocated general revenue. Unallocated general revenue shall be considered the working capital balance of the state and shall consist of moneys in the General Revenue Fund that are in excess of the amount needed to meet General Revenue Fund appropriations for the current fiscal year.
+
+1(b)1. The trust funds shall consist of moneys received by the state which under law or under trust agreement are segregated for a purpose authorized by law. The state agency or branch of state government receiving or collecting such moneys is responsible for their proper expenditure as provided by law. Upon the request of the state agency or branch of state government responsible for the administration of the trust fund, the Chief Financial Officer may establish accounts within the trust fund at a level considered necessary for proper accountability. Once an account is established, the Chief Financial Officer may authorize payment from that account only upon determining that there is sufficient cash and releases at the level of the account.
+
+2. In addition to other trust funds created by law, to the extent possible, each agency shall use the following trust funds as described in this subparagraph for day-to-day operations:
+
+a. Operations or operating trust fund, for use as a depository for funds to be used for program operations funded by program revenues, with the exception of administrative activities when the operations or operating trust fund is a proprietary fund.
+
+b. Operations and maintenance trust fund, for use as a depository for client services funded by third-party payors.
+
+c. Administrative trust fund, for use as a depository for funds to be used for management activities that are departmental in nature and funded by indirect cost earnings and assessments against trust funds. Proprietary funds are excluded from the requirement of using an administrative trust fund.
+
+d. Grants and donations trust fund, for use as a depository for funds to be used for allowable grant or donor agreement activities funded by restricted contractual revenue from private and public nonfederal sources.
+
+e. Agency working capital trust fund, for use as a depository for funds to be used pursuant to s. 216.272.
+
+f. Clearing funds trust fund, for use as a depository for funds to account for collections pending distribution to lawful recipients.
+
+g. Federal grant trust fund, for use as a depository for funds to be used for allowable grant activities funded by restricted program revenues from federal sources.To the extent possible, each agency must adjust its internal accounting to use existing trust funds consistent with the requirements of this subparagraph. If an agency does not have trust funds listed in this subparagraph and cannot make such adjustment, the agency must recommend the creation of the necessary trust funds to the Legislature no later than the next scheduled review of the agency’s trust funds pursuant to s. 215.3206.
+
+3. All such moneys are hereby appropriated to be expended in accordance with the law or trust agreement under which they were received, subject always to the provisions of chapter 216 relating to the appropriation of funds and to the applicable laws relating to the deposit or expenditure of moneys in the State Treasury.
+
+4.a. Notwithstanding any provision of law restricting the use of trust funds to specific purposes, unappropriated cash balances from selected trust funds may be authorized by the Legislature for transfer to the Budget Stabilization Fund and General Revenue Fund in the General Appropriations Act.
+
+b. This subparagraph does not apply to trust funds required by federal programs or mandates; trust funds established for bond covenants, indentures, or resolutions whose revenues are legally pledged by the state or public body to meet debt service or other financial requirements of any debt obligations of the state or any public body; the Division of Licensing Trust Fund in the Department of Agriculture and Consumer Services; the State Transportation Trust Fund; the trust fund containing the net annual proceeds from the Florida Education Lotteries; the Florida Retirement System Trust Fund; trust funds under the management of the State Board of Education or the Board of Governors of the State University System, where such trust funds are for auxiliary enterprises, self-insurance, and contracts, grants, and donations, as those terms are defined by general law; trust funds that serve as clearing funds or accounts for the Chief Financial Officer or state agencies; trust funds that account for assets held by the state in a trustee capacity as an agent or fiduciary for individuals, private organizations, or other governmental units; and other trust funds authorized by the State Constitution.
+
+(c)1. The Budget Stabilization Fund shall consist of amounts equal to at least 5 percent of net revenue collections for the General Revenue Fund during the last completed fiscal year. The Budget Stabilization Fund’s principal balance shall not exceed an amount equal to 10 percent of the last completed fiscal year’s net revenue collections for the General Revenue Fund. As used in this paragraph, the term “last completed fiscal year” means the most recently completed fiscal year prior to the regular legislative session at which the Legislature considers the General Appropriations Act for the year in which the transfer to the Budget Stabilization Fund must be made under this paragraph.
+
+2. By September 15 of each year, the Governor shall authorize the Chief Financial Officer to transfer, and the Chief Financial Officer shall transfer pursuant to appropriations made by law, to the Budget Stabilization Fund the amount of money needed for the balance of that fund to equal the amount specified in subparagraph 1., less any amounts expended and not restored. The moneys needed for this transfer may be appropriated by the Legislature from any funds.
+
+3. Unless otherwise provided in this subparagraph, an expenditure from the Budget Stabilization Fund must be restored pursuant to a restoration schedule that provides for making five equal annual transfers from the General Revenue Fund, beginning in the third fiscal year following that in which the expenditure was made. For any Budget Stabilization Fund expenditure, the Legislature may establish by law a different restoration schedule and such change may be made at any time during the restoration period. Moneys are hereby appropriated for transfers pursuant to this subparagraph.
+
+4. The Budget Stabilization Fund may be used as a revolving fund for transfers as provided in s. 215.18; however, any interest earned must be deposited in the General Revenue Fund.

@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=7.40.170
+title: RCW 7.40.170, Bond for appearance
+retrieved: 2026-12-08
+scope: full section
+sha256: b6b44f1ffb0a94755eeee3cdfda8c8d5dfb68ff356f1f2d216782ed408c0bfc7
+---
+RCW 7.40.170
+
+Bond for appearance.
+
+If the court is not in session the officer making the arrest shall cause the person to enter into a bond, with surety, to be approved by the officer, conditioned that he or she personally appear in open court whenever his or her appearance shall be required, to answer such contempt, and that he or she will pay to the plaintiff all his or her damages and costs occasioned by the breach of the order; and in default thereof he or she shall be committed to the jail of the county until he or she shall enter into such bond with surety, or be otherwise legally discharged.

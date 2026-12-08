@@ -1,0 +1,17 @@
+url: https://revisor.mo.gov/main/OneSection.aspx?section=361.1002
+title: RSMo 361.1002, Surety bond
+retrieved: 2026-12-08
+scope: full section
+sha256: 4ea9f89a2b1471d972dd72b9ee9708352463d7e1447df8005320e1ec8a83de9c
+---
+361.1002. Surety bond. — 1. An applicant for a money transmission license shall provide, and a licensee at all times shall maintain, security consisting of a surety bond in a form satisfactory to the director.
+
+2. The amount of the required security shall be:
+
+(1) The greater of one hundred thousand dollars or an amount equal to one hundred percent of the licensee's average daily money transmission liability in this state calculated for the most recently completed three-month period, up to a maximum of five hundred thousand dollars; or
+
+(2) In the event that the licensee's tangible net worth exceeds ten percent of the total assets, a surety bond of one hundred thousand dollars.
+
+3. A licensee that maintains a bond in the maximum amount provided for in subsection 2 of this section shall not be required to calculate its average daily money transmission liability in this state for purposes of this section.
+
+(L. 2024 S.B. 1359)

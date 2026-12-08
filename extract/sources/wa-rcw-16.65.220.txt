@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=16.65.220
+title: RCW 16.65.220, Licensee's bond to operate market—Amount when no prior business operations—Minimum and maximum amount
+retrieved: 2026-12-08
+scope: full section
+sha256: 64abb1bcd8d9c902ccee635c87ca460c70a7bc90b017f0e5f65d922424a109af
+---
+RCW 16.65.220
+
+Licensee's bond to operate market—Amount when no prior business operations—Minimum and maximum amount.
+
+If the application for a license to operate a public livestock market is from a new public livestock market which has not operated in the past twelve-month period, the director shall determine a bond, in a reasonable sum, that the applicant shall execute in favor of the state, which shall not be less than ten thousand dollars nor greater than twenty-five thousand dollars: PROVIDED, That the director may at any time, upon written notice, review the licensee's operations and determine whether, because of increased or decreased sales, the amount of the bond should be altered.

@@ -1,0 +1,11 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0900-0999/0903/Sections/0903.32.html
+title: Fla. Stat. 903.32, Defects in bond
+retrieved: 2026-12-08
+scope: full section
+sha256: 29aa6737acf4af562ca4fc3be2fa283b0de9168ee1e1c8f7451a344543ca1efe
+---
+903.32 Defects in bond.—
+
+(1) A bond shall not be held invalid because of any irregularity if it was taken by a legally authorized official and states the place of appearance and the amount of bail.
+
+(2) If no day, or an impossible day, is stated in a bond for the defendant’s appearance before a trial court judge for a hearing or trial, the defendant shall be bound to appear 10 days after receipt of notice to appear by the defendant, the defendant’s counsel, or any surety on the undertaking.

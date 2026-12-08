@@ -1,0 +1,13 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=35.45.130
+title: RCW 35.45.130, Warrants against local improvement fund authorized
+retrieved: 2026-12-08
+scope: full section
+sha256: 6c605e240f8da49e45fc237d9ec203d02804135e2724fcbb48d3afc958641500
+---
+RCW 35.45.130
+
+Warrants against local improvement fund authorized.
+
+Every city and town may provide by ordinance for the issuance of warrants in payment of the cost and expense of any local improvement, payable out of the local improvement district fund. The warrants shall bear interest at a rate or rates established by the issuing officer under the direction of the legislative authority of the city or town and shall be redeemed either in cash or by local improvement bonds for the same improvement authorized by ordinance.
+
+All warrants against any local improvement fund sold by the city or town or issued to a contractor and by him or her sold or hypothecated for a valuable consideration shall be claims and liens against the improvement fund against which they are drawn prior and superior to any right, lien, or claim of any surety upon the bond or bonds given to the city or town by or for the contractor to secure the performance of his or her contract or to secure the payment of persons who have performed work thereon, furnished materials therefor, or provisions and supplies for the carrying on of the work.

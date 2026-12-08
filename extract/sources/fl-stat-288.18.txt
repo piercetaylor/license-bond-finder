@@ -1,0 +1,13 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0200-0299/0288/Sections/0288.18.html
+title: Fla. Stat. 288.18, Planning, promoting, and supervising state building projects
+retrieved: 2026-12-08
+scope: full section
+sha256: 300e6d7c5e78193f153e4977f2c49b29255ec1dbbae1371b4854c0f9d9e7d900
+---
+288.18 Planning, promoting, and supervising state building projects.—
+
+(1) The Department of Management Services shall be responsible for promoting any state building project financed as provided by law in any community where a state building is needed.
+
+(2) Whenever the Division of Bond Finance and the Board of Administration shall find a building project financially feasible, all state agencies, commissions, bureaus, or branch offices of any department occupying rented office space in the area, shall occupy space in the state buildings to the extent that space is available.
+
+(3) Any state agency required to occupy space by the Department of Management Services may contract for such space and pledge such rentals as are provided and appropriated by the Legislature for the purpose of financing the retirement of revenue certificates for the lifetime of any issue.

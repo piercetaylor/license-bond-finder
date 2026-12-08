@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=10.19.140
+title: RCW 10.19.140, Return of bond to surety, when
+retrieved: 2026-12-08
+scope: full section
+sha256: 326bae0145e97f511d59b28bb75139eb4b0caec40280a08472018919fc28476c
+---
+RCW 10.19.140
+
+Return of bond to surety, when.
+
+If a forfeiture has been entered against a person in a criminal case and the person is returned to custody or produced in court within twelve months from the forfeiture, then the full amount of the bond, less any and all costs determined by the court to have been incurred by law enforcement in transporting, locating, apprehending, or processing the return of the person to the jurisdiction of the court, shall be remitted to the surety if the surety was directly responsible for producing the person in court or directly responsible for apprehension of the person by law enforcement.

@@ -1,0 +1,11 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0500-0599/0583/Sections/0583.20.html
+title: Fla. Stat. 583.20, Penalties for violations of chapter or rules
+retrieved: 2026-12-08
+scope: full section
+sha256: c80a350613385662c052d44c96f8ca7a89ab30079f1e43108e875405e2cf7b19
+---
+583.20 Penalties for violations of chapter or rules.—
+
+(1) Any person who violates any provision of this chapter or any rule thereunder is guilty of a misdemeanor of the second degree, punishable as provided in s. 775.082 or s. 775.083. In addition thereto, the department may suspend or revoke the certificate or permit of any dealer convicted of any such violation.
+
+(2) In addition to the remedies provided in this chapter and notwithstanding the existence of any adequate remedy at law, the department is authorized to apply by a bill in equity to a circuit court or circuit judge for a temporary or permanent injunction, or both, and such court or judge has jurisdiction upon hearing and for cause shown to grant a temporary or permanent injunction, or both, to restrain any person from violating or continuing to violate any of the provisions of this chapter or from failing or refusing to comply with the requirements of this chapter or any rule duly promulgated as authorized in s. 583.04 or s. 583.17. Such injunction shall be issued without bond.

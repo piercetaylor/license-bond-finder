@@ -1,0 +1,13 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=48.190.080
+title: RCW 48.190.080, Designation of treasurer—Interest and earnings
+retrieved: 2026-12-08
+scope: full section
+sha256: 37f63a27437cfa85515aff87bf102d72022ee423641b8ae06dd8bf5a927a8376
+---
+RCW 48.190.080
+
+Designation of treasurer—Interest and earnings.
+
+(1) A joint self-insurance program may by resolution of the program designate a person having experience with investments or financial matters as treasurer of the program. The program must require a bond obtained from a surety company in an amount and under the terms and conditions that the program finds will protect against loss arising from mismanagement or malfeasance in investing and managing program funds. The program may pay the premium on the bond.
+
+(2) All interest and earnings collected on joint self-insurance program funds belong to the program and must be deposited to the program's credit in the proper program account.

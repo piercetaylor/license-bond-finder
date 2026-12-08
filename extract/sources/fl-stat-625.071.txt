@@ -1,0 +1,7 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0600-0699/0625/Sections/0625.071.html
+title: Fla. Stat. 625.071, Special reserve for bail and judicial bonds
+retrieved: 2026-12-08
+scope: full section
+sha256: 1466de96794a5d172720dd1cbd8b9a3f2236c6e1547afc44ce043ac207d29a88
+---
+625.071 Special reserve for bail and judicial bonds.—In lieu of the unearned premium reserve required on surety bonds under s. 625.051, the office may require any surety insurer or limited surety insurer to set up and maintain a reserve on all bail bonds or other single-premium bonds without definite expiration date, furnished in judicial proceedings, equal to the lesser of 35 percent of the bail premiums in force or $7 per $1,000 of bail liability. Such reserve shall be reported as a liability in financial statements required to be filed with the office. Each insurer shall file a supplementary schedule showing bail premiums in force and bail liability and the associated special reserve for bail and judicial bonds with financial statements required by s. 624.424. Bail premiums in force do not include amounts retained by licensed bail bond agents or appointed managing general agents, but may not be less than 6.5 percent of the total consideration received for all bail bonds in force.

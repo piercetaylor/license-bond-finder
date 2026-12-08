@@ -1,0 +1,15 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=17.21.160
+title: RCW 17.21.160, Commercial pesticide applicator license—Financial responsibility
+retrieved: 2026-12-08
+scope: full section
+sha256: 40eb543950b4ebe8e6baea0940e5574faca83fe3d4604096aab0ecadbe7fee8a
+---
+RCW 17.21.160
+
+Commercial pesticide applicator license—Financial responsibility.
+
+The director shall not issue a commercial pesticide applicator license until the applicant has furnished evidence of financial responsibility.
+
+(1) Evidence of financial responsibility shall consist of either a surety bond; or a liability insurance policy or certification thereof, protecting persons who may suffer legal damages as a result of the operations of the applicant. The surety bond or liability insurance policy need not apply to damages or injury to agricultural crops, plants or land being worked upon by the applicant. The director shall not accept a surety bond or liability insurance policy except from authorized insurers in this state or if placed as a surplus line as provided for in chapter 48.15 RCW.
+
+(2) Evidence of financial responsibility shall be supplied to the department on a financial responsibility insurance certificate or surety bond form (blank forms supplied by the department to the applicant).

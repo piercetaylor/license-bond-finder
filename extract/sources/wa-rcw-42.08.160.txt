@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=42.08.160
+title: RCW 42.08.160, Justification of sureties
+retrieved: 2026-12-08
+scope: full section
+sha256: b8e1a7bb1dadb828ddc5ca3cbfacd69f5d5f63b028a41ca4ba5ddb0798ab002e
+---
+RCW 42.08.160
+
+Justification of sureties.
+
+In all cases where official bonds are required or may be hereafter required, from state, county, township, or precinct officers, the officer or officers whose duty it is or may be to approve such bonds, shall not accept or approve any such bonds except such bond be that of a surety company, unless the sureties thereon shall severally justify before an officer authorized to administer oaths as follows: (1) On a bond given by a state or county officer that he or she is a resident and freeholder within this state, and on a bond given by a township or precinct officer that he or she is a resident and freeholder within the county in which such township or precinct is situated. (2) That he or she is worth double the amount for which he or she becomes surety over and above all his or her debts and liabilities, in property situated within this state which is not exempt from seizure and sale under execution.

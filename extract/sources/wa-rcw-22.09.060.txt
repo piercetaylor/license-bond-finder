@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=22.09.060
+title: RCW 22.09.060, Bond or certificate of deposit and insurance prerequisite to license—Exemption
+retrieved: 2026-12-08
+scope: full section
+sha256: 69e067bac23541c694aff1a512a71c74914bda6a8c626931b6e30e6f86890f2c
+---
+RCW 22.09.060
+
+Bond or certificate of deposit and insurance prerequisite to license—Exemption.
+
+Except as provided in RCW 22.09.405(2), no warehouse or grain dealer license may be issued to an applicant before a bond, certificate of deposit, or other security is given to the department as provided in RCW 22.09.090, or in RCW 22.09.095. No warehouse license may be issued to an applicant before a certificate of insurance as provided in RCW 22.09.110 has been filed with the department. Grain dealers may be exempted by rule from the bonding requirement if the grain dealer does not do more than one hundred thousand dollars in business annually and makes payments solely in coin or currency of the United States at the time of obtaining possession or control of grain. However, a cashier's check, certified check, or bankdraft may be considered as cash for purposes of this section.

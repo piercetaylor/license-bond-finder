@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=49.38.040
+title: RCW 49.38.040, Payment of wages—Action against cash deposit or bond—Limitations
+retrieved: 2026-12-08
+scope: full section
+sha256: 884ee671127d325af2051f83b2123716bd48c8f539e19b035d5d9a696da97866
+---
+RCW 49.38.040
+
+Payment of wages—Action against cash deposit or bond—Limitations.
+
+Any person having a claim for wages against a person engaged in the business of promoting a theatrical enterprise may bring an action against the bond or cash deposit in the district or superior court of the county in which the theatrical enterprise is produced or any county in which the principal on the bond resides or conducts business. An action against the bond may be brought against the named surety without joining the principal named in the bond. The liability of the surety shall not exceed the amount named in the bond. Any action brought under this chapter shall be commenced within one year after the completion of the work for which wages are alleged to be due and owing under this chapter. If a cash deposit has been made in lieu of a surety bond and if judgment is entered against the depositor and deposit, then the department shall upon receipt of a certified copy of a final judgment within one year of the date of entry of such judgment pay the judgment from the deposit. The priority of payment by the department shall be the order of receipt by the department, but the department shall have no liability for payment in excess of the amount of the deposit.

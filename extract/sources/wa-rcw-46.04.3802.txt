@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=46.04.3802
+title: RCW 46.04.3802, Ownership in doubt
+retrieved: 2026-12-08
+scope: full section
+sha256: 133e77dddf012df64ceb8b2b5399d2cbf20c111229eb003296344419c5532eeb
+---
+RCW 46.04.3802
+
+Ownership in doubt.
+
+"Ownership in doubt" means that a vehicle or vessel owner is unable to obtain satisfactory evidence of ownership or releases of interest and is permitted to apply for a three-year registration period without a certificate of title or a three-year period with a bond covering the certificate of title.

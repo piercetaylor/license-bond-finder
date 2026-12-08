@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=86.09.304
+title: RCW 86.09.304, Bond of officer or employee handling funds
+retrieved: 2026-12-08
+scope: full section
+sha256: 94d50e61bab6090e747cc1f54a7784bd432a14c516b15fffc3ad8b6aa5193eb2
+---
+RCW 86.09.304
+
+Bond of officer or employee handling funds.
+
+Every district officer or employee handling any district funds shall execute a surety bond payable to the district in the sum of double the estimated amount of funds handled monthly, conditioned that the principal will strictly account for all moneys or credit received by him or her for the use of the district. Each bond and the amount thereof shall be approved by the county legislative authority of the county within which the major portion of the district is situated, and thereafter filed with the secretary of the district.

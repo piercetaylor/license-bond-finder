@@ -1,0 +1,15 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=43.19.769
+title: RCW 43.19.769, Risk management—Procurement of insurance and bonds
+retrieved: 2026-12-08
+scope: full section
+sha256: 0bf847db4ecbfa417ed2054aa631d852aa3cbe0862fad5b6c0d7324528649dd3
+---
+RCW 43.19.769
+
+Risk management—Procurement of insurance and bonds.
+
+As a means of providing for the procurement of insurance and bonds on a volume rate basis, the director shall purchase or contract for the needs of state agencies in relation to all such insurance and bonds: PROVIDED, That authority to purchase insurance may be delegated to state agencies. Insurance in force shall be reported to the office of risk management periodically under rules established by the director. Nothing contained in this section shall prohibit the use of licensed agents or brokers for the procurement and service of insurance.
+
+The amounts of insurance or bond coverage shall be as fixed by law, or if not fixed by law, such amounts shall be as fixed by the director.
+
+The premium cost for insurance acquired and bonds furnished shall be paid from appropriations or other appropriate resources available to the state agency or agencies for which procurement is made, and all vouchers drawn in payment therefor shall bear the written approval of the office of risk management prior to the issuance of the warrant in payment therefor. Where deemed advisable the premium cost for insurance and bonds may be paid by the risk management administration account which shall be reimbursed by the agency or agencies for which procurement is made.

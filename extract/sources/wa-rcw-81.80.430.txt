@@ -1,0 +1,13 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=81.80.430
+title: RCW 81.80.430, Brokers and forwarders
+retrieved: 2026-12-08
+scope: full section
+sha256: c28e3ff1d90b9284ebeedd5e668e98466faa9ed3c513d73a85aab2b49f6fc9f0
+---
+RCW 81.80.430
+
+Brokers and forwarders.
+
+(1) A person who provides brokering or forwarding services for the transportation of property in intrastate commerce shall file with the commission and keep in effect, a surety bond or deposit of satisfactory security, in a sum to be determined by the commission, but not less than five thousand dollars, conditioned upon the broker or forwarder compensating shippers, consignees, and carriers for all moneys belonging to them and coming into the broker's or forwarder's possession in connection with the transportation service.
+
+(2) Failure to file the bond or deposit security is sufficient cause for the commission to refuse to grant the application for a permit or registration. Failure to maintain the bond or the deposit of security is sufficient cause for cancellation of a permit or registration.

@@ -1,0 +1,13 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=28B.50.320
+title: RCW 28B.50.320, Fees and other income—Deposit—Disbursement
+retrieved: 2026-12-08
+scope: full section
+sha256: bc6e4911f0140498a0819503a205af0dd5d1d7d8f8012059dd310e81d296b58f
+---
+RCW 28B.50.320
+
+Fees and other income—Deposit—Disbursement.
+
+All operating fees, services and activities fees, and all other income which the trustees are authorized to impose shall be deposited as the trustees may direct unless otherwise provided by law. Such sums of money shall be subject to the budgetary and audit provisions of law applicable to state agencies. The depository selected by the trustees shall conform to the collateral requirements required for deposit of other state funds.
+
+Disbursement shall be made by check signed by the president of the college or the president's designee appointed in writing, and such other person as may be designated by the board of trustees of the college district. Each person authorized to sign as provided above, shall execute a surety bond as provided in RCW 43.17.100. Said bond or bonds shall be filed in the office of the secretary of state.

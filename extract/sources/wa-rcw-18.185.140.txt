@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=18.185.140
+title: RCW 18.185.140, Statement of charges—Notice
+retrieved: 2026-12-08
+scope: full section
+sha256: 79728cfdd5462a71fffddba524770a1bb485d1ca90e2719f742ffd259e67eab4
+---
+RCW 18.185.140
+
+Statement of charges—Notice.
+
+When a statement of charges is issued against a license holder or applicant under RCW 18.235.050, notice of this action must be given to the owner or qualified agent of the employing bail bond agency.

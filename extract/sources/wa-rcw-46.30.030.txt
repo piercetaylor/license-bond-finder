@@ -1,0 +1,13 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=46.30.030
+title: RCW 46.30.030, Insurance identification card
+retrieved: 2026-12-08
+scope: full section
+sha256: 89ca13fb768f27d98f04d162a7c48448db884604924d7395fbcd9e511a4e9cf0
+---
+RCW 46.30.030
+
+Insurance identification card.
+
+(1) Whenever an insurance company issues or renews a motor vehicle liability insurance policy, the company shall provide the policyholder with an identification card as specified by the department of licensing. At the policyholder's request, the insurer shall provide the policyholder a card for each vehicle covered under the policy. The card required by this section may be provided in either paper or electronic format. Acceptable electronic formats include the display of electronic images on a cellular phone or any other type of portable electronic device.
+
+(2) The department of licensing shall adopt rules specifying the type, style, and content of insurance identification cards to be used for proof of compliance with RCW 46.30.020, including the method for issuance of such identification cards by persons or organizations providing proof of compliance through self-insurance, certificate of deposit, or bond. In adopting such rules the department shall consider the guidelines for insurance identification cards developed by the insurance industry committee on motor vehicle administration.

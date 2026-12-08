@@ -1,0 +1,129 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=48.32A.045
+title: RCW 48.32A.045, Definitions
+retrieved: 2026-12-08
+scope: full section
+sha256: 96ec2268d246292262204b559f953be4db5fd5e8b1441a0fa2bd33d3a469fb9a
+---
+RCW 48.32A.045
+
+Definitions.
+
+The definitions in this section apply throughout this chapter unless the context clearly requires otherwise.
+
+(1) "Account" means either of the two accounts created under RCW 48.32A.055.
+
+(2) "Association" means the Washington life and disability insurance guaranty association created under RCW 48.32A.055.
+
+(3) "Authorized assessment" or the term "authorized" when used in the context of assessments means a resolution by the board of directors has been passed whereby an assessment will be called immediately or in the future from member insurers for a specified amount. An assessment is authorized when the resolution is passed.
+
+(4) "Benefit plan" means a specific employee, union, or association of natural persons benefit plan issued pursuant to the requirements of chapter 48.20 RCW.
+
+(5) "Called assessment" or the term "called" when used in the context of assessments means that a notice has been issued by the association to member insurers requiring that an authorized assessment be paid within the time frame set forth within the notice. An authorized assessment becomes a called assessment when notice is mailed by the association to member insurers.
+
+(6) "Commissioner" means the insurance commissioner of this state.
+
+(7) "Contractual obligation" means an obligation under a policy or contract or certificate under a group policy or contract, or portion thereof for which coverage is provided under RCW 48.32A.025.
+
+(8) "Covered policy" or "covered contract" means a policy or contract or portion of a policy or contract for which coverage is provided under RCW 48.32A.025.
+
+(9) "Extra-contractual claims" includes, for example, claims relating to bad faith in the payment of claims, punitive or exemplary damages, or attorneys' fees and costs.
+
+(10) "Health benefit plan" means any policy, contract, or agreement offered by a health carrier to provide, arrange, reimburse, or pay for health care services, except the following:
+
+(a) Medicare supplemental health insurance governed by chapter 48.66 RCW;
+
+(b) Coverage supplemental to the coverage provided under chapter 55 of Title 10 of the United States Code;
+
+(c) Limited health care services offered by limited health care service contractors in accordance with RCW 48.44.035;
+
+(d) Disability income;
+
+(e) Coverage incidental to a property or casualty liability insurance policy, such as automobile personal injury protection coverage and homeowner guest medical;
+
+(f) Workers' compensation coverage;
+
+(g) Accident only coverage;
+
+(h) Specified disease or illness-triggered fixed payment insurance, hospital confinement fixed payment insurance, or other fixed payment insurance offered as an independent, noncoordinated benefit;
+
+(i) Employer-sponsored self-funded health plans;
+
+(j) Dental only and vision only coverage;
+
+(k) Plans deemed by the commissioner to have a short-term limited purpose or duration, or to be a student-only plan that is guaranteed renewable while the covered person is enrolled as a regular full-time undergraduate or graduate student at an accredited higher education institution, after a written request for such classification by the carrier and subsequent written approval by the commissioner;
+
+(l) Civilian health and medical program for the veterans affairs administration (CHAMPVA); and
+
+(m) Long-term care insurance as defined under chapter 48.83 or 48.84 RCW, or benefits for home health care, community-based care, or any combination thereof.
+
+(11) "Impaired insurer" means a member insurer which, after July 22, 2001, is not an insolvent insurer, and is placed under an order of rehabilitation or conservation by a court of competent jurisdiction.
+
+(12) "Insolvent insurer" means a member insurer which, after July 22, 2001, is placed under an order of liquidation by a court of competent jurisdiction with a finding of insolvency.
+
+(13) "Member insurer" means an insurer, health care service contractor, or health maintenance organization licensed, or that holds a certificate of authority, or a certificate of registration, to transact in this state any kind of business related to insurance or a health benefit plan for which coverage is provided under RCW 48.32A.025, and includes an insurer, health care service contractor, or health maintenance organization whose license, certificate of registration, or certificate of authority in this state may have been suspended, revoked, not renewed, or voluntarily withdrawn, but does not include:
+
+(a) A fraternal benefit society;
+
+(b) A mandatory state pooling plan;
+
+(c) A mutual assessment company or other person that operates on an assessment basis;
+
+(d) An insurance exchange;
+
+(e) An organization that has a certificate or license limited to the issuance of charitable gift annuities under RCW 48.38.010;
+
+(f) A nonrisk-bearing hospital or medical service organization, whether for profit or not for profit;
+
+(g) A multiple employer welfare arrangement under chapter 48.125 RCW; or
+
+(h) An entity similar to (a) through (g) of this subsection.
+
+(14) "Moody's corporate bond yield average" means the monthly average corporates as published by Moody's investors service, inc., or any successor thereto.
+
+(15) "Owner" of a policy or contract and "policyholder," "policy owner," and "contract owner" mean the person who is identified as the legal owner under the terms of the policy or contract or who is otherwise vested with legal title to the policy or contract through a valid assignment completed in accordance with the terms of the policy or contract and properly recorded as the owner on the books of the member insurer. "Owner," "policyholder," "contract owner," and "policy owner" do not include persons with a mere beneficial interest in a policy or contract.
+
+(16) "Person" means an individual, corporation, limited liability company, partnership, association, governmental body or entity, or voluntary organization.
+
+(17) "Plan sponsor" means:
+
+(a) The employer in the case of a benefit plan established or maintained by a single employer;
+
+(b) The employee organization in the case of a benefit plan established or maintained by an employee organization; or
+
+(c) In the case of a benefit plan established or maintained by two or more employers or jointly by one or more employers and one or more employee organizations, the association, committee, joint board of trustees, or other similar group of representatives of the parties who establish or maintain the benefit plan.
+
+(18) "Premiums" means amounts or considerations, by whatever name called, received on covered policies or contracts less returned premiums, considerations, and deposits and less dividends and experience credits. "Premiums" does not include amounts or considerations received for policies or contracts or for the portions of policies or contracts for which coverage is not provided under RCW 48.32A.025(2), except that assessable premium shall not be reduced on account of RCW 48.32A.025(2)(b)(iii) relating to interest limitations and RCW 48.32A.025(3)(b) relating to limitations with respect to one individual, one participant, and one policy or contract owner. "Premiums" does not include:
+
+(a) Premiums in excess of five million dollars on an unallocated annuity contract not issued under a governmental retirement benefit plan, or its trustee, established under section 401, 403(b), or 457 of the United States Internal Revenue Code; or
+
+(b) With respect to multiple nongroup policies of life insurance owned by one owner, whether the policy or contract owner is an individual, firm, corporation, or other person, and whether the persons insured are officers, managers, employees, or other persons, premiums in excess of five million dollars with respect to these policies or contracts, regardless of the number of policies or contracts held by the owner.
+
+(19)(a) "Principal place of business" of a plan sponsor or a person other than a natural person means the single state in which the natural persons who establish policy for the direction, control, and coordination of the operations of the entity as a whole primarily exercise that function, determined by the association in its reasonable judgment by considering the following factors:
+
+(i) The state in which the primary executive and administrative headquarters of the entity is located;
+
+(ii) The state in which the principal office of the chief executive officer of the entity is located;
+
+(iii) The state in which the board of directors, or similar governing person or persons, of the entity conducts the majority of its meetings;
+
+(iv) The state in which the executive or management committee of the board of directors, or similar governing person or persons, of the entity conducts the majority of its meetings;
+
+(v) The state from which the management of the overall operations of the entity is directed; and
+
+(vi) In the case of a benefit plan sponsored by affiliated companies comprising a consolidated corporation, the state in which the holding company or controlling affiliate has its principal place of business as determined using the factors in (a)(i) through (v) of this subsection.
+
+However, in the case of a plan sponsor, if more than fifty percent of the participants in the benefit plan are employed in a single state, that state is the principal place of business of the plan sponsor.
+
+(b) The principal place of business of a plan sponsor of a benefit plan described in subsection (17)(c) of this section is the principal place of business of the association, committee, joint board of trustees, or other similar group of representatives of the parties who establish or maintain the benefit plan that, in lieu of a specific or clear designation of a principal place of business, is the principal place of business of the employer or employee organization that has the largest investment in the benefit plan in question.
+
+(20) "Receivership court" means the court in the insolvent or impaired insurer's state having jurisdiction over the conservation, rehabilitation, or liquidation of the member insurer.
+
+(21) "Resident" means a person to whom a contractual obligation is owed and who resides in this state on the date of entry of a court order that determines a member insurer to be an impaired insurer or a court order that determines a member insurer to be an insolvent insurer, whichever occurs first. A person may be a resident of only one state, which in the case of a person other than a natural person is its principal place of business. Citizens of the United States that are either (a) residents of foreign countries, or (b) residents of United States possessions, territories, or protectorates that do not have an association similar to the association created by this chapter, are residents of the state of domicile of the member insurer that issued the policies or contracts.
+
+(22) "Structured settlement annuity" means an annuity purchased in order to fund periodic payments for a plaintiff or other claimant in payment for or with respect to personal injury suffered by the plaintiff or other claimant.
+
+(23) "State" means a state, the District of Columbia, Puerto Rico, and a United States possession, territory, or protectorate.
+
+(24) "Supplemental contract" means a written agreement entered into for the distribution of proceeds under a life, disability, or annuity policy or contract.
+
+(25) "Unallocated annuity contract" means an annuity contract or group annuity certificate which is not issued to and owned by an individual, except to the extent of any annuity benefits guaranteed to an individual by a member insurer under the contract or certificate.

@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=18.27.130
+title: RCW 18.27.130, Chapter exclusive—Certain authority of cities and towns not limited or abridged
+retrieved: 2026-12-08
+scope: full section
+sha256: 7304b01077d0de1337d25d2d895d7215154292d311dfae2ce1825b9a4126610d
+---
+RCW 18.27.130
+
+Chapter exclusive—Certain authority of cities and towns not limited or abridged.
+
+The provisions of this chapter relating to the registration or licensing of any person, firm, or corporation, including the requirement of a bond with the state of Washington named as obligee therein and the collection of a fee therefor, shall be exclusive and no political subdivision of the state of Washington shall require or issue any registrations, licenses, or bonds nor charge any fee for the same or a similar purpose: PROVIDED, That nothing herein shall limit or abridge the authority of any city or town to levy and collect a general and nondiscriminatory license fee levied upon all businesses, or to levy a tax based upon gross business conducted by any firm within said city: PROVIDED, FURTHER, That nothing herein shall limit the authority of any city or town with respect to contractors not required to be registered under this chapter.

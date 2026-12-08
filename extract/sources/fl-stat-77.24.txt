@@ -1,0 +1,7 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0000-0099/0077/Sections/0077.24.html
+title: Fla. Stat. 77.24, Before judgment; discharge
+retrieved: 2026-12-08
+scope: full section
+sha256: e1a21f8387433bd01c3a69871d0ebbdabc5a687778094819a9413fe7e7c3200d
+---
+77.24 Before judgment; discharge.—At any time before the entry of judgment, a defendant whose property has been garnisheed may secure its release by giving a bond with surety to be approved by the clerk in at least double the amount claimed in the complaint with interest and costs, or if the value of the property garnisheed is less than this amount, then in double the value, conditioned to pay any judgment recovered against the defendant in the action with interest and costs, or so much thereof as shall equal the value. On the approval of the bond the court shall discharge the garnishment and release the property. The order shall become effective on its filing with the bond. If garnishee admits a debt to or possession of property of defendant in excess of a sum sufficient to satisfy plaintiff’s claim, on motion of defendant and notice to plaintiff, the court shall release garnishee from responsibility to plaintiff for any debt to or property of defendant except in a sum deemed by the court sufficient to satisfy plaintiff’s claim with interest and costs.
