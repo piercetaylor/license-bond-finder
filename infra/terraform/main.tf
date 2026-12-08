@@ -79,13 +79,3 @@ resource "cloudflare_dns_record" "app" {
   ttl     = 300
   proxied = false # Caddy gets the certificate directly from Let's Encrypt
 }
-
-# www.<hostname> redirects to <hostname> (Caddy).
-resource "cloudflare_dns_record" "www" {
-  zone_id = var.cloudflare_zone_id
-  name    = "www.${var.hostname}"
-  type    = "CNAME"
-  content = var.hostname
-  ttl     = 300
-  proxied = false
-}
