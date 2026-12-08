@@ -107,6 +107,13 @@ jobs:
           if-no-files-found: ignore
           retention-days: 30
 
+      # A long run outlives the first credentials (one hour), so fetch fresh ones.
+      - uses: aws-actions/configure-aws-credentials@v6
+        if: always() && env.RUNNER_CIDR != ''
+        with:
+          role-to-assume: ${{ secrets.AWS_DEPLOY_ROLE_ARN }}
+          aws-region: ${{ vars.AWS_REGION }}
+
       - name: Remove the runner rule
         if: always() && env.RUNNER_CIDR != ''
         env:
