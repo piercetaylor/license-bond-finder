@@ -10,6 +10,8 @@ Terraform creates the machine and the things around it. Ansible configures what 
 | Cloudflare A record | App release, migrations, systemd unit, nightly `pg_dump` |
 | Ansible inventory file | |
 
+`www.<hostname>` is a CNAME to `<hostname>` added by hand in the Cloudflare dashboard (DNS only, not proxied). Caddy redirects it to `<hostname>`.
+
 The split: anything with a cloud API and a bill is Terraform's. Anything inside the OS is Ansible's. Replacing the host means `terraform apply` then one playbook run.
 
 ## First deploy
