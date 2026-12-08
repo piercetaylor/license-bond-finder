@@ -1,0 +1,7 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0200-0299/0210/Sections/0210.08.html
+title: Fla. Stat. 210.08, Bond for payment of taxes
+retrieved: 2026-12-08
+scope: full section
+sha256: 179fc9cfe2923601abd89a6bb8d13910f03ced4d30415becc834fb49b4994a86
+---
+210.08 Bond for payment of taxes.—Each dealer, agent, or distributing agent shall file with the division a surety bond, certificate of deposit, or irrevocable letter of credit acceptable to the division in an amount equal to 110 percent of the estimated tax liability for 30 days, but not less than $2,000.

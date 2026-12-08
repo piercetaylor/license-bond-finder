@@ -1,0 +1,11 @@
+url: https://revisor.mo.gov/main/OneSection.aspx?section=107.020
+title: RSMo 107.020, Who shall not be taken as surety
+retrieved: 2026-12-08
+scope: full section
+sha256: 59f4ea0f9d9566f961a16f5e9065bf3f7a9a63ce59e651cd28b24b94a7760869
+---
+107.020. Who shall not be taken as surety. — No sheriff, collector, constable, county treasurer, attorney at law, clerk of any court of record, judge or justice of any court of record shall be taken as surety in any official bond that may be given by an officer in this state.
+
+(RSMo 1939 § 3234)
+
+Prior revisions: 1929 § 2847; 1919 § 998; 1909 § 1205

@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=11.90.430
+title: RCW 11.90.430, Registering an out-of-state protective order
+retrieved: 2026-12-08
+scope: full section
+sha256: dd39ff7e7ef189c7d0824c94a916dcfabdd9db4899cf890d9223eb261db4c287
+---
+RCW 11.90.430
+
+Registering an out-of-state protective order.
+
+If a guardian of the estate or conservator has been appointed in another state and a petition for a protective order is not pending in this state, the guardian of the estate or conservator appointed in the other state, after giving notice to the appointing court of an intent to register, may register the protective order in this state by filing as a foreign judgment in a court of this state, in any county in which property belonging to the protected person is located, certified copies of the order and letters of office and of any bond.

@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=67.08.040
+title: RCW 67.08.040, Issuance of license
+retrieved: 2026-12-08
+scope: full section
+sha256: ccb9d940b5ba9c2551ce02e7c9a2841e5fb747c0b0ec22a51ebead215b219b8d
+---
+RCW 67.08.040
+
+Issuance of license.
+
+Upon the approval by the department of any application for a license, as hereinabove provided, and the filing of the bond the department shall forthwith issue such license.

@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=19.134.030
+title: RCW 19.134.030, Surety bond and trust account—Exception to requirement
+retrieved: 2026-12-08
+scope: full section
+sha256: c1e4a48a34a795dc986b9dbbf88250d9e65132349d0ba0e857527727aa9d8aa2
+---
+RCW 19.134.030
+
+Surety bond and trust account—Exception to requirement.
+
+If a credit services organization is in compliance with *RCW 19.134.020(1), the salesperson, agent, or representative who sells the services of that organization is not required to obtain a surety bond and establish a trust account.

@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=47.56.248
+title: RCW 47.56.248, Credit permits for vehicular passage—Cash deposit or bond—Revocation of permit
+retrieved: 2026-12-08
+scope: full section
+sha256: b03df16ab77e92236a82708d7c94cc9ac73f28e3264ba346167a372a503b314b
+---
+RCW 47.56.248
+
+Credit permits for vehicular passage—Cash deposit or bond—Revocation of permit.
+
+The department may require the holder of the permit to furnish to and maintain in force with the department a cash deposit or a corporate surety bond. The department may require the holder of the permit to increase the amount of cash bond, or to furnish an additional surety bond, or may reduce the amount of the cash bond or surety bond required, as the amount of charges incurred and regularity of payment warrant, or may revoke any permit granted for failure of the holder to comply with any of its terms.

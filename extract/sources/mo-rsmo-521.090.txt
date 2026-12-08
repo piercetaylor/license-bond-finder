@@ -1,0 +1,11 @@
+url: https://revisor.mo.gov/main/OneSection.aspx?section=521.090
+title: RSMo 521.090, New bond, when required — notice
+retrieved: 2026-12-08
+scope: full section
+sha256: 9f7daaf657e76046ac42f90817d751c2b1d1f95d931a9d1ceb646bee54607cb6
+---
+521.090. New bond, when required — notice. — If, at any time pending a suit by attachment, it shall appear to the court before which the action is pending that the bond given by the plaintiff is insufficient, or that any surety therein has died, or has removed from the state, or has become or is likely to become insolvent, the court may order another bond and such further security to be given as shall seem necessary five days' previous notice, in writing, having been given to the plaintiff, his agent or attorney, of the application for such order.
+
+(RSMo 1939 § 1446)
+
+Prior revisions: 1929 § 1282; 1919 § 1733; 1909 § 2302

@@ -1,0 +1,49 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=60.90.090
+title: RCW 60.90.090, Wage lien extinguished—Form
+retrieved: 2026-12-08
+scope: full section
+sha256: c30299c57cf4a568a0fe6da037cdc2f6aabc16189930cb644868cc26c20839bd
+---
+RCW 60.90.090
+
+Wage lien extinguished—Form.
+
+(1) A wage lien is extinguished:
+
+(a) If an action for the underlying wage claim is not brought within eight months of the date the wage lien was recorded or if the notice required by RCW 60.90.060 was not recorded within eight months of the date the wage lien was recorded;
+
+(b) If the action for the underlying wage claim is dismissed with prejudice and no appeal is filed within the applicable appeals period. If an appeal is filed, the wage lien continues in force until final judgment is rendered;
+
+(c) Upon payment and acceptance of payment for the employee's wage claim; or
+
+(d) Upon proper recording or notice of a bond meeting the requirements of RCW 60.90.140 and, if applicable, notification of the lien claimant as required under RCW 60.90.140.
+
+(2)(a) When the wage lien has been extinguished, the lien claimant shall release the lien in writing within 15 days. For liens on real property and titled goods, the lien claimant shall file a release of the wage lien at the place where the wage lien was recorded and pay a filing fee established by the agency where the notice is filed. For liens on personal property filed pursuant to RCW 60.90.030(2), the lien claimant shall file a termination statement of the type used pursuant to chapter 62A.9A RCW with the department of licensing and pay a filing fee established by the department.
+
+(b) If a lien claimant fails to release the wage lien, upon demand and 15 days' notice by the employer or any affected party, mailed to the lien claimant's address as indicated on the notice of the wage lien by certified mail with return receipt requested, the employer or affected party may petition the court in which foreclosure is authorized under RCW 60.90.070, for an order releasing the wage lien. If no action to foreclose the lien claim has been filed, the clerk of the court shall assign a cause number to the application and obtain from the applicant a filing fee pursuant to *RCW 36.18.016(18). If an action has been filed to foreclose the lien claim, the application shall be made a part of that action.
+
+(c) If the lien claimant acted unreasonably and in bad faith in refusing to file a release of the wage lien, the employer or affected party shall be entitled to recover its attorneys' fees and costs incurred in the action, and the court in its discretion may also issue a fine not to exceed $1,000.
+
+(d) For liens on real property and titled goods, the release must include:
+
+(i) The name, telephone number, address, and relationship to the wage lien of the person filing the notice;
+
+(ii) The name, telephone number, and address of the lien claimant;
+
+(iii) The name of the employer;
+
+(iv) A description of the property subject to the wage lien;
+
+(v) The amount for which the wage lien was claimed;
+
+(vi) The signature of the lien claimant, the lien claimant's assignor, or a person authorized to act on the lien claimant's behalf;
+
+(vii) A certified acknowledgment as set forth in subsection (4) of this section; and
+
+(viii) The reference number of the original or amended wage lien.
+
+(3) The person filing the release or termination statement shall mail a copy of the release or termination statement to the person against whom the lien claim was made by first-class mail within 10 days of filing the notice of release or termination.
+
+(4)(a) A release of wage lien on real property must comply with the recording standards established in RCW 65.04.045 and the county auditor shall record the release in the same manner as deeds and other instruments of title are recorded under chapter 65.08 RCW.
+
+(b) For liens on real property and titled goods, a release of wage lien substantially in the following form is sufficient, provided it complies with the formatting requirements of RCW 65.04.045 (1)(a) and (b), (2), and (3):

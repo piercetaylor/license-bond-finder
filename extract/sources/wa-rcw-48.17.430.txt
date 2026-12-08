@@ -1,0 +1,15 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=48.17.430
+title: RCW 48.17.430, Public adjuster's bond
+retrieved: 2026-12-08
+scope: full section
+sha256: 2e690ec590dfe0e11b1450878aa5b8fec02165f506b877334fa93b14503686e9
+---
+RCW 48.17.430
+
+Public adjuster's bond.
+
+(1) Prior to the issuance of a license as public adjuster, the applicant therefor shall file with the commissioner and shall thereafter maintain in force while so licensed a surety bond in favor of the people of the state of Washington, executed by an authorized corporate surety approved by the commissioner, in the amount of five thousand dollars. The bond may be continuous in form, and total aggregate liability on the bond may be limited to the payment of five thousand dollars. The bond shall be contingent on the accounting by the adjuster to any insured whose claim he or she is handling, for moneys or any settlement received in connection therewith.
+
+(2) Any such bond shall remain in force until the surety is released from liability by the commissioner, or until canceled by the surety. Without prejudice to any liability accrued prior to cancellation, the surety may cancel a bond upon thirty days advance notice in writing filed with the commissioner.
+
+(3) Such bond shall be required of any adjuster acting as a public adjuster as of the effective date of this code, or thereafter under any unexpired license heretofore issued.

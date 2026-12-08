@@ -1,0 +1,7 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0308/Sections/0308.02.html
+title: Fla. Stat. 308.02, Bond; penalties
+retrieved: 2026-12-08
+scope: full section
+sha256: 7b4e62728a18ec7e4af6ae14d1364a43194179e5481e207489ac29c3ab90a03e
+---
+308.02 Bond; penalties.—Before obtaining the license provided for in s. 308.03, said shipping master shall execute a bond, with two good and sufficient sureties, to be approved by the mayor, in the sum of $2,000, payable to the mayor and the mayor’s successors in office, conditioned for the honest and faithful transaction of all business appertaining to the shipping master’s office and occupation; and if any shipping master, or any other person by his or her consent, procurement, advice or connivance, shall be found guilty of harboring, concealing or enticing away any marine or seaman from a vessel, or encouraging any marine or seaman to mutiny or disobey lawful orders, he, she, or they shall, in addition to the punishment provided by law for every such offense under this chapter, forfeit for the use of the port or town for which the shipping master is appointed, not less than $100 nor more than $1,000; the cause to be tried in the proper court on complaint of the mayor or party aggrieved.

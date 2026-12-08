@@ -1,0 +1,7 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0331/Sections/0331.342.html
+title: Fla. Stat. 331.342, Negotiability of bonds
+retrieved: 2026-12-08
+scope: full section
+sha256: d96652c65132058c3290dd3add29adf0c9394641cfb4072946b7742ebf400148
+---
+331.342 Negotiability of bonds.—Any bond issued under this act and any interim certificate, receipt, or temporary bond shall, in the absence of an express recital on the face thereof that it is nonnegotiable, be fully negotiable and shall be and constitute negotiable instruments within the meaning and for all purposes of the law merchant and the laws of the State of Florida.

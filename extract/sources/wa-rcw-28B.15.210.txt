@@ -1,0 +1,13 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=28B.15.210
+title: RCW 28B.15.210, Fees—University of Washington—Disposition of building fees
+retrieved: 2026-12-08
+scope: full section
+sha256: 2895519397f8728185a7e455fdc12ec691413722921442388461b013b5ad7e10
+---
+RCW 28B.15.210
+
+Fees—University of Washington—Disposition of building fees.
+
+Within 35 days from the date of collection thereof, all building fees at the University of Washington, including building fees to be charged students registering in the schools of medicine and dentistry, shall be paid into the state treasury and credited as follows:
+
+One-half or such larger portion as may be necessary to prevent a default in the payments required to be made out of the bond retirement fund to the "University of Washington bond retirement fund" and the remainder thereof to the "University of Washington building account." The sum so credited to the University of Washington building account shall be used exclusively for the purpose of erecting, altering, maintaining, equipping, or furnishing buildings, and for certificates of participation under chapter 39.94 RCW, except for any sums transferred as authorized in RCW 28B.20.725(3). The sum so credited to the University of Washington bond retirement fund shall be used for the payment of principal of and interest on bonds outstanding as provided by chapter 28B.20 RCW except for any sums transferred as authorized in RCW 28B.20.725(5). During the 2023-2025 and 2025-2027 fiscal biennia, sums credited to the University of Washington building account may also be used for routine facility maintenance, utility costs, and facility condition assessments. During the 2025-2027 fiscal biennium, the legislature may direct the state treasurer to make transfers of money in the University of Washington building account to the institutions of higher education operating fees account.

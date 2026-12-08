@@ -1,0 +1,27 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0200-0299/0206/Sections/0206.9952.html
+title: Fla. Stat. 206.9952, Application for license as a natural gas fuel retailer
+retrieved: 2026-12-08
+scope: full section
+sha256: 8e508136f8c57f876c2e5dd550b3cf622e22473caa33da92152937ad0454aa31
+---
+206.9952 Application for license as a natural gas fuel retailer.—
+
+(1) It is unlawful for any person to engage in business as a natural gas fuel retailer within this state unless the person is the holder of a valid license issued by the department to engage in such business.
+
+(2) A person who has facilities for placing natural gas fuel into the supply system of an internal combustion engine fueled by individual portable containers of 10 gallons or less is not required to be licensed as a natural gas fuel retailer, provided that the fuel is only used for exempt purposes.
+
+(3)(a) Any person who acts as a natural gas retailer and does not hold a valid natural gas fuel retailer license shall pay a penalty of $200 for each month of operation without a license. This paragraph expires December 31, 2029.
+
+(b) Effective January 1, 2030, any person who acts as a natural gas fuel retailer and does not hold a valid natural gas fuel retailer license shall pay a penalty of 25 percent of the tax assessed on the total purchases made during the unlicensed period.
+
+(4) To procure a natural gas fuel retailer license, a person shall file an application and a bond with the department on a form prescribed by the department. The department may not issue a license upon the receipt of any application unless it is accompanied by a bond.
+
+(5) When a natural gas fuel retailer license application is filed by a person whose previous license was canceled for cause by the department or the department believes that such application was not filed in good faith or is filed by another person as a subterfuge for the actual person in interest whose previous license has been canceled, the department may, if evidence warrants, refuse to issue a license for such an application.
+
+(6) Upon the department’s issuance of a natural gas fuel retailer license, such license remains in effect so long as the natural gas fuel retailer is in compliance with the requirements of this part.
+
+(7) Such license may not be assigned and is valid only for the natural gas fuel retailer in whose name the license is issued. The license shall be displayed conspicuously by the natural gas fuel retailer in the principal place of business for which the license was issued.
+
+(8) With the exception of a state or federal agency or a political subdivision licensed under this chapter, each person, as defined in this part, who operates as a natural gas fuel retailer shall report monthly to the department and pay a tax on all natural gas fuel purchases beginning January 1, 2030.
+
+(9) Each license shall be renewed annually by submitting a reapplication to the department.

@@ -1,0 +1,11 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0600-0699/0627/Sections/0627.751.html
+title: Fla. Stat. 627.751, Surety on required bonds; release
+retrieved: 2026-12-08
+scope: full section
+sha256: 94dc4b7dfd07604d7cc73c9a21f7dc272bb622d857f6fd570ad86964648b854a
+---
+627.751 Surety on required bonds; release.—
+
+(1) Subject to other provisions of this part, any authorized surety insurer may be accepted as surety on the bond of any person required by the laws of this state to give bond and may be the only surety necessary to render the bond valid; but other surety may, in the discretion of the official authorized to approve the bond, be required.
+
+(2) A surety insurer may be released from its liability on the same terms and conditions as are by law prescribed for the release of individuals and shall be subject to all the rights and liabilities of natural persons.

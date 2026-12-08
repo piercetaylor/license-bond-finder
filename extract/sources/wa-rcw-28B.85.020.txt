@@ -1,0 +1,49 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=28B.85.020
+title: RCW 28B.85.020, Council's duties—Rule-making authority. (Effective until December 1, 2026.)
+retrieved: 2026-12-08
+scope: full section
+sha256: 8fc2b45821c4add1d79ce79d9892733bc43fd63d9afbd936d875d43a1eedd2c5
+---
+RCW 28B.85.020
+
+Council's duties—Rule-making authority. (Effective until December 1, 2026.)
+
+(1) The council:
+
+(a) Shall adopt by rule, in accordance with chapter 34.05 RCW, minimum standards for degree-granting institutions concerning granting of degrees, quality of education, unfair business practices, financial stability, and other necessary measures to protect citizens of this state against substandard, fraudulent, or deceptive practices. The rules shall require that an institution operating in Washington:
+
+(i) Be accredited;
+
+(ii) Have applied for accreditation and such application is pending before the accrediting agency;
+
+(iii) Have been granted a waiver by the council waiving the requirement of accreditation; or
+
+(iv) Have been granted an exemption by the council from the requirements of this subsection (1)(a), provided that any such exemption shall not suspend, supersede, or reduce student consumer protections or the authority of the council to investigate and enforce provisions of this chapter;
+
+(b) May investigate any entity the council reasonably believes to be subject to the jurisdiction of this chapter. In connection with the investigation, the council may administer oaths and affirmations, issue subpoenas and compel attendance, take evidence, and require the production of any books, papers, correspondence, memorandums, or other records which the council deems relevant or material to the investigation. The council, including its staff and any other authorized persons, may conduct site inspections, the cost of which shall be borne by the institution, and examine records of all institutions subject to this chapter;
+
+(c) Is responsible for maintaining and developing interstate reciprocity agreements with other state or multistate entities if the agreements are consistent with the purposes in this chapter as determined by the council, and provided that, beginning July 1, 2028, the agreements:
+
+(i) Do not suspend, supersede, or reduce student consumer protections or the authority of the council to investigate and enforce provisions of this chapter;
+
+(ii) Maintain the authority and capabilities of the council to investigate complaints of students who are residents of, or domiciled in, Washington in regard to compliance provisions of this chapter for distance, online, or other degree programs;
+
+(iii) Do not reduce surety or bond requirements for institutions adopted by the council pursuant to this chapter; and
+
+(iv) Ensure disclosure of any investigation, suspension, or provisional status relating to either financial instability, eligibility for participation in federal or state financial aid programs, or accreditation requirements to the council and students of the institutions, or prospective students, residing in Washington;
+
+(d) May enter into agreements with degree-granting institutions of higher education based in this state, that are otherwise exempt under the provisions of (a) of this subsection, for the purpose of ensuring consistent consumer protection in interstate distance delivery of higher education;
+
+(e) Shall develop an interagency agreement with the workforce training and education coordinating board to regulate degree-granting private vocational schools with respect to degree and nondegree programs; and
+
+(f) Shall develop and disseminate information to the public about entities that sell or award degrees without requiring appropriate academic achievement at the postsecondary level, including but not limited to, a description of the substandard and potentially fraudulent practices of these entities, and advice about how the public can recognize and avoid the entities. To the extent feasible, the information shall include links to additional resources that may assist the public in identifying specific institutions offering substandard or fraudulent degree programs.
+
+(2) Financial disclosures provided to the council by degree-granting private vocational schools are not subject to public disclosure under chapter 42.56 RCW to the extent that such records are exempt from disclosure by the federal government and are not relied on as part of federal or state determinations relating to (a) eligibility of students enrolled in the institution to receive federal or state financial aid; (b) the level of surety or bond required to be maintained by the institution; or (c) resolving any investigation relating to the ability of the institution to offer educational programs authorized by the council or workforce training and education coordinating board.
+
+(3)(a) If the governing council of state authorization reciprocity agreements has not amended its bylaws and policies to provide student consumer protections equivalent to those established in chapter 82, Laws of 2025 by July 1, 2028, the student achievement council shall undertake a review of continuing participation in state authorization reciprocity agreements and may initiate alternative arrangements with individual states or groups of states. The student achievement council shall determine whether the governing council's bylaws and policies provide equivalent protections.
+
+(b) By December 31, 2026, the student achievement council shall report, in compliance with RCW 43.01.036, to the appropriate committees of the legislature on whether the governing council of state authorization reciprocity agreements has amended its bylaws and policies, or is likely to amend its bylaws and policies, by July 1, 2028.
+
+(c) If the student achievement council determines that the bylaws and policies of state authorization reciprocity agreements do not provide for such equivalent student consumer protections, then the student achievement council shall establish a process for administering interstate reciprocity agreements for distance education outside of state authorization reciprocity agreements and for facilitating a smooth transition of the administration by July 1, 2028.
+
+(4) For purposes of this section, "prospective student" includes any resident who has submitted an application, all or in part, for admission or acceptance to a program of an institution, and anyone who the institution is soliciting to enroll.

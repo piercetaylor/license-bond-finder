@@ -1,0 +1,11 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0400-0499/0487/Sections/0487.046.html
+title: Fla. Stat. 487.046, Application; licensure
+retrieved: 2026-12-08
+scope: full section
+sha256: 0806365d37a6f4ad8740df319cbbb493ef8fa4b967b37e908bf4c19fdb400284
+---
+487.046 Application; licensure.—
+
+(1) Application for license shall be filed with the department by using a form prescribed by the department or by using the department’s website. Each application shall contain information regarding the applicant’s qualifications, proposed operations, and license classification or subclassifications, as prescribed by rule.
+
+(2) If the department finds the applicant qualified in the classification for which the applicant has applied, and if the applicant applying for a license to engage in aerial application of pesticides has met all of the requirements of the Federal Aviation Administration and the Department of Transportation of this state to operate the equipment described in the application and has shown proof of liability insurance or posted a surety bond in an amount to be set forth by rule of the department, the department shall issue a certified applicator’s license, limited to the classifications for which the applicant is qualified. The license shall expire as required by rules promulgated under this part, unless it has been revoked or suspended by the department prior to expiration, for cause as provided in this part. The license or authorization card issued by the department verifying licensure shall be kept on the person of the licensee while performing work as a licensed applicator.

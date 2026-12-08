@@ -1,0 +1,11 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0600-0699/0648/Sections/0648.3875.html
+title: Fla. Stat. 648.3875, Bail bond agent in charge; qualifications
+retrieved: 2026-12-08
+scope: full section
+sha256: 01a89b395ac22b7ef9eccbcf7f47a067c7b53efb264707117e175faf21b03bdc
+---
+648.3875 Bail bond agent in charge; qualifications.—
+
+(1) An application for designation as a bail bond agent in charge must be submitted on forms prescribed by the department. The application must include the applicant’s full name and the applicant’s license number issued pursuant to s. 648.27.
+
+(2) To qualify as a bail bond agent in charge, it must affirmatively appear that, at the time of application and throughout the period of licensure, the applicant has complied with s. 648.285 and that the applicant has been licensed as a bail bond agent for the 24 months immediately preceding the appointment as the bail bond agent in charge.

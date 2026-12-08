@@ -1,0 +1,69 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0200-0299/0215/Sections/0215.22.html
+title: Fla. Stat. 215.22, Certain income and certain trust funds exempt
+retrieved: 2026-12-08
+scope: full section
+sha256: 44e961c0f24660360cacaa28e441f2704a426948ddf565a2e2398b79812b42fd
+---
+215.22 Certain income and certain trust funds exempt.—
+
+(1) The following income of a revenue nature or the following trust funds shall be exempt from the appropriation required by s. 215.20(1):
+
+(a) Student financial aid or prepaid tuition receipts.
+
+(b) Trust funds administered by the Department of the Lottery.
+
+(c) Departmental administrative assessments for administrative divisions.
+
+(d) Funds charged by a state agency for services provided to another state agency, by a state agency for services provided to the judicial branch, or by the judicial branch for services provided to a state agency.
+
+(e) State, agency, or political subdivision investments by the Chief Financial Officer.
+
+(f) Retirement or employee benefit funds.
+
+(g) Self-insurance programs administered by the Chief Financial Officer.
+
+(h) Medicaid, Medicare, or third-party receipts for client custodial care.
+
+(i) Bond proceeds or revenues dedicated for bond repayment, except for the Documentary Stamp Clearing Trust Fund administered by the Department of Revenue.
+
+(j) Trust funds administered by the Department of Education.
+
+(k) Trust funds administered by the Department of Transportation.
+
+(l) The following trust funds administered by the Department of Agriculture and Consumer Services:
+
+1. The Citrus Inspection Trust Fund.
+
+2. The Florida Forever Program Trust Fund.
+
+3. The Market Improvements Working Capital Trust Fund.
+
+4. The Pest Control Trust Fund.
+
+5. The Plant Industry Trust Fund.
+
+(m) The Motor Vehicle License Clearing Trust Fund.
+
+(n) The Solid Waste Management Trust Fund.
+
+(o) The Communications Working Capital Trust Fund of the Department of Management Services.
+
+(p) The Camp Blanding Management Trust Fund.
+
+(q) That portion of the Highway Safety Operating Trust Fund funded by the motorcycle safety education fee collected pursuant to s. 320.08(1)(c).
+
+(r) Tobacco Settlement Trust Funds administered by any agency.
+
+(s) The Save Our Everglades Trust Fund.
+
+(t) Voluntary contributions collected pursuant to s. 464.0195(3).
+
+(u) Taxes imposed on slot machine revenues pursuant to s. 551.106(2).
+
+(v) That portion of the fines to be disbursed to the Florida Network of Children’s Advocacy Centers, Inc., collected pursuant to s. 938.10.
+
+(2) Moneys and income of a revenue nature shared with political subdivisions or received from taxes or fees authorized to be levied by any political subdivision, including moneys from service charges, fees, costs, and fines deposited into the Clerks of the Court Trust Fund within the Department of Revenue, shall be exempt from the deduction required by s. 215.20(1).
+
+(3) In addition to the exemptions enumerated in subsections (1) and (2), the Executive Office of the Governor is authorized to exempt any income when, by the operation of this law and pursuant to s. 215.24, federal matching funds or contributions or private grants to any trust fund would be lost to the state.
+
+(4) Notwithstanding the exemptions granted in subsections (1), (2), and (3), this section shall not exempt income of a revenue nature or any trust fund which was subject to the service charge pursuant to s. 215.20 on January 1, 1990.

@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=70.87.140
+title: RCW 70.87.140, Operation without permit enjoinable
+retrieved: 2026-12-08
+scope: full section
+sha256: 3afb5985fa3f539e6e88a682651d1574dd578df7b8f4e941d620ab93c0e0a324
+---
+RCW 70.87.140
+
+Operation without permit enjoinable.
+
+Whenever any conveyance is being operated without a permit required by this chapter, the attorney general or the prosecuting attorney of the county may apply to the superior court of the county in which the conveyance is located for a temporary restraining order or a temporary or permanent injunction restraining the operation of the conveyance until the department issues a permit for the conveyance. No bond may be required from the department in such proceedings.

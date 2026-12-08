@@ -1,0 +1,11 @@
+url: https://revisor.mo.gov/main/OneSection.aspx?section=71.806
+title: RSMo 71.806, Bonds, term of, form, interest rate, private sale authorized
+retrieved: 2026-12-08
+scope: full section
+sha256: acfda40e08d0d5bf9aea1d11666b37978edf4cb63c96a934de51c4c2391ef29b
+---
+71.806. Bonds, term of, form, interest rate, private sale authorized. — The notes and bonds issued hereunder shall bear such date or dates, and shall mature at such time or times, in the case of any general obligation bond or note not exceeding twenty years, from the date of issue of such original bond or note, and in the case of any revenue bond not exceeding fifty years from the date of issue, as may be provided by the governing body of such city. The notes and bonds shall bear interest at such rate, be in such denominations, be in such form, either coupon or registered, carry such registration privileges, be executed in such manner, be payable in such medium of* payment, at such place or places and be subject to such terms of redemption as provided. The notes and bonds shall be sold at public or private sale, at such price or prices as shall be determined.
+
+(L. 1972 H.B. 1156 § 9)
+
+*Word "or" appears in original rolls.

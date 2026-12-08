@@ -1,0 +1,33 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0500-0599/0548/Sections/0548.071.html
+title: Fla. Stat. 548.071, Suspension or revocation of license or permit by commission
+retrieved: 2026-12-08
+scope: full section
+sha256: 1305fbb222bd67b853c64db040524fe63b12e85d56cc2bfa28f93d190349c960
+---
+548.071 Suspension or revocation of license or permit by commission.—The commission may suspend or revoke a license or permit if the commission finds that the licensee or permittee:
+
+(1) Is guilty of violating this chapter or the rules of the commission.
+
+(2) Has committed fraud or deceit in securing any license or permit.
+
+(3) Has been convicted of, has pleaded guilty to, has entered a plea of nolo contendere to, or has been found guilty of a crime involving moral turpitude in any jurisdiction within 10 years preceding the suspension or revocation.
+
+(4) Is guilty of unprofessional or unethical conduct.
+
+(5) Has made a misstatement of a material fact, fraudulently concealed a material fact, or induced or aided another person in misstating or concealing any material fact in any application or other proceeding under this chapter.
+
+(6) Has failed to account for or pay over moneys belonging to others which have come into her or his possession in connection with a match.
+
+(7) Has failed to furnish to the proper party a copy of any contract or statement required by this chapter or has breached such a contract.
+
+(8) Has paid or agreed to pay any money or article of value to any licensee or permittee for soliciting or for business secured or for rendering any service or the doing of any of the acts forbidden by this chapter and the rules adopted hereunder.
+
+(9) Has loaned her or his license or permit to another person or has borrowed or used the license or permit of another.
+
+(10) Has employed a person who does not hold a license or permit as required by law.
+
+(11) Has failed to maintain in force the bond required by this chapter or has failed to deposit with the commission the required cash, check, or securities.
+
+(12) Has been disciplined by the commission or similar agency or body of any jurisdiction.
+
+(13) Has failed to pay a fine imposed under this chapter.

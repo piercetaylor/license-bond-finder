@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=46.80.040
+title: RCW 46.80.040, Issuance of license—Fee
+retrieved: 2026-12-08
+scope: full section
+sha256: 5a6fced4d58e3f359c268236e4c9767faf2be3cd339430634f1060c33d193e49
+---
+RCW 46.80.040
+
+Issuance of license—Fee.
+
+The application, together with a fee of twenty-five dollars, and a surety bond as provided in RCW 46.80.070, shall be forwarded to the department. Upon receipt of the application the department shall, if the application is in order, issue a vehicle wrecker's license authorizing the wrecker to do business as such and forward the fee to the state treasurer, to be deposited in the motor vehicle fund. Upon receiving the certificate the owner shall cause it to be prominently displayed in the place of business, where it may be inspected by an investigating officer at any time.

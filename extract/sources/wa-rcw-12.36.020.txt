@@ -1,0 +1,15 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=12.36.020
+title: RCW 12.36.020, Appeal—Procedure—Notice filing—Fee—Bond or undertaking—Service—Costs of record preparation
+retrieved: 2026-12-08
+scope: full section
+sha256: ea9a7fd74576f2f33593192123cfaa5a6f95aae5b39f665f8ff918dfaee802ff
+---
+RCW 12.36.020
+
+Appeal—Procedure—Notice filing—Fee—Bond or undertaking—Service—Costs of record preparation.
+
+(1) To appeal a judgment or decision in a small claims action, an appellant shall file a notice of appeal in the district court, pay the statutory superior court filing fee, post the required bond or undertaking, and serve a copy of the notice of appeal on all parties of record within thirty days after the judgment is rendered or decision made.
+
+(2) No appeal may be allowed, nor proceedings on the judgment or decision stayed, unless a bond or undertaking shall be executed on the part of the appellant and filed with and approved by the district court. The bond or undertaking shall be executed with two or more personal sureties, or a surety company as surety, to be approved by the district court, in a sum equal to twice the amount of the judgment and costs, or twice the amount in controversy, whichever is greater, conditioned that the appellant will pay any judgment, including costs, as may be rendered on appeal. No bond is required if the appellant is a county, city, town, or school district.
+
+(3) When an appellant has filed a notice of appeal, paid the statutory superior court filing fee and the costs of preparation of the complete record as set forth in RCW 3.62.060(1)(h), and posted the bond or undertaking as required, the clerk of the district court shall immediately file a copy of the notice of appeal, the filing fee, and the bond or undertaking with the superior court.

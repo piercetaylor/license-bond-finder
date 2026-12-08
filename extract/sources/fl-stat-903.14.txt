@@ -1,0 +1,13 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0900-0999/0903/Sections/0903.14.html
+title: Fla. Stat. 903.14, Contracts to indemnify sureties
+retrieved: 2026-12-08
+scope: full section
+sha256: 052874c110ab88d1630bd9d733c1cee3a41eafc1ec37d7206c0d1cc612fe81fd
+---
+903.14 Contracts to indemnify sureties.—
+
+(1) A surety shall file with the bond an affidavit stating the amount and source of any security or consideration which the surety or anyone for his or her use has received or been promised for the bond. The affidavit may be filed in person or electronically.
+
+(2) A surety may maintain an action against the indemnitor only on agreements set forth in the affidavit. In an action by the indemnitor to recover security or collateral, the surety shall have the right to retain only the security or collateral stated in the affidavit.
+
+(3) A limited surety or licensed bond agent may file a statement in lieu of the affidavit required in subsection (1). Such statement must be filed within 30 days from the execution of the undertaking.

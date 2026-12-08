@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=79.14.040
+title: RCW 79.14.040, Compensation to owners of private rights and to state for surface damage
+retrieved: 2026-12-08
+scope: full section
+sha256: fb224782fb13615cccc28df2907eb468b81687ae20ec14b4babc8a9827c2e427
+---
+RCW 79.14.040
+
+Compensation to owners of private rights and to state for surface damage.
+
+No lessee shall commence any operation upon lands covered by the lease until such lessee has provided for compensation to owners of private rights therein according to law, or in lieu thereof, filed a surety bond with the department in an amount sufficient in the opinion of the commissioner to cover such compensation until the amount of compensation is determined by agreement, arbitration, or judicial decision and has provided for compensation to the state of Washington for damage to the surface rights of the state in accordance with the rules adopted by the department.

@@ -1,0 +1,13 @@
+url: https://revisor.mo.gov/main/OneSection.aspx?section=229.060
+title: RSMo 229.060, Contractor to give bond
+retrieved: 2026-12-08
+scope: full section
+sha256: 4433bf894268a7e4f280aa8dc840b65ff8fc1358dfb2b52f70b66731bc78d485
+---
+229.060. Contractor to give bond. — The contractor shall enter into a bond in such sum as may be fixed by the county commission, township board or district commissioners, with some surety company authorized to do business in this state as surety thereon or other good and sufficient surety, the condition of such bond to be that the contractor will faithfully discharge his duties under the contract within the time and in the manner therein provided, and that he will furnish and promptly pay for all labor employed and materials used and equipment rented in the performance of said contract, and the state, county or political subdivision, or any laborer, materialman or other person injured by breach of such contract may sue on such bond. All such bonds when approved by the proper authorities shall be recorded upon the proper records.
+
+(RSMo 1939 § 8597)
+
+Prior revisions: 1929 § 7948; 1919 § 10735; 1909 § 10564
+
+Bond of contractors for public work, generally, 107.170

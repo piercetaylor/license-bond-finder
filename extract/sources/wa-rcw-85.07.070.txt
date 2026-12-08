@@ -1,0 +1,13 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=85.07.070
+title: RCW 85.07.070, Funding bonds—Form, term, execution, interest
+retrieved: 2026-12-08
+scope: full section
+sha256: dd13d5e22125a73540e39f7627f10235ccda7b75ca2712d3705363b3e875dbb1
+---
+RCW 85.07.070
+
+Funding bonds—Form, term, execution, interest.
+
+(1) Said bonds shall be numbered consecutively from one upwards and shall be in denominations of not less than one hundred dollars nor more than one thousand dollars each. They shall bear the date of issue, shall be made payable in not more than ten years from the date of their issue, and shall bear interest at a rate or rates as authorized by the board of commissioners, payable annually. The bonds may be in any form, including bearer bonds or registered bonds as provided in RCW 39.46.030. The bonds and any coupon shall be signed by the chair of the board of commissioners of each district and shall be attested by the secretary of said board. The seal, if any, of such district shall be affixed to each bond, but it need not be affixed to any coupon.
+
+(2) Notwithstanding subsection (1) of this section, such bonds may be issued and sold in accordance with chapter 39.46 RCW.

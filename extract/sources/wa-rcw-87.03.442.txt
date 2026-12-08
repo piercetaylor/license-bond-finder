@@ -1,0 +1,13 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=87.03.442
+title: RCW 87.03.442, Bonds of secretary and depositaries
+retrieved: 2026-12-08
+scope: full section
+sha256: 9fface01885f3e9ae63fadc0244d99c4fefc929c1a20783d9fef63ed901a72e8
+---
+RCW 87.03.442
+
+Bonds of secretary and depositaries.
+
+The secretary or other authorized person shall issue receipts for all moneys received for deposit in such funds and he or she and any other person handling the funds shall furnish a surety bond to be approved by the board and the attorney for the district, in such amount as the board may designate and conditioned for the safekeeping of such funds and the premium thereon shall be paid by the district.
+
+Upon depositing any district funds the secretary shall demand and the depositary bank shall furnish a surety bond, to be approved by the board and the attorney, in an amount equal to the maximum deposit, conditioned for the prompt payment of the deposits upon demand, and the bond shall not be canceled during the time for which it was written. Or the depositary may deposit with the secretary or in some bank to the credit of the district in lieu of the bond, securities approved by the board of a market value in an amount not less than the amount of the maximum deposit. All depositaries which have qualified for insured deposits under any federal deposit insurance act need not furnish bonds or securities, except for so much of the deposit as is not so insured.

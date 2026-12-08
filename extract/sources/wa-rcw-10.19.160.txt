@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=10.19.160
+title: RCW 10.19.160, Surrender of person under surety's bond
+retrieved: 2026-12-08
+scope: full section
+sha256: de9ff452ac047e73cea015ad60db51c4e38d244a51ed3b1fcf48cc341a403d12
+---
+RCW 10.19.160
+
+Surrender of person under surety's bond.
+
+The surety on the bond may return to custody a person in a criminal case under the surety's bond if the surrender is accompanied by a notice of forfeiture or a notarized affidavit specifying the reasons for the surrender. The surrender shall be made to the county or city jail affiliated with the jurisdiction issuing the warrant resulting in bail. Upon surrender, a person must be held until the next judicial day or until another bond is posted.

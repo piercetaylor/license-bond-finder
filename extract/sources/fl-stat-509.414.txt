@@ -1,0 +1,13 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0500-0599/0509/Sections/0509.414.html
+title: Fla. Stat. 509.414, Judgment for plaintiff when goods retained by or redelivered to defendant
+retrieved: 2026-12-08
+scope: full section
+sha256: 5e702c1d961ccd5bfe841bfbfaec3c46d2b96ad7833423071bbd9c0409d2e7f0
+---
+509.414 Judgment for plaintiff when goods retained by or redelivered to defendant.—
+
+(1) If it appears that the property was retained by, or redelivered to, the defendant on the defendant’s forthcoming bond, either under s. 509.406(4) or (6), the plaintiff shall take judgment for the property, which may include reasonable attorney’s fees and costs, and against the defendant and the surety on the forthcoming bond for the value of the outstanding account, and the judgment, which may include reasonable attorney’s fees and costs, shall be satisfied by the recovery and sale of the property or the amount adjudged against the defendant and the defendant’s surety.
+
+(2) After the judgment is rendered, the plaintiff may seek a writ of possession for the property and execution for the plaintiff’s costs or have execution against the defendant and the defendant’s surety for the amount recovered and costs. If the plaintiff elects to have a writ of possession for the property and the officer is unable to find the property, the plaintiff may immediately have execution against the defendant and the defendant’s surety for the whole amount recovered less the value of any property found by the officer. If the plaintiff has execution for the whole amount, the officer shall release all property taken under the writ of possession.
+
+(3) In any proceeding to ascertain the value of the property so that judgment for the value may be entered, the value of each article shall be found.

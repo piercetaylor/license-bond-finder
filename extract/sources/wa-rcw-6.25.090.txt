@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=6.25.090
+title: RCW 6.25.090, Bond—Additional security
+retrieved: 2026-12-08
+scope: full section
+sha256: d40f3848bc0d0fa3fb614b0fffe0bfcf2f7e839d16c98523be6d7c57e25d1e91
+---
+RCW 6.25.090
+
+Bond—Additional security.
+
+The defendant may, at any time before judgment, move the court or judge for additional security on the part of the plaintiff, or for security if none was required under RCW 6.25.080, and if, on such motion, the court or judge is satisfied that security or additional security should be required or that the surety in the plaintiff's bond has removed from this state or is not sufficient, the attachment may be vacated, and restitution directed of any property taken under it, unless in a reasonable time, to be fixed by the court or judge, further security is given by the plaintiff in form as provided in RCW 6.25.080.

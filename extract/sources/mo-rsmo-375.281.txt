@@ -1,0 +1,15 @@
+url: https://revisor.mo.gov/main/OneSection.aspx?section=375.281
+title: RSMo 375.281, Company to furnish bond or certificate of authority before pleading
+retrieved: 2026-12-08
+scope: full section
+sha256: 8da2135ee28790ef75628d61d095878470b4c9f86e624fbd38e1cd31e791e01b
+---
+375.281. Company to furnish bond or certificate of authority before pleading. — Before any insurance company, association, or other insurer not incorporated or authorized under the laws of this state shall file or cause to be filed in any action, suit or other proceeding instituted against it any answer or other pleading, the insurance company, association, or other insurer aforesaid shall either:
+
+(1) Deposit with the clerk of the court in which the action, suit or proceeding is pending, cash or securities, or shall file with the clerk a bond with good and sufficient sureties to be approved by the court, in any amount to be fixed by the court sufficient to secure the payment of any final judgment which may be rendered against it in the action, together with costs thereof; provided, however, that the court may in its discretion make an order dispensing with the deposit or bond where the insurer makes a showing satisfactory to the court that* it maintains in a state of the United States funds or securities, in trust or otherwise, sufficient and available to satisfy any final judgment which may be entered in the action, suit or proceedings; or
+
+(2) Shall procure a certificate of authority to transact the business of insurance in this state.
+
+(L. 1951 p. 276 § 375.165, A.L. 1967 p. 516)
+
+*Word "that" does not appear in original rolls.

@@ -1,0 +1,7 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0600-0699/0601/Sections/0601.39.html
+title: Fla. Stat. 601.39, Special inspectors
+retrieved: 2026-12-08
+scope: full section
+sha256: 648a601a712e4546fdfdb82461c6e8d65b07956178b8c9990ce1e1bb03c209e9
+---
+601.39 Special inspectors.—In cases of emergency or necessity, when no citrus fruit inspector is available for inspection of a particular lot of citrus fruit or the canned or concentrated products thereof, the Department of Agriculture may designate some fit and competent individual to inspect, test, and certify as to such lot of fruit or the canned or concentrated products thereof. Certificates made or issued by such designated individual shall be signed by her or him as “Special citrus fruit inspector.” The designated individual shall not be required to give any bond, but shall be subject to the penalties imposed for violation of any of the provisions of the citrus fruit laws.

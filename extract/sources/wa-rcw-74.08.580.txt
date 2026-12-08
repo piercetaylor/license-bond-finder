@@ -1,0 +1,57 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=74.08.580
+title: RCW 74.08.580, Electronic benefit cards—Prohibited uses—Violations
+retrieved: 2026-12-08
+scope: full section
+sha256: 93f18adb751ce035bd06406ddbf10805ab60bd7ce06750fe512ea21d43ccf85f
+---
+RCW 74.08.580
+
+Electronic benefit cards—Prohibited uses—Violations.
+
+(1) Any person receiving public assistance is prohibited from using electronic benefit cards or cash obtained with electronic benefit cards:
+
+(a) For the purpose of participating in any of the activities authorized under chapter 9.46 RCW;
+
+(b) For the purpose of parimutuel wagering authorized under chapter 67.16 RCW;
+
+(c) To purchase lottery tickets or shares authorized under chapter 67.70 RCW;
+
+(d) For the purpose of participating in or purchasing any activities located in a tattoo, body piercing, or body art shop licensed under chapter 18.300 RCW;
+
+(e) To purchase cigarettes as defined in RCW 82.24.010 or tobacco products as defined in RCW 82.26.010;
+
+(f) To purchase any items regulated under Title 66 RCW; or
+
+(g) For the purpose of purchasing or participating in any activities in any location listed in subsection (2) of this section.
+
+(2) The following businesses must disable the ability of ATM and point-of-sale machines located on their business premises to accept the electronic benefit card:
+
+(a) Taverns licensed under RCW 66.24.330;
+
+(b) Beer/wine specialty stores licensed under RCW 66.24.371 except if the licensee is an authorized supplemental nutrition assistance program or women, infants, and children retailer;
+
+(c) Nightclubs licensed under RCW 66.24.600;
+
+(d) Bail bond agencies regulated under chapter 18.185 RCW;
+
+(e) Gambling establishments licensed under chapter 9.46 RCW;
+
+(f) Tattoo, body piercing, or body art shops regulated under chapter 18.300 RCW;
+
+(g) Adult entertainment venues with performances that contain erotic material where minors under the age of eighteen are prohibited under RCW 9.68A.150; and
+
+(h) Any establishments where persons under the age of eighteen are not permitted.
+
+(3) The department must notify the licensing authority of any business listed in subsection (2) of this section that such business has continued to allow the use of the electronic benefit card in violation of subsection (2) of this section.
+
+(4) Only the recipient, an eligible member of the household, or the recipient's authorized representative may use an electronic benefit card or the benefit and such use shall only be for the respective benefit program purposes. Unless a recipient's family member is an eligible member of the household, the recipient's authorized representative, an alternative cardholder, or has been assigned as a protective payee, no family member may use the benefit card. The recipient shall not sell, or attempt to sell, exchange, or donate an electronic benefit card or any benefits to any other person or entity.
+
+(5) The first violation of subsection (1) of this section by a recipient constitutes a class 4 civil infraction under RCW 7.80.120. Second and subsequent violations of subsection (1) of this section constitute a class 3 civil infraction under RCW 7.80.120.
+
+(a) The department shall notify, in writing, all recipients of electronic benefit cards that any violation of subsection (1) of this section could result in legal proceedings and forfeiture of all cash public assistance.
+
+(b) Whenever the department receives notice that a person has violated subsection (1) of this section, the department shall notify the person in writing that the violation could result in legal proceedings and forfeiture of all cash public assistance.
+
+(c) The department shall assign a protective payee to the person receiving public assistance who violates subsection (1) of this section two or more times.
+
+(6) In assigning a personal identification number to an electronic benefit card, the department shall not routinely use any sequence of numbers that appear on the card except in circumstances resulting from in-state or national disasters. Personal identification numbers assigned to electronic benefit cards issued to support the distribution of benefits when there is a disaster may include a sequence of numbers that appears on the card.

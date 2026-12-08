@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=70A.310.100
+title: RCW 70A.310.100, Licensees' bond requirements
+retrieved: 2026-12-08
+scope: full section
+sha256: e7e275a7ad69301d1cd8a2a14cc6664e8513de1750263b4eb118154c607e10cd
+---
+RCW 70A.310.100
+
+Licensees' bond requirements.
+
+The secretary or the secretary's duly authorized representative shall require the posting of a bond by licensees to be used exclusively to provide funds in the event of abandonment, default, or other inability of the licensee to meet the requirements of the department. The secretary may establish bonding requirements by classes of licensees and by range of monetary amounts. In establishing these requirements, the secretary shall consider the potential for contamination, injury, cost of disposal, and reclamation of the property. The amount of the bond shall be sufficient to pay the costs of reclamation and perpetual maintenance.

@@ -1,0 +1,15 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=21.30.300
+title: RCW 21.30.300, Minimum net capital and fidelity bond requirements
+retrieved: 2026-12-08
+scope: full section
+sha256: afaf86d866d3910c057f80131cd4f0a69d19e29b1ac194e18f4032426d0510c1
+---
+RCW 21.30.300
+
+Minimum net capital and fidelity bond requirements.
+
+(1)(a) The administrator may, by rule, require a licensed commodity broker-dealer to maintain: (i) Minimum net capital; and (ii) a prescribed ratio between net capital and aggregate indebtedness. The minimum net capital and net capital-to-aggregate indebtedness ratio may vary with type or class of commodity broker-dealer.
+
+(b) If a licensed commodity broker-dealer believes, or has reasonable cause to believe, that any requirement imposed on it under this subsection is not being met, it shall promptly notify the administrator of its current financial condition.
+
+(2) The administrator may, by rule, require the furnishing of fidelity bonds from commodity broker-dealers.

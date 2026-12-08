@@ -1,0 +1,23 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=11.130.500
+title: RCW 11.130.500, Terms and requirements of bond
+retrieved: 2026-12-08
+scope: full section
+sha256: e3fc8949300ee27c3d5ef54a6210655370ebb8a709446176142d3fcee199cfc2
+---
+RCW 11.130.500
+
+Terms and requirements of bond.
+
+(1) The following rules apply to the bond required under RCW 11.130.445:
+
+(a) Except as otherwise provided by the bond, the surety and the conservator are jointly and severally liable.
+
+(b) By executing a bond provided by a conservator, the surety submits to the personal jurisdiction of the court that issued letters of office to the conservator in a proceeding relating to the duties of the conservator in which the surety is named as a party. Notice of the proceeding must be given to the surety at the address shown in the records of the court in which the bond is filed and any other address of the surety then known to the person required to provide the notice.
+
+(c) On petition of a successor conservator or person affected by a breach of the obligation of the bond, a proceeding may be brought against the surety for breach of the obligation of the bond.
+
+(d) A proceeding against the bond may be brought until liability under the bond is exhausted.
+
+(2) A proceeding may not be brought under this section against a surety of a bond on a matter as to which a proceeding against the conservator is barred.
+
+(3) If a bond under RCW 11.130.445 is not renewed by the conservator, the surety or sureties immediately shall give notice to the court and the individual subject to conservatorship.

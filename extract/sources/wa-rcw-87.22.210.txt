@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=87.22.210
+title: RCW 87.22.210, Payment to record owner
+retrieved: 2026-12-08
+scope: full section
+sha256: bd5672db5744c8e265e5674392efba28d7956ed56b0bc0f28bf8c43abc67ef6d
+---
+RCW 87.22.210
+
+Payment to record owner.
+
+Payment by the said county treasurer of any installment of or interest on said bonds, or any of the same, to the recorded owner thereof as shown on said registration book shall constitute a valid payment, without surrender of said bonds or any of the same, provided that final payment on account of any bond shall not be made until and unless the same is surrendered.

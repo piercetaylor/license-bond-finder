@@ -1,0 +1,15 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=9.24.020
+title: RCW 9.24.020, Fraudulent issue of stock, scrip, etc
+retrieved: 2026-12-08
+scope: full section
+sha256: 5ddb97f32e291975eef86ecaf387aab0a5d18d03a6e20d43a00e213c4464c189
+---
+RCW 9.24.020
+
+Fraudulent issue of stock, scrip, etc.
+
+Every officer, agent or other person in the service of a joint stock company or corporation, domestic or foreign, who, willfully and knowingly with intent to defraud:
+
+(1) Sells, pledges, or issues, or causes to be sold, pledged, or issued, or signs or executes, or causes to be signed or executed, with intent to sell, pledge, or issue, or cause to be sold, pledged, or issued, any certificate or instrument purporting to be a certificate or evidence of ownership of any share or shares of such company or corporation, or any conveyance or encumbrance of real or personal property, contract, bond, or evidence of debt, or writing purporting to be a conveyance or encumbrance of real or personal property, contract, bond or evidence of debt of such company or corporation, without being first duly authorized by such company or corporation, or contrary to the charter or laws under which such company or corporation exists, or in excess of the power of such company or corporation, or of the limit imposed by law or otherwise upon its power to create or issue stock or evidence of debt; or,
+
+(2) Reissues, sells, pledges, disposes of, or causes to be reissued, sold, pledged, or disposed of, any surrendered or canceled certificate or other evidence of the transfer of ownership of any such share or shares

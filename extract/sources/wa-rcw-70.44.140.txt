@@ -1,0 +1,17 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=70.44.140
+title: RCW 70.44.140, Contracts for material and work—Call for bids—Alternative procedures—Exemptions
+retrieved: 2026-12-08
+scope: full section
+sha256: c6d031e2b6ab8306ac110a5939c0736c375925a05750bb6a70b0c51832931f25
+---
+RCW 70.44.140
+
+Contracts for material and work—Call for bids—Alternative procedures—Exemptions.
+
+(1) All materials purchased and work ordered, the estimated cost of which is in excess of $75,000, shall be by contract. Before awarding any such contract, the commission shall publish a notice at least 13 days before the last date upon which bids will be received, inviting sealed proposals for such work. The plans and specifications must at the time of the publication of such notice be on file at the office of the public hospital district, subject to public inspection: PROVIDED, HOWEVER, That the commission may at the same time, and as part of the same notice, invite tenders for the work or materials upon plans and specifications to be submitted by bidders. The notice shall state generally the work to be done, and shall call for proposals for doing the same, to be sealed and filed with the commission on or before the day and hour named therein. Each bid shall be accompanied by bid proposal security in the form of a certified check, cashier's check, postal money order, or surety bond made payable to the order of the commission, for a sum not less than five percent of the amount of the bid, and no bid shall be considered unless accompanied by such bid proposal security. At the time and place named, such bids shall be publicly opened and read, and the commission shall proceed to canvass the bids, and may let such contract to the lowest responsible bidder upon plans and specifications on file, or to the best bidder submitting his or her own plans and specifications. If, in the opinion of the commission, all bids are unsatisfactory, they may reject all of them and readvertise, and in such case all bid proposal security shall be returned to the bidders. If the contract is let, then all bid proposal security shall be returned to the bidders, except that of the successful bidder, which is retained until a contract shall be entered into for the purchase of such materials for doing such work, and a bond to perform such work furnished, with sureties satisfactory to the commission, in an amount to be fixed by the commission, not less than 25 percent of contract price in any case, between the bidder and commission, in accordance with the bid. If such bidder fails to enter into the contract in accordance with the bid and furnish such bond within 10 days from the date at which the bidder is notified that he or she is the successful bidder, the bid proposal security and the amount thereof shall be forfeited to the public hospital district. A low bidder who claims error and fails to enter into a contract is prohibited from bidding on the same project if a second or subsequent call for bids is made for the project.
+
+(2) As an alternative to the requirements of subsection (1) of this section, a public hospital district may let contracts using the small works roster process under RCW 39.04.151 through 39.04.154.
+
+(3) Any purchases with an estimated cost of up to $15,000 may be made using the process provided in RCW 39.04.190.
+
+(4) The commission may waive the competitive bidding requirements of this section pursuant to RCW 39.04.280 if an exemption contained within that section applies to the purchase or public work.

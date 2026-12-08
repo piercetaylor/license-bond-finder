@@ -1,0 +1,7 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0100-0199/0137/Sections/0137.08.html
+title: Fla. Stat. 137.08, Sums for which sureties may be bound
+retrieved: 2026-12-08
+scope: full section
+sha256: 043e4ff0deeda4e49236a623a2d3184e1c26ec930fe413ca62e404ed0628242b
+---
+137.08 Sums for which sureties may be bound.—In every bond in which the amount of the bond shall not exceed $1,000, there shall be at least two sureties, each bound for the full amount of the bond. In every bond so specified in which the amount of the bond shall exceed $1,000, each surety may bind himself or herself for a specified sum, and the aggregate amount for which the sureties shall bind themselves shall not be less than the penalty of the bond.

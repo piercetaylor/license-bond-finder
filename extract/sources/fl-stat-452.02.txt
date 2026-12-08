@@ -1,0 +1,7 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0400-0499/0452/Sections/0452.02.html
+title: Fla. Stat. 452.02, Foreign corporations as surety
+retrieved: 2026-12-08
+scope: full section
+sha256: 593fc8651a64a9fbb024fdc24fe748141ff1d6164a672a9cb138e06f36e6c983
+---
+452.02 Foreign corporations as surety.—No common carrier authorized to do business in this state, when requiring of any employee that he or she give it a bond or undertaking of any nature whatsoever, shall require as surety thereon any person not a resident of this state; nor shall such common carrier accept as such surety any company, corporation, or association unless the same is a corporation duly organized under the laws of Florida, or who shall have designated an agent residing within this state upon whom service of legal process against it may be had as provided by law for foreign corporations doing business in this state, and shall also have in this state a general office where it shall require that every such bond or undertaking shall be approved, and canceled, and where a complete record thereof shall be kept.

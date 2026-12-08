@@ -1,0 +1,11 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0600-0699/0636/Sections/0636.047.html
+title: Fla. Stat. 636.047, Officers’ and employees’ fidelity bond
+retrieved: 2026-12-08
+scope: full section
+sha256: 65634c735764bb98c989dbe2a485e8a706bef3307582ae0b4784b5b54300ffbd
+---
+636.047 Officers’ and employees’ fidelity bond.—
+
+(1) A prepaid limited health service organization must maintain in force a fidelity bond in its own name on its officers and employees, in an amount not less than $50,000 or in any other amount prescribed by the commission. Except as otherwise provided by this subsection, the bond must be issued by an insurance company that is licensed to do business in this state.
+
+(2) In lieu of the bond specified in subsection (1), a prepaid limited health service organization may deposit with the department cash or securities or other investments of the types set forth in s. 636.042. Such a deposit must be maintained in joint custody with the department in the amount and subject to the same conditions required for a bond under this subsection.

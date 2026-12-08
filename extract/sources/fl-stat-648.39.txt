@@ -1,0 +1,13 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0600-0699/0648/Sections/0648.39.html
+title: Fla. Stat. 648.39, Termination of appointment of managing general agents, bail bond agents, and bail bond agencies
+retrieved: 2026-12-08
+scope: full section
+sha256: 9e9f999f36c32b4da18c0ebaa8d8f2ed5a04145abe49e393b20d10349bf7f94a
+---
+648.39 Termination of appointment of managing general agents, bail bond agents, and bail bond agencies.—
+
+(1) An insurer that terminates the appointment of a managing general agent, bail bond agent, or bail bond agency shall, within 10 days after such termination, file written notice thereof with the department together with a statement that it has given or mailed notice to the terminated agent or agency. Such notice filed with the department must state the reasons, if any, for such termination. Information so furnished to the department is confidential and exempt from s. 119.07(1).
+
+(2) Each insurer shall, within 5 days after terminating the appointment of any managing general agent, bail bond agent, or bail bond agency, give written notice thereof to each clerk of the circuit court and sheriff with whom such person is registered.
+
+(3) An insurer that terminates the appointment of a managing general agent or bail bond agent may authorize such person to continue to attempt the arrest and surrender of a defendant for whom a surety bond had been written by the bail bond agent before termination and to seek discharge of forfeitures and judgments as provided in chapter 903.

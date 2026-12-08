@@ -1,0 +1,11 @@
+url: https://revisor.mo.gov/main/OneSection.aspx?section=475.100
+title: RSMo 475.100, Bond of conservator of estate of minor or disabled person
+retrieved: 2026-12-08
+scope: full section
+sha256: b09d7358bd468f031407fae7ecc14a8dec5ea701da88baed0656516c6f3bea82
+---
+475.100. Bond of conservator of estate of minor or disabled person. — Every conservator of the estate of a minor or disabled person, before entering upon the duties of his office, shall execute and file a bond, approved by the court, procured at the expense of the estate with sufficient surety in an amount fixed by the court. Sections 473.157 to 473.217, relating to the bonds of personal representatives, except subsection 1 of section 473.157 and subsection 1 of section 473.160, are applicable to the bonds of conservators.
+
+(RSMo 1939 §§ 456, 457, A.L. 1955 p. 385 § 302, A.L. 1978 H.B. 1634, A.L. 1983 S.B. 44 & 45)
+
+Prior revisions: 1929 §§ 457, 458; 1919 §§ 453, 454; 1909 §§ 483, 484

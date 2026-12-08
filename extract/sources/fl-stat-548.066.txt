@@ -1,0 +1,11 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0500-0599/0548/Sections/0548.066.html
+title: Fla. Stat. 548.066, Ticket refunds
+retrieved: 2026-12-08
+scope: full section
+sha256: e1b64f9fa33eb96be03583cb188019b015960ab2326d41464af3ef3e4f6cbc7a
+---
+548.066 Ticket refunds.—
+
+(1) Upon the postponement, substitution of either participant, or cancellation of the main event or the entire program of matches, the promoter shall refund the full purchase price of a ticket to each person presenting a ticket for a refund within 30 days after the scheduled date of the event. Within 10 days after the expiration of the 30-day period, the promoter shall pay all unclaimed ticket receipts to the commission. The commission shall hold the funds for 1 year and make refunds during such time to any person presenting a ticket for a refund. Thereafter, the commission shall pay all remaining moneys from the ticket sale to the Chief Financial Officer for deposit into the General Revenue Fund.
+
+(2) For failure to comply with this section, the commission may declare a promoter’s bond or other security forfeited, suspend or revoke the license of a promoter, and impose any other penalty provided.

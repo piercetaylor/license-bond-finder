@@ -1,0 +1,149 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=48.32A.025
+title: RCW 48.32A.025, Coverage and limitations
+retrieved: 2026-12-08
+scope: full section
+sha256: 00efc1c8f846b72cd3ce7cfdb94c3f6768d4200afb6dda85b939f33a4e872bf1
+---
+RCW 48.32A.025
+
+Coverage and limitations.
+
+(1) This chapter provides coverage for the policies and contracts specified in subsection (2) of this section as follows:
+
+(a) To persons who, regardless of where they reside, except for nonresident certificate holders or enrollees under group policies or contracts, are the beneficiaries, assignees, or payees, including health care providers and facilities rendering services covered under health benefit plans, policies, or certificates of coverage, of the persons covered under (b) of this subsection;
+
+(b) To persons who are owners of or certificate holders or enrollees under the policies or contracts, other than unallocated annuity contracts and structured settlement annuities, and in each case who:
+
+(i) Are residents; or
+
+(ii) Are not residents, but only under all of the following conditions:
+
+(A) The member insurer that issued the policies or contracts is domiciled in this state;
+
+(B) The states in which the persons reside have associations similar to the association created by this chapter; and
+
+(C) The persons are not eligible for coverage by an association in any other state due to the fact that the insurer, health care service contractor, or health maintenance organization was not licensed in the state at the time specified in the state's guaranty association law;
+
+(c) For unallocated annuity contracts specified in subsection (2) of this section, (a) and (b) of this subsection do not apply, and this chapter, except as provided in (e) and (f) of this subsection, does provide coverage to:
+
+(i) Persons who are the owners of the unallocated annuity contracts if the contracts are issued to or in connection with a specific benefit plan whose plan sponsor has its principal place of business in this state; and
+
+(ii) Persons who are owners of unallocated annuity contracts issued to or in connection with government lotteries if the owners are residents;
+
+(d) For structured settlement annuities specified in subsection (2) of this section, (a) and (b) of this subsection do not apply, and this chapter, except as provided in (e) and (f) of this subsection, does provide coverage to a person who is a payee under a structured settlement annuity, or beneficiary of a payee if the payee is deceased, if the payee:
+
+(i) Is a resident, regardless of where the contract owner resides; or
+
+(ii) Is not a resident, but only under both of the following conditions:
+
+(A)(I) The contract owner of the structured settlement annuity is a resident; or
+
+(II) The contract owner of the structured settlement annuity is not a resident, but the insurer that issued the structured settlement annuity is domiciled in this state; and the state in which the contract owner resides has an association similar to the association created by this chapter; and
+
+(B) Neither the payee, nor beneficiary, nor enrollee, nor the contract owner is eligible for coverage by the association of the state in which the payee or contract owner resides;
+
+(e) This chapter does not provide coverage to:
+
+(i) A person who is a payee, or beneficiary, of a contract owner resident of this state, if the payee, or beneficiary, is afforded any coverage by the association of another state;
+
+(ii) A person covered under (c) of this subsection, if any coverage is provided by the association of another state to the person; or
+
+(iii) A person who acquires rights to receive payments through a structured settlement factoring transaction as defined in 26 U.S.C. Sec. 5891(c)(3)(A), regardless of whether the transaction occurred before or after such section became effective; and
+
+(f) This chapter is intended to provide coverage to a person who is a resident of this state and, in special circumstances, to a nonresident. In order to avoid duplicate coverage, if a person who would otherwise receive coverage under this chapter is provided coverage under the laws of any other state, the person shall not be provided coverage under this chapter. In determining the application of this subsection (1)(f) in situations where a person could be covered by the association of more than one state, whether as an owner, payee, beneficiary, enrollee, or assignee, this chapter shall be construed in conjunction with other state laws to result in coverage by only one association.
+
+(2)(a) This chapter provides coverage to the persons specified in subsection (1) of this section for policies, plans, or contracts of direct, nongroup life, disability, health benefit, or annuities and supplemental contracts to any of these, for certificates under direct group policies and contracts, and for unallocated annuity contracts issued by member insurers, except as limited by this chapter. Annuity contracts and certificates under group annuity contracts include but are not limited to guaranteed investment contracts, deposit administration contracts, unallocated funding agreements, allocated funding agreements, structured settlement annuities, annuities issued to or in connection with government lotteries, and any immediate or deferred annuity contracts. However, any annuity contracts that are unallocated annuity contracts are subject to the specific provisions in this chapter for unallocated annuity contracts.
+
+(b) Except as provided in (c) of this subsection, this chapter does not provide coverage for:
+
+(i) A portion of a policy or contract not guaranteed by the member insurer, or under which the risk is borne by the policy or contract owner;
+
+(ii) A policy or contract of reinsurance, unless assumption certificates have been issued pursuant to the reinsurance policy or contract;
+
+(iii) A portion of a policy or contract to the extent that the rate of interest on which it is based, or the interest rate, crediting rate, or similar factor determined by use of an index or other external reference stated in the policy or contract employed in calculating returns or changes in value:
+
+(A) Averaged over the period of four years prior to the date on which the member insurer becomes an impaired or insolvent insurer under this chapter, whichever is earlier, exceeds the rate of interest determined by subtracting two percentage points from Moody's corporate bond yield average averaged for that same four-year period or for such lesser period if the policy or contract was issued less than four years before the member insurer becomes an impaired or insolvent insurer under this chapter, whichever is earlier; and
+
+(B) On and after the date on which the member insurer becomes an impaired or insolvent insurer under this chapter, whichever is earlier, exceeds the rate of interest determined by subtracting three percentage points from Moody's corporate bond yield average as most recently available;
+
+(iv) A portion of a policy or contract issued to a plan or program of an employer, association, or other person to provide life, disability, health, or annuity benefits to its employees, members, or others, to the extent that the plan or program is self-funded or uninsured, including but not limited to benefits payable by an employer, association, or other person under:
+
+(A) A multiple employer welfare arrangement as defined in 29 U.S.C. Sec. 1002;
+
+(B) A minimum premium group insurance plan;
+
+(C) A stop-loss group insurance plan; or
+
+(D) An administrative services only contract;
+
+(v) A portion of a policy or contract to the extent that it provides for:
+
+(A) Dividends or experience rating credits;
+
+(B) Voting rights; or
+
+(C) Payment of any fees or allowances to any person, including the policy or contract owner, in connection with the service to or administration of the policy or contract;
+
+(vi) A policy or contract issued in this state by a member insurer at a time when it was not licensed or did not have a certificate of authority to issue the policy or contract in this state;
+
+(vii) An unallocated annuity contract issued to or in connection with a benefit plan protected under the federal pension benefit guaranty corporation, regardless of whether the federal pension benefit guaranty corporation has yet become liable to make any payments with respect to the benefit plan;
+
+(viii) A portion of an unallocated annuity contract that is not issued to or in connection with a specific employee, union, or association of natural persons benefit plan or a government lottery;
+
+(ix) A portion of a policy or contract to the extent that the assessments required by RCW 48.32A.085 with respect to the policy or contract are preempted by federal or state law;
+
+(x) An obligation that does not arise under the express written terms of the policy or contract issued by the member insurer to the enrollee, contract owner, certificate holder, or policy owner, including without limitation:
+
+(A) Claims based on marketing materials;
+
+(B) Claims based on side letters, riders, or other documents that were issued by the member insurer without meeting applicable policy or contract form filing or approval requirements;
+
+(C) Misrepresentations of or regarding policy or contract benefits;
+
+(D) Extra-contractual claims; or
+
+(E) A claim for penalties or consequential or incidental damages;
+
+(xi) A contractual agreement that establishes the member insurer's obligations to provide a book value accounting guaranty for defined contribution benefit plan participants by reference to a portfolio of assets that is owned by the benefit plan or its trustee, which in each case is not an affiliate of the member insurer;
+
+(xii) A portion of a policy or contract to the extent it provides for interest or other changes in value to be determined by the use of an index or other external reference stated in the policy or contract, but which have not been credited to the policy or contract, or as to which the policy or contract owner's rights are subject to forfeiture, as of the date the member insurer becomes an impaired or insolvent insurer under this chapter, whichever is earlier. If a policy's or contract's interest or changes in value are credited less frequently than annually, then for purposes of determining the values that have been credited and are not subject to forfeiture under this subsection (2)(b)(xii), the interest or change in value determined by using the procedures defined in the policy or contract will be credited as if the contractual date of crediting interest or changing values was the date of impairment or insolvency, whichever is earlier, and will not be subject to forfeiture;
+
+(xiii) A policy or contract providing any hospital, medical, prescription drug or other health care benefits pursuant to parts C and D of subchapter XVIII, chapter 7 of Title 42, United States Code (commonly known as medicare parts C and D) or subchapter XIX, chapter 7 of Title 42, United States Code (commonly known as medicaid), and any regulations issued pursuant thereto, or chapter 74.09 RCW and any regulations issued pursuant thereto; or
+
+(xiv) Structured settlement annuity benefits to which a payee or beneficiary has transferred his or her rights in a structured settlement factoring transaction as defined in 26 U.S.C. Sec. 5891(c)(3)(A), regardless of whether the transaction occurred before or after such section became effective.
+
+(c) The exclusion from coverage referenced in (b)(iii) of this subsection does not apply to any portion of a policy or contract, including a rider, that provides long-term care or any other health benefits.
+
+(3) The benefits that the association may become obligated to cover shall in no event exceed the lesser of:
+
+(a) The contractual obligations for which the member insurer is liable or would have been liable if it were not an impaired or insolvent insurer; or
+
+(b)(i) With respect to one life, regardless of the number of policies or contracts:
+
+(A) Five hundred thousand dollars in life insurance death benefits, but not more than five hundred thousand dollars in net cash surrender and net cash withdrawal values for life insurance;
+
+(B) In disability insurance and health benefit plan benefits:
+
+(I) Five hundred thousand dollars for coverages not defined as disability income insurance or health benefit plans including any net cash surrender and net cash withdrawal values;
+
+(II) Five hundred thousand dollars for disability income insurance;
+
+(III) Five hundred thousand dollars for health benefit plans;
+
+(IV) $500,000 for long-term care insurance; or
+
+(C) Five hundred thousand dollars in the present value of annuity benefits, including net cash surrender and net cash withdrawal values, except as provided in (b)(ii), (iii), and (v) of this subsection (3);
+
+(ii) With respect to each individual participating in a governmental retirement benefit plan established under section 401, 403(b), or 457 of the United States Internal Revenue Code covered by an unallocated annuity contract or the beneficiaries of each such individual if deceased, in the aggregate, one hundred thousand dollars in present value annuity benefits, including net cash surrender and net cash withdrawal values;
+
+(iii) With respect to each payee of a structured settlement annuity, or beneficiary or beneficiaries of the payee if deceased, five hundred thousand dollars in present value annuity benefits, in the aggregate, including net cash surrender and net cash withdrawal values, if any;
+
+(iv) However, in no event shall the association be obligated to cover more than: (A) An aggregate of five hundred thousand dollars in benefits with respect to any one life under (b)(i), (ii), (iii), and (iv) of this subsection (3) except with respect to benefits for health benefit plans under (b)(i)(B) of this subsection (3), in which case the aggregate liability of the association shall not exceed five hundred thousand dollars with respect to any one individual; or (B) with respect to one owner of multiple nongroup policies of life insurance, whether the policy or contract owner is an individual, firm, corporation, or other person, and whether the persons insured are officers, managers, employees, or other persons, more than five million dollars in benefits, regardless of the number of policies and contracts held by the owner;
+
+(v) With respect to either: (A) One contract owner provided coverage under subsection (1)(d)(ii) of this section; or (B) one plan sponsor whose plans own directly or in trust one or more unallocated annuity contracts not included in (b)(ii) of this subsection (3), five million dollars in benefits, irrespective of the number of contracts with respect to the contract owner or plan sponsor. However, in the case where one or more unallocated annuity contracts are covered contracts under this chapter and are owned by a trust or other entity for the benefit of two or more plan sponsors, coverage shall be afforded by the association if the largest interest in the trust or entity owning the contract or contracts is held by a plan sponsor whose principal place of business is in this state and in no event shall the association be obligated to cover more than five million dollars in benefits with respect to all these unallocated contracts;
+
+(vi) The limitations set forth in this subsection are limitations on the benefits for which the association is obligated before taking into account either its subrogation and assignment rights or the extent to which those benefits could be provided out of the assets of the impaired or insolvent insurer attributable to covered policies. The costs of the association's obligations under this chapter may be met by the use of assets attributable to covered policies or reimbursed to the association pursuant to its subrogation and assignment rights; or
+
+(vii) For purposes of this chapter, benefits provided by a long-term care rider to a life insurance policy or annuity contract must be considered the same type of benefits as the base life insurance policy or annuity contract to which it relates.
+
+(4) In performing its obligations to provide coverage under RCW 48.32A.075, the association is not required to guarantee, assume, reinsure, reissue, or perform, or cause to be guaranteed, assumed, reinsured, reissued, or performed, the contractual obligations of the insolvent or impaired insurer under a covered policy or contract that do not materially affect the economic values or economic benefits of the covered policy or contract.

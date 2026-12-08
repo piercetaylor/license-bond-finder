@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=18.44.465
+title: RCW 18.44.465, Termination of license—Effect upon preexisting escrows—Notice to principals
+retrieved: 2026-12-08
+scope: full section
+sha256: 5cf15ad9066c83a75b2bba1b3d79edc1146a810c7e18aea4c712ebfc7df93472
+---
+RCW 18.44.465
+
+Termination of license—Effect upon preexisting escrows—Notice to principals.
+
+The revocation, suspension, surrender, or expiration of an escrow agent's license shall not impair or affect preexisting escrows accepted by the agent prior to such revocation, suspension, surrender, or expiration: PROVIDED, That the escrow agent shall within five workdays provide written notice to all principals of such preexisting escrows of the agent's loss of license. The notice shall include as a minimum the reason for the loss of license, the estimated date for completing the escrow, and the condition of the agent's bond and whether it is in effect or whether notice of cancellation has been given. The notice shall afford the principals the right to withdraw the escrow without monetary loss.

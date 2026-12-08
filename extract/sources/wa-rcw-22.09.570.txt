@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=22.09.570
+title: RCW 22.09.570, Action on bond by director—Authorized—Grounds
+retrieved: 2026-12-08
+scope: full section
+sha256: 08b96dd7b715b33477d2395360856ff294a5f9a7cff586da6687de5dadc11c8c
+---
+RCW 22.09.570
+
+Action on bond by director—Authorized—Grounds.
+
+The director may bring action upon the bond of a warehouse operator or grain dealer against both principal against whom a claim has been made and the surety in any court of competent jurisdiction to recover the damages caused by any failure to comply with the provisions of this chapter or the rules adopted hereunder. Recovery for damages against a warehouse operator or grain dealer on a bond furnished under RCW 22.09.095 shall be limited to the bond amount that would be required for that warehouse operator or grain dealer under RCW 22.09.090.

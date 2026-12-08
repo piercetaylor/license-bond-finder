@@ -1,0 +1,13 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0600-0699/0648/Sections/0648.50.html
+title: Fla. Stat. 648.50, Effect of suspension, revocation upon associated licenses and licensees
+retrieved: 2026-12-08
+scope: full section
+sha256: 8ce976fc2fa0e5a27b9835dcbd463ebcf41dea6ce772ea291c882cd574845899
+---
+648.50 Effect of suspension, revocation upon associated licenses and licensees.—
+
+(1) Upon the suspension, revocation, or refusal to renew or continue any license or appointment or the eligibility to hold a license or appointment of a bail bond agent or bail bond agency, the department shall at the same time likewise suspend or revoke all other licenses or appointments and the eligibility to hold any other such licenses or appointments which may be held by the licensee under the Florida Insurance Code.
+
+(2) In case of the suspension or revocation of the license or appointment, or the eligibility to hold a license or appointment, of any bail bond agent, the license, appointment, or eligibility of any and all bail bond agents who are members of a bail bond agency, whether incorporated or unincorporated, who knowingly are parties to the act which formed the ground for the suspension or revocation may likewise be suspended or revoked.
+
+(3) A person whose license as a bail bond agent has been revoked or suspended may not be employed by any bail bond agent, have any ownership interest in any business involving bail bonds, or have any financial interest of any type in any bail bond business during the period of revocation or suspension.

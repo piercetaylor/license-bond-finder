@@ -1,0 +1,11 @@
+url: https://revisor.mo.gov/main/OneSection.aspx?section=108.100
+title: RSMo 108.100, Bond registry, contents (county)
+retrieved: 2026-12-08
+scope: full section
+sha256: 612278085e8030e44c2d0c978bbd535e229a35d97771c1bcb7408d3aacd7aacf
+---
+108.100. Bond registry, contents (county). — All bonds issued under sections 108.010 to 108.110 shall be registered in the office of the county clerk, in a book kept for that purpose, which registry shall show the number, date, face amount, interest rate, date of sale, name of purchaser, maturity date, and the amount for which the bond was sold.
+
+(RSMo 1939 § 3299, A.L. 1945 p. 597 § 3300a)
+
+Prior revisions: 1929 § 2912; 1919 § 1060; 1909 § 1268

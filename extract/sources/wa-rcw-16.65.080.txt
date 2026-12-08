@@ -1,0 +1,15 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=16.65.080
+title: RCW 16.65.080, Denial, suspension, revocation of license—Reasons—Hearing
+retrieved: 2026-12-08
+scope: full section
+sha256: 4167722c9b6c30b53048e74a73f2736b4c6064e31ebe8444bc77951b69e5ca54
+---
+RCW 16.65.080
+
+Denial, suspension, revocation of license—Reasons—Hearing.
+
+(1) The director may deny, suspend, or revoke a license when the director finds that a licensee (a) has misrepresented titles, charges, numbers, brands, weights, proceeds of sale, or ownership of livestock; (b) has attempted payment to a consignor or the department by a check the licensee knows not to be backed by sufficient funds to cover such check; (c) has violated any of the provisions of this chapter or rules adopted under this chapter; (d) has violated any laws of the state that require inspection of livestock for health or identification purposes; (e) has violated any condition of the bond, as provided in this chapter.
+
+(2) Upon notice by the director to deny, revoke, or suspend a license, a person may request a hearing under chapter 34.05 RCW.
+
+(3) The director may issue subpoenas to compel the attendance of witnesses, or the production of books or documents anywhere in the state. The applicant or licensee shall have opportunity to be heard, and may have such subpoenas issued as he or she desires. Subpoenas shall be served in the same manner as in civil cases in the superior court. Witnesses shall testify under oath which may be administered by the director. Testimony shall be recorded, and may be taken by deposition under such rules as the director may prescribe.

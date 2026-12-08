@@ -1,0 +1,11 @@
+url: https://revisor.mo.gov/main/OneSection.aspx?section=430.350
+title: RSMo 430.350, Rights of sureties who pay bonds of insolvent or deceased principals
+retrieved: 2026-12-08
+scope: full section
+sha256: efb67646cf7c7f1d87e681799402775b1449c04ca7c59ed860e85c7fdba6d467
+---
+430.350. Rights of sureties who pay bonds of insolvent or deceased principals. — Whenever the principal in any bond given to the state of Missouri is insolvent, or whenever such principal being deceased, his estate and effects which come to the hands of his executor, administrator or assignee are insufficient for the payment of his debts, and in either of such cases, any surety on the bond, or the executor, administrator or assignee of such surety, pays to the state of Missouri the money due upon such bond, said surety, his executor or administrator or assignee, shall have the like priority for the recovery and receipt of the moneys out of the estate and effects of such insolvent or deceased principal as is secured to the state of Missouri, and may bring and maintain a suit upon the bond in law or equity in his own name for the recovery of all moneys paid thereon.
+
+(RSMo 1939 § 3544)
+
+Prior revisions: 1929 § 3154; 1919 § 7214; 1909 § 8210

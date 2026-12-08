@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=19.72.020
+title: RCW 19.72.020, Individual sureties—Eligibility
+retrieved: 2026-12-08
+scope: full section
+sha256: 087975d292dbc13591a144e1ad5005663ffc4b4ace45bda9fe2b43a4c705953d
+---
+RCW 19.72.020
+
+Individual sureties—Eligibility.
+
+Whenever any bond or recognizance is required, or permitted, by law to be made, given or filed, conditioned upon the doing or not doing of anything specified therein and to be signed by one or more persons as sureties, each of such sureties shall be a resident of this state; but no attorney-at-law, sheriff, clerk of any court of record, or other officer of such court, shall be permitted to become such surety.

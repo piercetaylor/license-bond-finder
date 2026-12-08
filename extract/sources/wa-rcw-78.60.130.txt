@@ -1,0 +1,13 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=78.60.130
+title: RCW 78.60.130, Performance bond or other security—Required
+retrieved: 2026-12-08
+scope: full section
+sha256: f3636fb99b89c6f5d1e7f2bb22da2ffd194248fd5e8d20aa25c04f4f9dbe49e4
+---
+RCW 78.60.130
+
+Performance bond or other security—Required.
+
+Every operator who engages in the drilling, redrilling, or deepening of any well or core hole shall file with the department a reasonable bond or bonds with good and sufficient surety, or the equivalent thereof, acceptable to the department, conditioned on compliance with the provisions of this chapter and all rules and permit conditions adopted pursuant to this chapter. This performance bond shall be executed in favor of and approved by the department.
+
+In lieu of a bond the operator may file with the department a cash deposit, negotiable securities acceptable to the department, or an assignment of a savings account in a Washington bank on an assignment form prescribed by the department. The department, in its discretion, may accept a single surety or security arrangement covering more than one well or core hole.

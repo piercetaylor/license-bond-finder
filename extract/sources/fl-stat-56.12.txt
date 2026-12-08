@@ -1,0 +1,7 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0000-0099/0056/Sections/0056.12.html
+title: Fla. Stat. 56.12, Executions; levy, forthcoming bond
+retrieved: 2026-12-08
+scope: full section
+sha256: cc416eca4bde9a8dc737afa64bf6563a13463b801452426d65c3c2ba5f5f9ea2
+---
+56.12 Executions; levy, forthcoming bond.—If a judgment debtor wants to retake possession of any property levied on, the judgment debtor may do so by executing a bond with surety to be approved by the officer in favor of the judgment creditor in a sum double the value of the property retaken as fixed by the officer holding the execution and conditioned that the property will be forthcoming on the day of sale stated in the bond.

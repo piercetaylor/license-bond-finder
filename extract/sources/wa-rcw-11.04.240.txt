@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=11.04.240
+title: RCW 11.04.240, United States savings bond—Effect of beneficiary's survival of registered owner
+retrieved: 2026-12-08
+scope: full section
+sha256: 7091566776f470df5144f1fa3c2bc7206f94448bca7822524304c902beb5cba8
+---
+RCW 11.04.240
+
+United States savings bond—Effect of beneficiary's survival of registered owner.
+
+If the registered owner of United States savings bonds registered in the name of one person payable on death to another dies without having presented and surrendered the bond for payment or authorized reissue to a federal reserve bank or the treasury department, and is survived by the beneficiary, the beneficiary will be the sole and absolute owner of the bond.

@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=12.04.180
+title: RCW 12.04.180, Cost bond in lieu of security
+retrieved: 2026-12-08
+scope: full section
+sha256: 3ef8828efc24883ec9c6548d37ebfbd7ec1f736756c65d220a7818507461d13f
+---
+RCW 12.04.180
+
+Cost bond in lieu of security.
+
+In lieu of separate security for each action or proceeding in any court, the plaintiff may cause to be executed and filed in the court a bond in the penal sum of fifty dollars running to the state of Washington, with surety approved by the court, and conditioned for the payment of all judgments for costs which may thereafter be rendered against him or her in that court. Any defendant or garnishee who shall thereafter recover a judgment for costs in said court against the principal on such bond shall likewise be entitled to judgment against the sureties. Such bond shall not be sufficient unless the penalty thereof is unimpaired by any outstanding obligation at the time of the commencement of the action.

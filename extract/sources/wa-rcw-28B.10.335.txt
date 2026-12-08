@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=28B.10.335
+title: RCW 28B.10.335, Validation of prior bond issues
+retrieved: 2026-12-08
+scope: full section
+sha256: b4eae35333ef1357c837dbdd36e6acde21a2cb1c788a070bca822ae73c01d789
+---
+RCW 28B.10.335
+
+Validation of prior bond issues.
+
+All terms, conditions, and covenants, including the pledges of student activity fees, student use fees and student building use fees, special student fees or any similar fees charged to all full time students, or to all students, as the case may be, registering at the state's colleges and universities, contained in all bonds heretofore issued to pay all or part of the cost of acquiring, constructing or installing any lands, buildings, or facilities of the nature described in RCW 28B.10.300 are hereby declared to be lawful and binding in all respects.

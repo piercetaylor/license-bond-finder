@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=28A.310.150
+title: RCW 28A.310.150, ESD board—Members—Qualifications, oath, bond—Organization—Quorum
+retrieved: 2026-12-08
+scope: full section
+sha256: a88774b926db55606aeb164ffbb90c955211b0824a27c8cee40623fae97cc3d7
+---
+RCW 28A.310.150
+
+ESD board—Members—Qualifications, oath, bond—Organization—Quorum.
+
+Every candidate for membership on a educational service district board shall be a registered voter and a resident of the board-member district for which such candidate files. On or before the date for taking office, every member shall make an oath or affirmation to support the Constitution of the United States and the state of Washington and to faithfully discharge the duties of the office according to the best of such member's ability. The members of the board shall not be required to give bond unless so directed by the superintendent of public instruction. At the first meeting of newly elected members and after the qualification for office of the newly elected members, each educational service district board shall reorganize by electing a chair and a vice chair. A majority of all of the members of the board shall constitute a quorum.

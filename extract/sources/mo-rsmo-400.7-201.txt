@@ -1,0 +1,11 @@
+url: https://revisor.mo.gov/main/OneSection.aspx?section=400.7-201
+title: RSMo 400.7-201, Who may issue a warehouse receipt — storage under government bond
+retrieved: 2026-12-08
+scope: full section
+sha256: 4db5bcddb0c51d5d7daf5826c00196dad2aaecd02cdbeff5d57a191ded56739e
+---
+400.7-201. Who may issue a warehouse receipt — storage under government bond. — (a) A warehouse receipt may be issued by any warehouse.
+
+(b) If goods, including distilled spirits and agricultural commodities, are stored under a statute requiring a bond against withdrawal or a license for the issuance of receipts in the nature of warehouse receipts, a receipt issued for the goods is deemed to be a warehouse receipt even if issued by a person that is the owner of the goods and is not a warehouse.
+
+(L. 1963 p. 503 § 7-201, A.L. 2017 H.B. 34)

@@ -1,0 +1,11 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0500-0599/0546/Sections/0546.003.html
+title: Fla. Stat. 546.003, Requirement for insurance coverage or bond
+retrieved: 2026-12-08
+scope: full section
+sha256: 4469e8a6e11a45d3a5ddd8d8baabf913e9e82c436c69420f8f0a6a84b3647ad5
+---
+546.003 Requirement for insurance coverage or bond.—No person may operate an amusement ride or amusement attraction unless at the time of such operation there is in existence:
+
+(1) An insurance policy in an amount of not less than $1 million per occurrence insuring the owner or operator against liability for injury to persons arising out of the use of the amusement ride or amusement attraction; or
+
+(2) A bond in a like amount; however, the aggregate liability of the surety under such bond shall not exceed the face amount thereof.The policy or bond shall be procured from one or more insurers or sureties licensed to transact business in this state or approved as surplus lines insurers.

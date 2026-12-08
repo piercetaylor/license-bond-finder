@@ -1,0 +1,13 @@
+url: https://revisor.mo.gov/main/OneSection.aspx?section=51.070
+title: RSMo 51.070, Bond
+retrieved: 2026-12-08
+scope: full section
+sha256: 4174977d08e48e7f39f0ce73c3d31ec72e2ac54249ed4b0294ba5b829709aa0b
+---
+51.070. Bond. — Every clerk of the county commission, before entering upon the duties of his office, shall enter into bond, payable to the state of Missouri, with good and sufficient sureties, who are residents of the county for which the clerk is elected or appointed, or with a surety company as provided by the laws of this state. The bond shall be for a sum not less than five thousand dollars, the amount to be fixed and the bond to be approved by the county commission of which he is clerk, or by a majority of the commissioners of the commission. The bond shall be conditioned that he will faithfully perform the duties of his office, and pay over all moneys which come to his hands by virtue of his office, and that he, his executors or administrators will deliver to his successor, safe and undefaced, all books, records, papers, seals, apparatus and furniture belonging to his office.
+
+(RSMo 1939 § 13285, A.L. 1945 p. 653 § 8, A.L. 1959 S.B. 63)
+
+Prior revisions: 1929 § 11666; 1919 § 2112; 1909 § 2675
+
+Official bonds of county officers, generally, Chap. 107

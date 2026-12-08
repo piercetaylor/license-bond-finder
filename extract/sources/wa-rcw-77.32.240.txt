@@ -1,0 +1,15 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=77.32.240
+title: RCW 77.32.240, Scientific permit—Procedures—Penalties—Fees
+retrieved: 2026-12-08
+scope: full section
+sha256: 147b5bb3a41e66a25be7ac8dee3396c72bc31ca5c2a52d6c162894388e253a9e
+---
+RCW 77.32.240
+
+Scientific permit—Procedures—Penalties—Fees.
+
+A scientific permit allows the holder to collect for research or display food fish, game fish, shellfish, and wildlife, including avian nests and eggs as required in RCW 77.32.010, under conditions prescribed by the director. Before a permit is issued, the applicant shall demonstrate to the director their qualifications and establish the need for the permit. The director may require a bond of up to one thousand dollars to ensure compliance with the permit. Permits are valid for the time specified, unless sooner revoked.
+
+Holders of permits may exchange specimens with the approval of the director.
+
+A permit holder who violates this section shall forfeit the permit and bond and shall not receive a similar permit for one year. The fee for a scientific permit is twelve dollars. The application fee is one hundred five dollars.

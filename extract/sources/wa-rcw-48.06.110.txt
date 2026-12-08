@@ -1,0 +1,23 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=48.06.110
+title: RCW 48.06.110, Bond—Cash deposit
+retrieved: 2026-12-08
+scope: full section
+sha256: 6b29d315a3bb10595cfec2dfa4b41655176478d21bef0227553abdca5d14f358
+---
+RCW 48.06.110
+
+Bond—Cash deposit.
+
+(1) The commissioner shall not issue a solicitation permit until the person applying therefor files with him or her a corporate surety bond in the penalty of fifty thousand dollars, in favor of the state and for the use and benefit of the state and of subscribers and creditors of the proposed organization.
+
+The bond shall be conditioned upon the payment of costs incurred by the state in event of any legal proceedings for liquidation or dissolution of the proposed organization before completion of organization or in event a certificate of authority is not granted; and upon a full accounting for funds received until the proposed insurer has been granted its certificate of authority, or until the proposed corporation or syndicate has completed its organization as defined in the solicitation permit.
+
+(2) In lieu of filing such bond, the person may deposit with the commissioner fifty thousand dollars in cash or in United States government bonds at par value, to be held in trust upon the same conditions as required for the bond.
+
+(3) The commissioner may waive the requirement for a bond or deposit in lieu thereof if the permit provides that:
+
+(a) The proposed securities are to be distributed solely and finally to those few persons who are the active promotors intimate to the formation of the insurer, or other corporation or syndicate, or
+
+(b) The securities are to be issued in connection with subsequent financing as provided in RCW 48.06.180.
+
+(4) Any bond filed or deposit or remaining portion thereof held under this section shall be released and discharged upon settlement or termination of all liabilities against it.

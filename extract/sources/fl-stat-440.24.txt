@@ -1,0 +1,15 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0400-0499/0440/Sections/0440.24.html
+title: Fla. Stat. 440.24, Enforcement of compensation orders; penalties
+retrieved: 2026-12-08
+scope: full section
+sha256: 704f770b537a3b09c1e2f5eee774c4cdf325f70880d644d9980bc43bb9491562
+---
+440.24 Enforcement of compensation orders; penalties.—
+
+(1) In case of default by the employer or carrier in the payment of compensation due under any compensation order of a judge of compensation claims or other failure by the employer or carrier to comply with such order within 10 days after the order becomes final, any circuit court of this state within the jurisdiction of which the employer or carrier resides or transacts business shall, upon application by the department or any beneficiary under such order, have jurisdiction to issue a rule nisi directing such employer or carrier to show cause why a writ of execution, or such other process as may be necessary to enforce the terms of such order, shall not be issued, and, unless such cause is shown, the court shall have jurisdiction to issue a writ of execution or such other process or final order as may be necessary to enforce the terms of such order of the judge of compensation claims.
+
+(2) In any case where the employer is insured and the carrier fails to comply with any compensation order of a judge of compensation claims or court within 10 days after such order becomes final, the department shall notify the office of such failure and the office shall suspend the license of such carrier to do an insurance business in this state, until such carrier has complied with such order.
+
+(3) In any case where the employer is a self-insurer and fails to comply with any compensation order of a judge of compensation claims or court within 10 days after such order becomes final, the department may suspend or revoke any authorization previously given to the employer to be a self-insurer, and the Florida Self-Insurers Guaranty Association, Incorporated, may call or sue upon the surety bond or exercise its rights under the letter of credit deposited by the self-insurer with the association as a qualifying security deposit as may be necessary to satisfy the order.
+
+(4) In any case wherein the employee fails to comply with any order of a judge of compensation claims within 10 days after such order becomes final, the judge of compensation claims may dismiss the claim or suspend payments due under said claim until the employee complies with such order. The judge of compensation claims may strike the defenses of the employer, if said employer is self-insured, or of the insurance carrier, if said employer is not self-insured, if said employer or carrier fails to comply with any order of a judge of compensation claims within 10 days after such order becomes final.

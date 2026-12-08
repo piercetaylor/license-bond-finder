@@ -1,0 +1,11 @@
+url: https://revisor.mo.gov/main/OneSection.aspx?section=426.280
+title: RSMo 426.280, Insolvency or removal from state of surety, proceedings
+retrieved: 2026-12-08
+scope: full section
+sha256: 3234a2f26e6f772d5d7f0b79a8b6759eef1114fd4d782ff27b00dd75807bc89f
+---
+426.280. Insolvency or removal from state of surety, proceedings. — The like proceedings as are prescribed in sections 426.260 and 426.270 may be had whenever it shall appear to the court that any person who shall have become security for any assignee, in any bond given for the due execution of his trust, has or is likely to become insolvent, or has removed, or is about to remove from the state.
+
+(RSMo 1939 § 5766)
+
+Prior revisions: 1929 § 5656; 1919 § 652; 1909 § 925

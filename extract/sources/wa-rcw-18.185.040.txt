@@ -1,0 +1,13 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=18.185.040
+title: RCW 18.185.040, License applications
+retrieved: 2026-12-08
+scope: full section
+sha256: 18b9a6748c88253d41272ad701d69e73232ac8a9c02b44578731f7d82239139d
+---
+RCW 18.185.040
+
+License applications.
+
+(1) Applications for licenses required under this chapter shall be filed with the director on a form provided by the director. The director may require any information and documentation that reasonably relates to the need to determine whether the applicant meets the criteria, including fingerprints.
+
+(2) Applicants for licensure or endorsement as a bail bond recovery agent must complete a records check through the Washington state patrol criminal identification system and through the federal bureau of investigation at the applicant's expense. Such record check shall include a fingerprint check using a Washington state patrol approved fingerprint card. The Washington state patrol shall forward the fingerprints of applicants to the federal bureau of investigation for a national criminal history records check. The director may accept proof of a recent national crime information center/III criminal background report or any national or interstate criminal background report in addition to fingerprints to accelerate the licensing and endorsement process. The director is authorized to periodically perform a background investigation of licensees to identify criminal convictions subsequent to the renewal of a license or endorsement.

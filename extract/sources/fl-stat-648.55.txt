@@ -1,0 +1,7 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0600-0699/0648/Sections/0648.55.html
+title: Fla. Stat. 648.55, All bail bond agents of same agency; licensed by same companies
+retrieved: 2026-12-08
+scope: full section
+sha256: a7588e43985b727c34e337bd72f3a8bc54a137bb6ee3c1b8b9931f7734cbe03b
+---
+648.55 All bail bond agents of same agency; licensed by same companies.—All bail bond agents who are members of the same agency, partnership, corporation, or association shall be appointed to represent the same companies. If any member of such agency, partnership, corporation, or association is licensed and appointed as a professional bail bond agent, all members thereof shall be so licensed and appointed. It is the responsibility of each insurer to require that each bail bond agent in an agency is appointed to represent that particular insurer.

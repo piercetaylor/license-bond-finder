@@ -1,0 +1,9 @@
+url: https://revisor.mo.gov/main/OneSection.aspx?section=53.050
+title: RSMo 53.050, Bond (first class counties)
+retrieved: 2026-12-08
+scope: full section
+sha256: 59d6d7699c08903112617ef4a86a3793418d00de41672ef49a1370c5799e8469
+---
+53.050. Bond (first class counties). — Every assessor, in counties of class one, before entering upon the duties of his office, shall give a surety bond to the state to the satisfaction of the county commission, with one or more solvent sureties, in the sum of not less than ten thousand dollars, the amount to be fixed by the county commission, conditioned upon the faithful performance of the duties of his office, which bond shall be recorded in the office of the recorder of deeds of the county and then deposited and kept in the office of the clerk of the county commission.
+
+(L. 1945 p. 1930 § 2, A. 1949 H.B. 2011)

@@ -1,0 +1,7 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0500-0599/0559/Sections/0559.807.html
+title: Fla. Stat. 559.807, Bond or other security required
+retrieved: 2026-12-08
+scope: full section
+sha256: 371f09dd01cfea7e55fe5bae43ec47e5c2d1cc7c7e856ff113e59ebac48be288
+---
+559.807 Bond or other security required.—If the business opportunity seller makes any representations set forth in s. 559.801(1)(a)3., the seller must either have obtained a surety bond issued by a surety company authorized to do business in this state or have established a certificate of deposit or a guaranteed letter of credit with a licensed and insured bank or savings institution located in the state. The amount of the bond, certificate of deposit, or guaranteed letter of credit shall be an amount not less than $50,000.

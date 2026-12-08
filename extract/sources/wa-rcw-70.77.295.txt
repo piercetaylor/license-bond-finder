@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=70.77.295
+title: RCW 70.77.295, Public display permit—Amount of bond or insurance
+retrieved: 2026-12-08
+scope: full section
+sha256: c0452eebad86f032ca24422b42efe76549e97d5ab891d6ef5f9ce5ff0a875451
+---
+RCW 70.77.295
+
+Public display permit—Amount of bond or insurance.
+
+In the case of an application for a permit under RCW 70.77.260(2) for the public display of fireworks, the amount of the surety bond or certificate of insurance required under RCW 70.77.285 shall be not less than fifty thousand dollars and one million dollars for bodily injury liability for each person and event, respectively, and not less than twenty-five thousand dollars for property damage liability for each event.

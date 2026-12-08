@@ -1,0 +1,7 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0354/Sections/0354.03.html
+title: Fla. Stat. 354.03, Bond
+retrieved: 2026-12-08
+scope: full section
+sha256: 4eb3d145c863ebee8bb039c49efa2e2e6b2cb4324217c6548de3fd0db50d6e4c
+---
+354.03 Bond.—Before entering into the performance of his or her duties every such special officer shall enter into a good and sufficient bond payable to the Governor of Florida, and the Governor’s successors, in the penal sum of $5,000, with some surety company authorized to do business in this state as surety thereon, conditioned for the faithful performance of his or her duties, and to pay any and all damage done by any illegal act committed by him or her, to be approved by the Department of Financial Services.

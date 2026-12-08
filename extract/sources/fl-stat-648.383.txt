@@ -1,0 +1,15 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0600-0699/0648/Sections/0648.383.html
+title: Fla. Stat. 648.383, Renewal, continuation, reinstatement, and termination of appointment; bail bond agents
+retrieved: 2026-12-08
+scope: full section
+sha256: 991d67bb618973a7aed2b2fe29c08c2d53b924401493d58a5c88cef1c788e639
+---
+648.383 Renewal, continuation, reinstatement, and termination of appointment; bail bond agents.—
+
+(1) The appointment of a bail bond agent shall continue in force unless suspended, revoked, or otherwise terminated, subject to a renewal request filed by the appointing entity in the appointee’s birth month and every 24 months thereafter. A renewal request must be filed with the department or person designated by the department to administer appointments along with payment of the renewal appointment fee and taxes as prescribed in s. 624.501.
+
+(2) Each appointing person or person designated by the department to administer appointments must file the lists, statement, and information as to each bail bond agent whose appointment is being renewed, accompanied by payment of the applicable renewal fees and taxes as prescribed in s. 624.501.
+
+(3) An appointment may be renewed without penalty if the information required under subsection (2) is received prior to the expiration of the appointment in the licensee’s birth month, and such appointment shall be renewed, effective on the first day of the month succeeding the month in which the appointment was scheduled to expire.
+
+(4) If the information required under subsection (2) is received after the renewal date, the appointment may be renewed if the appointment, late filing, continuation, and reinstatement fees accompany the application as required under s. 624.501.

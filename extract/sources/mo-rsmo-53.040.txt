@@ -1,0 +1,13 @@
+url: https://revisor.mo.gov/main/OneSection.aspx?section=53.040
+title: RSMo 53.040, Bond
+retrieved: 2026-12-08
+scope: full section
+sha256: 5e28f44d9a70663b490a608793e30285a7deb093b55009f78e64cc3511e7c29d
+---
+53.040. Bond. — Every assessor (except the assessor of St. Louis City) before entering upon the duties of his office, shall give a surety company bond in a sum of not less than one thousand dollars, to be paid by the county or township, the amount to be fixed by the commission or clerk, as the case may require, conditioned for the faithful performance of the duties of his office, which bond shall be deposited in the office of the clerk of the county commission.
+
+(RSMo 1939 § 10948, A.L. 1945 p. 1782 § 6)
+
+Prior revisions: 1929 § 9754; 1919 § 12764; 1909 § 11346
+
+Surety bonds, regulations regarding, 107.010 to 107.110

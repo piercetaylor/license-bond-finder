@@ -1,0 +1,33 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=31.04.247
+title: RCW 31.04.247, Issuance of mortgage loan originator license—Necessary findings
+retrieved: 2026-12-08
+scope: full section
+sha256: 74e4b1b0c36e50cde41bc5e5163fff167ae5c063bf592f665bad51bc2fc0d3ec
+---
+RCW 31.04.247
+
+Issuance of mortgage loan originator license—Necessary findings.
+
+(1) The director must issue and deliver a mortgage loan originator license if, after investigation, the director makes at a minimum the following findings:
+
+(a) The applicant has paid the required license fees;
+
+(b) The applicant has met the requirements of this chapter;
+
+(c) The applicant has never had a mortgage loan originator license revoked in any governmental jurisdiction, except that, for the purposes of this subsection, a subsequent formal vacation of such revocation is not a revocation;
+
+(d) The applicant has not been convicted of a gross misdemeanor involving dishonesty or financial misconduct or has not been convicted of, or pled guilty or nolo contendere to, a felony in a domestic, foreign, or military court (i) during the seven-year period preceding the date of the application for licensing and registration; or (ii) at any time preceding the date of application, if the felony involved an act of fraud, dishonesty, breach of trust, or money laundering;
+
+(e) The applicant has demonstrated financial responsibility, character, and general fitness such as to command the confidence of the community and to warrant a determination that the mortgage loan originator will operate honestly, fairly, and efficiently within the purposes of chapter 120, Laws of 2009. For the purposes of this section, an applicant has not demonstrated financial responsibility when the applicant shows disregard in the management of his or her financial condition. A determination that an individual has shown disregard in the management of his or her financial condition may include, but is not limited to, an assessment of: Current outstanding judgments, except judgments solely as a result of medical expenses; current outstanding tax liens or other government liens and filings; foreclosures within the last three years; or a pattern of seriously delinquent accounts within the past three years;
+
+(f) The applicant has completed the prelicensing education requirement as required by this chapter;
+
+(g) The applicant has passed a written test that meets the test requirement as required by this chapter;
+
+(h) The consumer loan licensee that the applicant works for has met the surety bond requirement as required by this chapter;
+
+(i) The applicant has not been found to be in violation of this chapter or rules adopted under this chapter;
+
+(j) The mortgage loan originator licensee has completed, during the calendar year preceding a licensee's annual license renewal date, continuing education as required by this chapter.
+
+(2) If the director finds the conditions of this section have not been met, the director must not issue the mortgage loan originator license. The director must notify the applicant of the denial and return to the mortgage loan originator applicant any remaining portion of the license fee that exceeds the department's actual cost to investigate the license.

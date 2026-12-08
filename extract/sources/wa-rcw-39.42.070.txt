@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=39.42.070
+title: RCW 39.42.070, Computation of general state revenues—Filing of certificate—Estimate of debt capacity
+retrieved: 2026-12-08
+scope: full section
+sha256: 803b32d6d9022f237f8c12dbffb4c55bf5eaa6db6f41e0fb7ac90ac0a96d5700
+---
+RCW 39.42.070
+
+Computation of general state revenues—Filing of certificate—Estimate of debt capacity.
+
+On or after *the effective date of this act, the treasurer shall compute general state revenues for the three fiscal years immediately preceding such date and shall determine the arithmetic mean thereof. As soon as is practicable after the close of each fiscal year thereafter, he or she shall do likewise. In determining the amount of general state revenues, the treasurer shall include all state money received in the treasury from each and every source whatsoever except: (1) Fees and revenues derived from the ownership or operation of any undertaking, facility or project; (2) moneys received as gifts, grants, donations, aid or assistance or otherwise from the United States or any department, bureau or corporation thereof, or any person, firm or corporation, public or private, when the terms and conditions of such gift, grant, donation, aid or assistance require the application and disbursement of such moneys otherwise than for the general purposes of the state of Washington; (3) moneys to be paid into and received from retirement system funds, and performance bonds and deposits; (4) moneys to be paid into and received from trust funds including but not limited to moneys received from taxes levied for specific purposes and the several permanent funds of the state and the moneys derived therefrom but excluding bond redemption funds; (5) proceeds received from the sale of bonds or other evidences of indebtedness. Upon computing general state revenues, the treasurer shall make and file in the office of the secretary of state, a certificate containing the results of such computations. Copies of said certificate shall be sent to each elected official of the state and each member of the legislature. The treasurer shall, at the same time, advise each elected official and each member of the legislature of the current available debt capacity of the state, and may make estimated projections for one or more years concerning debt capacity.

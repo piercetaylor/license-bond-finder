@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=81.08.100
+title: RCW 81.08.100, Issuance made contrary to this chapter—Penalties
+retrieved: 2026-12-08
+scope: full section
+sha256: 1baf7eb05f2906e44cad3fa05a135169ee4d4950cbb4e405935de037880570ff
+---
+RCW 81.08.100
+
+Issuance made contrary to this chapter—Penalties.
+
+If a public service company issues any stock, stock certificate, or other evidence of interest or ownership, bond, note, or other evidence of indebtedness, contrary to the provisions of this chapter, the company may be subject to penalty under RCW 81.08.110 and 81.08.120.

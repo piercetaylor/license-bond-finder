@@ -1,0 +1,13 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=22.09.095
+title: RCW 22.09.095, Single bond by multiple applicants
+retrieved: 2026-12-08
+scope: full section
+sha256: 2f6381d610f4801b9c3d50b88bb7707c84fde554d5c4634e209551122c68f969
+---
+RCW 22.09.095
+
+Single bond by multiple applicants.
+
+(1) Two or more applicants for a warehouse or grain dealer license may provide a single bond to the state of Washington, executed by a corporate surety licensed to do business in this state and designating each of the applicants as a principal on said bond.
+
+(2) The department shall promulgate rules establishing the amount of the bond required under this section. In no event shall that amount be less than ten percent of the aggregate amount of each of the bonds that would be required of the applicants under RCW 22.09.090 or less than the amount that would be required under RCW 22.09.090 for the applicant having the highest bond requirement under that section.

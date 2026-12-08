@@ -1,0 +1,9 @@
+url: https://revisor.mo.gov/main/OneSection.aspx?section=247.380
+title: RSMo 247.380, Members of board — oath — bond
+retrieved: 2026-12-08
+scope: full section
+sha256: 58dab1025e53c3122bfa9a6c4779018e3653092d4751c3068b3da7d4e10b81f8
+---
+247.380. Members of board — oath — bond. — Whenever a district has been declared duly and finally organized, the members of the board shall qualify by filing with the circuit clerk their oath of office, which shall be in the form prescribed by the constitution, and such board members shall also file with the circuit clerk corporate surety bonds to be furnished at the expense of the district in an amount not to exceed one thousand dollars each, the form and amount thereof to be fixed and approved by the circuit court having jurisdiction, and said bonds to be conditioned for the faithful performance of their duties as directors.
+
+(L. 1949 p. 350 § 15)

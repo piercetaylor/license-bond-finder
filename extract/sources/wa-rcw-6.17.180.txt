@@ -1,0 +1,13 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=6.17.180
+title: RCW 6.17.180, Levy on jointly owned personal property
+retrieved: 2026-12-08
+scope: full section
+sha256: 46c83f727d642d7e38887097a3aa9a909553c9d4ffbf724246e32fbebdb82c8a
+---
+RCW 6.17.180
+
+Levy on jointly owned personal property.
+
+When a judgment debtor owns personal property jointly or in common with any other person, only the debtor's interest may be levied on and sold on execution, and the sheriff's notice of sale shall describe the extent of the debtor's interest as accurately as possible.
+
+If the debtor's interest cannot be separately levied on, the sheriff shall take possession of the property unless the other person having an interest gives the sheriff a sufficient bond, with surety, conditioned to hold and manage the property according to law; and the sheriff shall then proceed to sell the interest of the defendant in such property. This section shall not be construed so as to deprive the joint or common owner of any interest in the property.

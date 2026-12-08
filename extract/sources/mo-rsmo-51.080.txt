@@ -1,0 +1,11 @@
+url: https://revisor.mo.gov/main/OneSection.aspx?section=51.080
+title: RSMo 51.080, Commission may require new bond — penalty for failure to give such bond
+retrieved: 2026-12-08
+scope: full section
+sha256: 487ef17428e1c329f5f9749b635e2c894401b2d1ae692d169dbd40e788b5e6bc
+---
+51.080. Commission may require new bond — penalty for failure to give such bond. — If, at any time, the county commission is satisfied that any surety on the official bond of the clerk of the commission is a nonresident of the county in which the clerk is acting, is deceased or insolvent, or for any other reason is insufficient, or in danger of becoming insufficient, or that the penalty of the bond of the clerk is not sufficiently large, it shall cause the clerk to enter into a new bond with sufficient security, which shall be deposited in the office of the secretary of state. If any clerk fails to give the bond within thirty days after he is required by the commission to do so, his office shall be vacated and a successor appointed.
+
+(RSMo 1939 § 13289, A.L. 1945 p. 653 § 9, A.L. 1959 S.B. 63)
+
+Prior revisions: 1929 § 11670; 1919 § 2116; 1909 § 2679

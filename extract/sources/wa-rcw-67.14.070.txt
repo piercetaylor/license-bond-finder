@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=67.14.070
+title: RCW 67.14.070, Purchase of license—Bond
+retrieved: 2026-12-08
+scope: full section
+sha256: 05a53f8ab68385c1c3fde7d988bdc2a19d4063c3fe9494cc44a9c71467ab30d7
+---
+RCW 67.14.070
+
+Purchase of license—Bond.
+
+Any person desiring a license to do any business provided by this chapter that a license shall be taken out for doing, shall have the same granted by paying to the county treasurer of the county where he or she wishes to carry on such business the maximum sum that the county commissioners are by this chapter authorized to fix therefor, and executing such bond, to be approved by the county auditor, as is provided in this chapter, shall be given before license shall issue for carrying on such business.

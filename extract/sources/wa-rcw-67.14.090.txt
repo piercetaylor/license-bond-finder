@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=67.14.090
+title: RCW 67.14.090, Issuance of license
+retrieved: 2026-12-08
+scope: full section
+sha256: b6e1a5b190d66a5c07f73652e764df0c5ab27be33c38d87bd1817b61fa215945
+---
+RCW 67.14.090
+
+Issuance of license.
+
+Upon presentation to the county auditor of any county of the certificate of the county treasurer that any person has paid into the county treasury the amount provided by this chapter, to be paid for the transaction of any business that a license may be granted to transact, and for the time provided in this chapter, and upon the execution and delivery to such auditor of the bond hereinbefore required, it shall be the duty of such county auditor to issue such license to such person so presenting such certificate, executing and delivering such bond and making application therefor, for the period of time that the money as shown by the treasurer's certificate would entitle the person so presenting the same to have a license issued for.

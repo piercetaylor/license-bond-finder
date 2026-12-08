@@ -1,0 +1,17 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=39.59.010
+title: RCW 39.59.010, Definitions
+retrieved: 2026-12-08
+scope: full section
+sha256: 527f32b62b405f6fd64a1e2552c81a5a915b4133fc42a50e292993be91de0979
+---
+RCW 39.59.010
+
+Definitions.
+
+Unless the context clearly requires otherwise, the definitions in this section apply throughout this chapter.
+
+(1) "Bond" means any agreement which may or may not be represented by a physical instrument, including but not limited to bonds, notes, warrants, or certificates of indebtedness, that evidences an obligation under which the issuer agrees to pay a specified amount of money, with or without interest, at a designated time or times either to registered owners or bearers.
+
+(2) "Local government" means any county, city, town, special purpose district, political subdivision, municipal corporation, or quasi-municipal corporation, including any public corporation, authority, or other instrumentality created by such an entity.
+
+(3) "State" includes any state in the United States, other than the state of Washington.

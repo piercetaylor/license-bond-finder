@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=19.142.070
+title: RCW 19.142.070, Surety bond in lieu of trust account
+retrieved: 2026-12-08
+scope: full section
+sha256: 75d17af61dd74248baf82d268ed3e003d7b77aec62f57bd7c1c7b5e58a10f5a5
+---
+RCW 19.142.070
+
+Surety bond in lieu of trust account.
+
+The requirements of RCW 19.142.060 do not apply to any health studios which, prior to any preopening sales, have provided a bond guaranteeing the completion or opening of any facility for which contracts for health studio services were sold prior to the opening of the facility. The bond shall be drawn upon a surety in the amount of one hundred fifty thousand dollars, running to the state of Washington. An action on the bond may be brought by the office of the attorney general or by any buyer of a contract for health studio services sold prior to the opening of the facility.

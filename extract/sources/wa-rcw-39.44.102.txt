@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=39.44.102
+title: RCW 39.44.102, Facsimile signatures on bonds and coupons—Statements and signatures required on registered bonds
+retrieved: 2026-12-08
+scope: full section
+sha256: 946a556238e154230c2a4db2f3fac1a44b72c9db7c31e2eec2ca07da378ff5c9
+---
+RCW 39.44.102
+
+Facsimile signatures on bonds and coupons—Statements and signatures required on registered bonds.
+
+Where any bond so issued requires registration by the county treasurer, that bond shall bear a statement on the back thereof showing the name of the person to whom sold, date of issue, the number and series of the bond, and shall be signed by the county treasurer in his or her own name or by a deputy county treasurer in his or her own name.

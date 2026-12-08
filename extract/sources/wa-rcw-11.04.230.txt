@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=11.04.230
+title: RCW 11.04.230, United States savings bond—Effect of death of co-owner
+retrieved: 2026-12-08
+scope: full section
+sha256: a19bd6811764293b04dcfba030f12f2e7f435087dad2649f5081761dd982f4ce
+---
+RCW 11.04.230
+
+United States savings bond—Effect of death of co-owner.
+
+If either co-owner of United States savings bonds registered in two names as co-owners (in the alternative) dies without having presented and surrendered the bond for payment to a federal reserve bank or the treasury department, the surviving co-owner will be the sole and absolute owner of the bond.

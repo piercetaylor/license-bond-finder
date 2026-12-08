@@ -1,0 +1,13 @@
+url: https://revisor.mo.gov/main/OneSection.aspx?section=473.217
+title: RSMo 473.217, Action on bond generally
+retrieved: 2026-12-08
+scope: full section
+sha256: 4050d074b82bc265b9f0ca030286643fa1356fd7115114bb6fd9941ccd228a7c
+---
+473.217. Action on bond generally. — The bond of an executor or administrator may be sued on at the instance of any party injured, in the name of the state, to the use of such party, for waste or mismanagement of the estate, or other breach of the conditions of the bond; and damages shall be assessed thereon as on bonds with collateral conditions.
+
+(RSMo 1939 § 281, A.L. 1955 p. 385 § 92)
+
+Prior revisions: 1929 § 282; 1919 § 280; 1909 § 287
+
+(1963) Suit for accounting by heir at law against originally appointed administratrix, the succeeding administrator de bonis non, surety on bond of administratrix was properly brought in heir's own name since plaintiff's case was bottomed on allegations of fraud occurring after the surety had performed its obligation under the bond by paying sum to the estate and cause of action was one personal to plaintiff. Stark v. Cole (A.), 373 S.W.2d 473.

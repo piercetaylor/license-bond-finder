@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=39.60.040
+title: RCW 39.60.040, Insured shares, deposits or accounts as collateral—Partially guaranteed obligations
+retrieved: 2026-12-08
+scope: full section
+sha256: 2d3cec7c105a2bf8d7f84750738323b7378d5df0fc101279cabb5f42b95b56f0
+---
+RCW 39.60.040
+
+Insured shares, deposits or accounts as collateral—Partially guaranteed obligations.
+
+The obligations issued pursuant to said Federal Home Loan Bank Act and to said Title IV of the National Housing Act as such acts are now or hereafter amended, and the shares, deposits or accounts of any institution which has the insurance protection provided by Title IV of the National Housing Act, as now or hereafter amended, may be used at face value or withdrawal value, and bonds or other interest bearing obligations as to which the payment of some but less than the full principal and interest is guaranteed by the United States of America or any agency thereof may be used to the extent of the portion so guaranteed, wherever, by statute of this state or otherwise, collateral is required as security for the deposit of funds, or deposits are required to be made with any public official or department, or an investment of capital or surplus, or a reserve or other fund, is required to be maintained consisting of designated security, or wherever by statute of this state or otherwise, any surety, whether personal, corporate, or otherwise, or any collateral or security, is required or permitted for any purpose, including without limitation on the generality of the foregoing, any bond, recognizance, or undertaking.

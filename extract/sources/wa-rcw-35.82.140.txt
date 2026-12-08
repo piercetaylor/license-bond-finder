@@ -1,0 +1,19 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=35.82.140
+title: RCW 35.82.140, Form and sale of bonds
+retrieved: 2026-12-08
+scope: full section
+sha256: 3ac129a306083e0d0134782af9b74f4bfe4e78fb17b88a79018262526a5a9667
+---
+RCW 35.82.140
+
+Form and sale of bonds.
+
+(1) Bonds of an authority shall be authorized by its resolution and may be issued in one or more series and shall bear such date or dates, mature at such time or times, bear interest at such rate or rates, be in such denomination or denominations, be in such form, either coupon or registered as provided in RCW 39.46.030, carry such conversion or registration privileges, have such rank or priority, be executed in such manner, be payable in such medium of payment, at such place or places, and be subject to such terms of redemption (with or without premium) as such resolution, its trust indenture or mortgage may provide.
+
+The bonds may be sold at public or private sale.
+
+In case any of the commissioners or officers of the authority whose signatures appear on any bond or any coupons shall cease to be such commissioners or officers before the delivery of such bonds, such signatures shall, nevertheless, be valid and sufficient for all purposes, the same as if they had remained in office until such delivery. Any provision of any law to the contrary notwithstanding, any bonds issued pursuant to this chapter shall be fully negotiable.
+
+In any suit, action or proceedings involving the validity or enforceability of any bond of an authority or the security therefor, any such bond reciting in substance that it has been issued by the authority to aid in financing a housing project to provide dwelling accommodations for persons of low income shall be conclusively deemed to have been issued for a housing project of such character and said project shall be conclusively deemed to have been planned, located and constructed in accordance with the purposes and provisions of this chapter.
+
+(2) Notwithstanding subsection (1) of this section, such bonds may be issued and sold in accordance with chapter 39.46 RCW.

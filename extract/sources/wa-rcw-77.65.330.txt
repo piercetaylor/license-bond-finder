@@ -1,0 +1,13 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=77.65.330
+title: RCW 77.65.330, Wholesale fish buyer/limited fish seller—Notification by director of a violation of rules relating to the accounting of commercial harvest—Payment of liability
+retrieved: 2026-12-08
+scope: full section
+sha256: 34e812fb2548d1a5c822d93c19340fe8b7f24ebcea6c4dca52a38f8a31645576
+---
+RCW 77.65.330
+
+Wholesale fish buyer/limited fish seller—Notification by director of a violation of rules relating to the accounting of commercial harvest—Payment of liability.
+
+The director shall promptly notify by order a wholesale fish buyer or limited fish seller and the appropriate surety when a violation of rules relating to the accounting of commercial harvest has occurred. The notification shall specify the type of violation, the liability to be imposed for damages caused by the violation, and a notice that the amount of liability is due and payable to the department by the wholesale fish buyer or limited fish seller and the surety.
+
+If the amount specified in the order is not paid within thirty days after receipt of the notice, the prosecuting attorney for any county in which the persons to whom the order is directed do business, or the attorney general upon request of the department, may bring an action on behalf of the state in the superior court for Thurston county or any county in which the persons to whom the order is directed do business to recover the amount specified in the final order of the department. The surety shall be liable to the state to the extent of the bond.

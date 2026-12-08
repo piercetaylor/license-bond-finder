@@ -1,0 +1,15 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=48.06.060
+title: RCW 48.06.060, Issuance of permit—Bond
+retrieved: 2026-12-08
+scope: full section
+sha256: 12ed4ab1fcbcf17ab0e912f7dd77703be34c5ef43df0af32435ac0cea847558f
+---
+RCW 48.06.060
+
+Issuance of permit—Bond.
+
+Upon the filing of the bond required by RCW 48.06.110 after notice by the commissioner, the commissioner shall:
+
+(1) File the articles of incorporation of the proposed incorporated insurer or other corporation; and
+
+(2) Issue to the applicant a solicitation permit.

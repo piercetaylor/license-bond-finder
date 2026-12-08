@@ -1,0 +1,13 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=22.09.416
+title: RCW 22.09.416, Grain indemnity fund program—Assessments
+retrieved: 2026-12-08
+scope: full section
+sha256: a0e6d70bfc2039d6034c9294c9ed8a62534c433e23c05cd4ebe9c3ed48a5c9e9
+---
+RCW 22.09.416
+
+Grain indemnity fund program—Assessments.
+
+(1) Every licensed warehouse and grain dealer and every applicant for any such license shall pay assessments to the department for deposit in the grain indemnity fund according to the provisions of RCW 22.09.405 through 22.09.471 and rules promulgated by the department to implement this chapter.
+
+(2) The rate of the assessments shall be established by rule, provided however, that no single assessment against a licensed warehouse or grain dealer or applicant for any such license shall exceed five percent of the bond amount that would otherwise have been required of such grain dealer, warehouse operator, or license applicant under RCW 22.09.090.

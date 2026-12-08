@@ -1,0 +1,17 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=48.98.010
+title: RCW 48.98.010, Requirements for managing general agent—License—Bond—Errors and omissions policy
+retrieved: 2026-12-08
+scope: full section
+sha256: 2a75abb69398bde9bbce15deec55c5809afe99959d1c278d8960feb270f7a79f
+---
+RCW 48.98.010
+
+Requirements for managing general agent—License—Bond—Errors and omissions policy.
+
+(1) No person may act in the capacity of a managing general agent with respect to risks located in this state, for an insurer authorized by this state, unless that person is licensed in this state as an insurance producer, under chapter 48.17 RCW, for the lines of insurance involved and is designated as a managing general agent and appointed as such by the insurer.
+
+(2) No person may act in the capacity of a managing general agent representing an insurer domiciled in this state with respect to risks located outside this state unless that person is licensed as an insurance producer in this state, under chapter 48.17 RCW, for the lines of insurance involved and is designated as a managing general agent and appointed as such by the insurer.
+
+(3) The commissioner may require a bond for the protection of each insurer.
+
+(4) The commissioner may require the managing general agent to maintain an errors and omissions policy.

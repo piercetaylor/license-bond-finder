@@ -1,0 +1,75 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=18.235.020
+title: RCW 18.235.020, Application of chapter—Director's authority—Disciplinary authority
+retrieved: 2026-12-08
+scope: full section
+sha256: 2aed4117e0fb5770e63b9afb42f904f1a64080f27e0687e1a80f25911f9a9c8d
+---
+RCW 18.235.020
+
+Application of chapter—Director's authority—Disciplinary authority.
+
+(1) This chapter applies only to the director and the boards and commissions having jurisdiction in relation to the businesses and professions licensed under the chapters specified in this section. This chapter does not apply to any business or profession not licensed under the chapters specified in this section.
+
+(2)(a) The director has authority under this chapter in relation to the following businesses and professions:
+
+(i) Auctioneers under chapter 18.11 RCW;
+
+(ii) Bail bond agents and bail bond recovery agents under chapter 18.185 RCW;
+
+(iii) Camping resorts' operators and salespersons under chapter 19.105 RCW;
+
+(iv) Commercial telephone solicitors under chapter 19.158 RCW;
+
+(v) Cosmetologists, barbers, manicurists, and estheticians under chapter 18.16 RCW;
+
+(vi) Court reporters under chapter 18.145 RCW;
+
+(vii) Driver training schools and instructors under chapter 46.82 RCW;
+
+(viii) Employment agencies under chapter 19.31 RCW;
+
+(ix) For hire vehicle operators under chapter 46.72 RCW;
+
+(x) Limousines under chapter 46.72A RCW;
+
+(xi) Notaries public under chapter 42.45 RCW;
+
+(xii) Private investigators under chapter 18.165 RCW;
+
+(xiii) Professional boxing, martial arts, and wrestling under chapter 67.08 RCW;
+
+(xiv) Real estate appraisers under chapter 18.140 RCW;
+
+(xv) Real estate brokers and salespersons under chapters 18.85 and 18.86 RCW;
+
+(xvi) Scrap metal processors, scrap metal recyclers, and scrap metal suppliers under chapter 19.290 RCW;
+
+(xvii) Security guards under chapter 18.170 RCW;
+
+(xviii) Sellers of travel under chapter 19.138 RCW;
+
+(xix) Timeshares and timeshare salespersons under chapter 64.36 RCW;
+
+(xx) Whitewater river outfitters under chapter 79A.60 RCW;
+
+(xxi) Home inspectors under chapter 18.280 RCW;
+
+(xxii) Body artists, body piercers, and tattoo artists, and body art, body piercing, and tattooing shops and businesses, under chapter 18.300 RCW; and
+
+(xxiii) Appraisal management companies under chapter 18.310 RCW.
+
+(b) The boards and commissions having authority under this chapter are as follows:
+
+(i) The state board for architects established in chapter 18.08 RCW;
+
+(ii) The Washington state collection agency board established in chapter 19.16 RCW;
+
+(iii) The state board of registration for professional engineers and land surveyors established in chapter 18.43 RCW governing licenses issued under chapters 18.43 and 18.210 RCW;
+
+(iv) The funeral and cemetery board established in chapter 18.39 RCW governing licenses issued under chapters 18.39 and 68.05 RCW;
+
+(v) The state board of licensure for landscape architects established in chapter 18.96 RCW; and
+
+(vi) The state geologist licensing board established in chapter 18.220 RCW.
+
+(3) In addition to the authority to discipline license holders, the disciplinary authority may grant or deny licenses based on the conditions and criteria established in this chapter, chapter 18.415 RCW, and the chapters specified in subsection (2) of this section. This chapter also governs any investigation, hearing, or proceeding relating to denial of licensure or issuance of a license conditioned on the applicant's compliance with an order entered under RCW 18.235.110 by the disciplinary authority.

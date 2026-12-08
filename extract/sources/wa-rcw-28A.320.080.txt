@@ -1,0 +1,21 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=28A.320.080
+title: RCW 28A.320.080, Commencement exercises—Lip reading instruction—Joint purchasing, including issuing interest bearing warrants and agreements with private schools—Budgets
+retrieved: 2026-12-08
+scope: full section
+sha256: beaf707d15164562789a74b8bbffafc666069b59bacf92656dadd4e6f055d7e6
+---
+RCW 28A.320.080
+
+Commencement exercises—Lip reading instruction—Joint purchasing, including issuing interest bearing warrants and agreements with private schools—Budgets.
+
+Every board of directors, unless otherwise specifically provided by law, shall:
+
+(1) Provide for the expenditure of a reasonable amount for suitable commencement exercises;
+
+(2) In addition to providing free instruction in lip reading for children disabled by defective hearing, make arrangements for free instruction in lip reading to adults disabled by defective hearing whenever in its judgment such instruction appears to be in the best interests of the school district and adults concerned;
+
+(3) Join with boards of directors of other school districts or an educational service district pursuant to RCW 28A.310.180(3), or both such school districts and educational service district in buying supplies, equipment and services by establishing and maintaining a joint purchasing agency, or otherwise, when deemed for the best interests of the district, any joint agency formed hereunder being herewith authorized and empowered to issue interest bearing warrants in payment of any obligation owed: PROVIDED, HOWEVER, That those agencies issuing interest bearing warrants shall assign accounts receivable in an amount equal to the amount of the outstanding interest bearing warrants to the county treasurer issuing such interest bearing warrants: PROVIDED FURTHER, That the joint purchasing agency shall consider the request of any one or more private schools requesting the agency to jointly buy supplies, equipment, and services including but not limited to school bus maintenance services, and, after considering such request, may cooperate with and jointly make purchases with private schools of supplies, equipment, and services, including but not limited to school bus maintenance services, so long as such private schools pay in advance their proportionate share of the costs or provide a surety bond to cover their proportionate share of the costs involved in such purchases;
+
+(4) Consider the request of any one or more private schools requesting the board to jointly buy supplies, equipment and services including but not limited to school bus maintenance services, and, after considering such request, may provide such joint purchasing services: PROVIDED, That such private schools pay in advance their proportionate share of the costs or provide a surety bond to cover their proportionate share of the costs involved in such purchases; and
+
+(5) Prepare budgets as provided for in chapter 28A.505 RCW.

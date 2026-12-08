@@ -1,0 +1,7 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0600-0699/0648/Sections/0648.42.html
+title: Fla. Stat. 648.42, Registration of bail bond agents
+retrieved: 2026-12-08
+scope: full section
+sha256: 9539439f1349aa23f3880adf4566f89aab3620ab98a72ac19f9cea5b862de31a
+---
+648.42 Registration of bail bond agents.—A bail bond agent may not become a surety on an undertaking unless he or she has registered in the office of the sheriff and with the clerk of the circuit court in the county in which the bail bond agent resides. The bail bond agent may register in a like manner in any other county, and any bail bond agent shall file a certified copy of his or her appointment by power of attorney from each insurer which he or she represents as a bail bond agent with each of such officers. Registration and filing of a certified copy of renewed power of attorney shall be performed by April 1 of each odd-numbered year. The clerk of the circuit court and the sheriff may not permit the registration of a bail bond agent unless such bail bond agent is currently licensed by the department and appointed by an insurer.

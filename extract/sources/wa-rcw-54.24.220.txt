@@ -1,0 +1,13 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=54.24.220
+title: RCW 54.24.220, Local improvement guaranty fund—Warrants to meet liabilities
+retrieved: 2026-12-08
+scope: full section
+sha256: 657193af613edcbfa7d3ab511288978bc4ceac67acabcfd5a916c847c67e0885
+---
+RCW 54.24.220
+
+Local improvement guaranty fund—Warrants to meet liabilities.
+
+When a bond, warrant, or any coupon or interest payment guaranteed by the guaranty fund matures and there are not sufficient funds in the local utility district bond redemption fund to pay it, the county treasurer shall pay it from the local improvement guaranty fund of the public utility district; if there are not sufficient funds in the guaranty fund to pay it, it may be paid by issuance and delivery of a warrant upon the local improvement guaranty fund.
+
+When the cash balance in the local improvement guaranty fund is insufficient for the required purposes, warrants drawing interest at a rate determined by the commission may be issued by the district auditor, against the fund to meet any liability accrued against it and shall issue them upon demand of the owners of any matured coupons, bonds, interest payments, and/or warrants guaranteed hereby, or to pay for any certificate of delinquency for delinquent installments of assessments as provided hereinafter. Guaranty fund warrants shall be a first lien in their order of issuance upon the guaranty fund.

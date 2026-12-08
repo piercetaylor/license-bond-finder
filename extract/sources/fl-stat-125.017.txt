@@ -1,0 +1,7 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0100-0199/0125/Sections/0125.017.html
+title: Fla. Stat. 125.017, Administrative agents
+retrieved: 2026-12-08
+scope: full section
+sha256: fae8c42cb6e558141687751efbd86570d9435f5fd267707f36fc65390f44a561
+---
+125.017 Administrative agents.—The county may employ agents, clerks, or servants to administer any project under the rules, regulations, directions, and supervision of the county, and it may exact of any agent, clerk or servant a good and sufficient bond with proper surety to secure the faithful performance of his or her duties and otherwise conditioned as it shall see fit.

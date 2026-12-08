@@ -1,0 +1,55 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=19.138.140
+title: RCW 19.138.140, Trust account—Filing—Notice of change—Other funds or accounts—Rules—Exceptions
+retrieved: 2026-12-08
+scope: full section
+sha256: 40094eda3c5ef136c6552ae0cdb5ae5675dd7e9311752ecac38358c7bd96447f
+---
+RCW 19.138.140
+
+Trust account—Filing—Notice of change—Other funds or accounts—Rules—Exceptions.
+
+(1) A seller of travel shall deposit in a trust account maintained in a federally insured financial institution located in Washington state, or other account approved by the director, all sums held for more than five business days that are received from a person or entity, for retail travel services offered by the seller of travel. This subsection does not apply to travel services sold by a seller of travel, when payments for the travel services are made through the airlines reporting corporation.
+
+(2) The trust account or other approved account required by this section shall be established and maintained for the benefit of any person or entity paying money to the seller of travel. The seller of travel shall not in any manner encumber the amounts in trust and shall not withdraw money from the account except the following amounts may be withdrawn at any time:
+
+(a) Partial or full payment for travel services to the entity directly providing the travel service;
+
+(b) Refunds as required by this chapter;
+
+(c) The amount of the sales commission;
+
+(d) Interest earned and credited to the trust account or other approved account;
+
+(e) Remaining funds of a purchaser once all travel services have been provided or once tickets or other similar documentation binding upon the ultimate provider of the travel services have been provided; or
+
+(f) Reimbursement to the seller of travel for agency operating funds that are advanced for a customer's travel services.
+
+(3) The seller of travel may deposit noncustomer funds into the trust account as needed in an amount equal to a deficiency resulting from dishonored customer payments made by check, draft, credit card, debit card, or other negotiable instrument.
+
+(4) At the time of registration, the seller of travel shall file with the department the account number and the name of the financial institution at which the trust account or other approved account is held as set forth in RCW 19.138.110. The seller of travel shall notify the department of any change in the account number or location within one business day of the change.
+
+(5) The director, by rule, may allow for the use of other types of funds or accounts only if the protection for consumers is no less than that provided by this section.
+
+(6) The seller of travel need not comply with the requirements of this section if all of the following apply, except as exempted in subsection (1) of this section:
+
+(a) The payment is made by credit card;
+
+(b) The seller of travel does not deposit, negotiate, or factor the credit card charge or otherwise seek to obtain payment of the credit card charge to any account over which the seller of travel has any control; and
+
+(c) If the charge includes transportation, the carrier that is to provide the transportation processes the credit card charge, or if the charge is only for services, the provider of services processes the credit card charges.
+
+(7) The seller of travel need not maintain a trust account nor comply with the trust account provisions of this section if the seller of travel:
+
+(a)(i) Files and maintains a surety bond approved by the director in an amount of not less than ten thousand nor more than fifty thousand dollars, as determined by rule by the director based on the gross income of business conducted for Washington state residents by the seller of travel during the prior year. The bond shall be executed by the applicant as obligor by a surety company authorized to transact business in this state naming the state of Washington as obligee for the benefit of any person or persons who have suffered monetary loss by reason of the seller of travel's violation of this chapter or a rule adopted under this chapter. The bond shall be conditioned that the seller of travel will conform to and abide by this chapter and all rules adopted under this chapter, and shall reimburse any person or persons who suffer monetary loss by reason of a violation of this chapter or a rule adopted under this chapter.
+
+(ii) The bond must be continuous and may be canceled by the surety upon the surety giving written notice to the director of the surety's intent to cancel the bond. The cancellation is effective thirty days after the notice is received by the director.
+
+(iii) The applicant may obtain the bond directly from the surety or through other bonding arrangement as approved by the director.
+
+(iv) In lieu of a surety bond, the applicant may, upon approval by the director, file with the director a certificate of deposit, an irrevocable letter of credit, or such other instrument as is approved by the director by rule, drawn in favor of the director for an amount equal to the required bond.
+
+(v) Any person or persons who have suffered monetary loss by any act which constitutes a violation of this chapter or a rule adopted under this chapter may bring a civil action in court against the seller of travel and the surety upon such bond or approved alternate security of the seller of travel who committed the violation of this chapter or a rule adopted under this chapter or who employed the seller of travel who committed such violation. A civil action brought in court pursuant to the provisions of this section must be filed no later than one year following the later of the alleged violation of this chapter or a rule adopted under this chapter or completion of the travel by the customer; or
+
+(b) Is a member in good standing in a professional association, such as the United States tour operators association or national tour association, that is approved by the director and that provides or requires a member to provide a minimum of one million dollars in errors and professional liability insurance and provides a surety bond or equivalent protection in an amount of at least two hundred fifty thousand dollars for its member companies.
+
+(8) If the seller of travel maintains its principal place of business in another state and maintains a trust account or other approved account in that state consistent with the requirement of this section, and if that seller of travel has transacted business within the state of Washington in an amount exceeding five million dollars for the preceding year, the out-of-state trust account or other approved account may be substituted for the in-state account required under this section.

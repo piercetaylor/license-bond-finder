@@ -1,0 +1,9 @@
+url: https://revisor.mo.gov/main/OneSection.aspx?section=41.270
+title: RSMo 41.270, Officers' bonds
+retrieved: 2026-12-08
+scope: full section
+sha256: e2f65d5b9b76e4aba9b40959f089c23bc720da5b8468963bf201fc7299808a4e
+---
+41.270. Officers' bonds. — All officers of the organized militia shall give bonds and security as may be required and within the time prescribed by the adjutant general to secure the state against loss on account of misuse or misapplication of state or company property or funds, or property or funds of the United States in use by the state. Such bonds shall be conditioned upon the faithful performance of all duties and the accounting for all property and moneys, including organization funds, for which the obligee is responsible or accountable. The adjutant general may, in lieu of the foregoing, enter into an agreement, conditioned in like terms and for the same purpose, with a qualified surety company to bond all officers of the organized militia without specifically naming them. The premiums on bonds shall be charged to funds appropriated for the support of the organized militia.
+
+(L. 1951 p. 654 § 40)

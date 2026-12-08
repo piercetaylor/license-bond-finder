@@ -1,0 +1,11 @@
+url: https://revisor.mo.gov/main/OneSection.aspx?section=162.531
+title: RSMo 162.531, Duties of the secretary — bond
+retrieved: 2026-12-08
+scope: full section
+sha256: 7bc8c5cf7f6adc1ba3d4e3084315780ff0eb0d61b171fb50ef629df690d1a794
+---
+162.531. Duties of the secretary — bond. — The secretary of the board of each urban district shall keep a record of the proceedings of the board; he shall also keep a record of all warrants drawn upon the treasurer, showing the date and amount of each, in whose favor and upon what account it was drawn, and shall also keep a register of the bonded indebtedness of the school district; he shall also perform other duties required of him by the board, and shall safely keep all bonds or other papers entrusted to his care. He shall, before entering upon his duties, execute a bond to the school district in the penal sum of not less than five thousand dollars, the amount thereof to be fixed by the board, with at least one surety, to be approved by the board.
+
+(L. 1963 p. 200 § 3-53, A.L. 2016 S.B. 638)
+
+(Source: RSMo 1959 § 165.397)

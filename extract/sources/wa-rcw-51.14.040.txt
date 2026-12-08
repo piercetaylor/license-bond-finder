@@ -1,0 +1,17 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=51.14.040
+title: RCW 51.14.040, Surety liability—Termination
+retrieved: 2026-12-08
+scope: full section
+sha256: f3750c39f68541357206530d1c2f3965acab049c464ef6a5ab86adc1421ccec6
+---
+RCW 51.14.040
+
+Surety liability—Termination.
+
+(1) The surety on a bond filed by a self-insurer pursuant to this title may terminate its liability thereon by giving the director written notice stating when, not less than thirty days thereafter, such termination shall be effective.
+
+(2) In case of such termination, the surety shall remain liable, in accordance with the terms of the bond, with respect to future compensation for injuries to employees of the self-insurer occurring prior to the termination of the surety's liability.
+
+(3) If the bond is terminated for any reason other than the employer's terminating his or her status as a self-insurer, the employer shall, prior to the date of termination of the surety's liability, otherwise comply with the requirements of this title.
+
+(4) The liability of a surety on any bond filed pursuant to this section shall be released and extinguished and the bond returned to the employer or surety provided either such liability is secured by another bond filed, or money or securities deposited as required by this title.

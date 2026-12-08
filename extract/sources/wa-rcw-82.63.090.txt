@@ -1,0 +1,31 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=82.63.090
+title: RCW 82.63.090, Multiple qualified buildings
+retrieved: 2026-12-08
+scope: full section
+sha256: ab7ce2f067f77aa543c8b245611a76115750bee892f131fa432f99623fc4f378
+---
+RCW 82.63.090
+
+Multiple qualified buildings.
+
+(1) In the case of multiple qualified buildings, if the lessee who will conduct the qualified research and development or pilot scale manufacturing within the multiple qualified buildings desires to treat the multiple qualified buildings as a single investment project, the lessee must make a preliminary election to treat the multiple qualified buildings as a single investment project. The lessee must make the preliminary election before a temporary certificate of occupancy, or its equivalent, is issued for any of the multiple qualified buildings.
+
+(2)(a) A final election whether or not to treat the multiple qualified buildings as a single investment project must be made by the date that is the earlier of:
+
+(i) Sixty months following the date that the lessee made the preliminary election under subsection (1) of this section; or
+
+(ii) Thirty days after the issuance of the temporary certificate of occupancy, or its equivalent, for the last qualified building to be completed and that will be included in the final election.
+
+(b) All buildings included in a final election to treat multiple qualified buildings as a single investment project must have been issued a temporary certificate of occupancy or its equivalent.
+
+(c) Before the final election is made, the lessee may remove one or more of the qualified buildings included in the preliminary election from the investment project.
+
+(d) When a qualified building for which a preliminary election has been made under subsection (1) of this section is, for any reason, not included in a final election to treat the multiple qualified buildings as a single investment project, the qualified building will be treated as an individual investment project under the original application for that building.
+
+(e) If a final election is made not to treat the multiple qualified buildings as a single investment project or a final election is not made by the deadline in (a) of this subsection, the qualified buildings will each be treated as individual investment projects under the original applications for those buildings.
+
+(3) When a final election is made to treat multiple qualified buildings as a single investment project, the department must review the investment project to determine whether to certify the investment project as being operationally complete. If the department certifies that an investment project is operationally complete, the certification is deemed to have occurred in the calendar year in which the final election is made.
+
+(4) The department may not certify as operationally complete an investment project consisting of multiple qualifying buildings unless the lessee furnishes the department with a bond, letter of credit, or other security acceptable to the department in an amount equal to the repayment obligation as determined by the department. The department may decrease the secured amount each year as the repayment obligation decreases under the provisions of RCW 82.63.045. If the lessee does not furnish the department with a bond, letter of credit, or other security acceptable to the department equal to the amount of deferred tax, the qualified buildings will each be treated as individual investment projects under the original applications for those buildings.
+
+(5) The preliminary election and final election must be made in a form and manner prescribed by the department.

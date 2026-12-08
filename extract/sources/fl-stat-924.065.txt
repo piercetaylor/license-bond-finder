@@ -1,0 +1,13 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0900-0999/0924/Sections/0924.065.html
+title: Fla. Stat. 924.065, Denial of motion for new trial or arrest of judgment; appeal bond; supersedeas
+retrieved: 2026-12-08
+scope: full section
+sha256: 76df81f647fbc0e2c38e4723f9ac1be4fa150678d1d6739bf48069ae461c8c46
+---
+924.065 Denial of motion for new trial or arrest of judgment; appeal bond; supersedeas.—
+
+(1) Immediately after denial of a motion for a new trial or a motion in arrest of judgment, the court shall dictate the denial to the court reporter and sentence the defendant. The defendant may file notice of appeal following denial of the motion and sentencing. Upon filing of notice of appeal, the court shall set the amount of the appeal bond if the defendant is entitled to bail. The clerk shall prepare a certificate setting forth the filing and approval of the supersedeas bond, and the certificate shall be sufficient authority for release of the defendant.
+
+(2) An appeal may not be a supersedeas to the execution of the judgment, sentence, or order until the appellant has entered into a bond with at least two sureties to secure the payment of the judgment, fine, and any future costs that may be adjudged by the appellate court. The bond shall be conditioned on the appellant’s personally answering and abiding by the final order, sentence, or judgment of the appellate court and, if the action is remanded, on the appellant’s appearing before the court in which the case was originally determined and not departing without leave of court.
+
+(3) An appellant who has been sentenced to death shall not be released on bail.

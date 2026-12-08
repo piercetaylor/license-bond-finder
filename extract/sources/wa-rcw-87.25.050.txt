@@ -1,0 +1,19 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=87.25.050
+title: RCW 87.25.050, Certificates to be attached to reports
+retrieved: 2026-12-08
+scope: full section
+sha256: 44b7f0c88b79ee8d02d30d0c348e52efa28d53f0a781858bd90eced619377a93
+---
+RCW 87.25.050
+
+Certificates to be attached to reports.
+
+Attached to said report of said director shall be the following:
+
+(1) A certificate signed by the director of ecology certifying to the amount and sufficiency of water rights available for the project.
+
+(2) A certificate signed by a soil expert of the Washington State University, certifying as to the character of the soil and the classification of the lands in the district.
+
+(3) A certificate signed by the director of ecology approving the general feasibility of the system of irrigation.
+
+(4) A certificate signed by the attorney general of the state of Washington approving the legality of the organization and establishment of the district and the legality of the bond issue offered for certification.

@@ -1,0 +1,15 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=19.30.081
+title: RCW 19.30.081, License—Duration—Renewal
+retrieved: 2026-12-08
+scope: full section
+sha256: 5adfdfe6450684e61b29770879316a5b1b186b9030cc1809c7d7b35c4cc586a5
+---
+RCW 19.30.081
+
+License—Duration—Renewal.
+
+Farm labor contractors may hold either a one-year license or a two-year license, at the director's discretion.
+
+The one-year license shall run to and include the 31st day of December next following the date thereof unless sooner revoked by the director. A license may be renewed each year upon the payment of the annual license fee, but the director shall require that evidence of a renewed bond be submitted and that the contractor have a bond in full force and effect.
+
+The two-year license shall run to and include the 31st day of December of the year following the year of issuance unless sooner revoked by the director. This license may be renewed every two years under the same terms as the one-year license, except that a farm labor contractor possessing a two-year license shall have evidence of a bond in full force and effect, and file an application on which he or she shall disclose all information required by *RCW 19.30.030 (1)(b), (4), and (7).

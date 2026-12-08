@@ -1,0 +1,7 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0000-0099/0083/Sections/0083.14.html
+title: Fla. Stat. 83.14, Replevy of distrained property
+retrieved: 2026-12-08
+scope: full section
+sha256: 4237eef26fee2e1e0e722ab086919d58421a189336b1389814e8680c033daf56
+---
+83.14 Replevy of distrained property.—The property distrained may be restored to the defendant at any time on the defendant’s giving bond with surety to the sheriff levying the writ. The bond shall be approved by such sheriff; made payable to plaintiff in double the value of the property levied on, with the value to be fixed by the sheriff; and conditioned for the forthcoming of the property restored to abide the final order of the court. It may be also restored to defendant on defendant’s giving bond with surety to be approved by the sheriff making the levy conditioned to pay the plaintiff the amount or value of the rental or advances which may be adjudicated to be payable to plaintiff. Judgment may be entered against the surety on such bonds in the manner and with like effect as provided in s. 76.31.

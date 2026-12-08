@@ -1,0 +1,7 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0000-0099/0066/Sections/0066.091.html
+title: Fla. Stat. 66.091, Betterment, payment by plaintiff
+retrieved: 2026-12-08
+scope: full section
+sha256: f46b0fc38af0ce6731aacfdc3432342159c875c65e65e0582156c58b82bca4a2
+---
+66.091 Betterment, payment by plaintiff.—The plaintiff may pay the balance in cash or may give defendant a bond with surety to be approved by the clerk, conditioned to pay said balance in two equal annual installments, with interest at 6 percent per annum to defendant. If plaintiff shall pay the sum within 20 days, or if the payment of the bond is received, satisfaction of the judgment shall be entered and all rights conferred on defendant by the judgment terminate.

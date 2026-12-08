@@ -1,0 +1,81 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=46.68.090
+title: RCW 46.68.090, Distribution of statewide fuel taxes
+retrieved: 2026-12-08
+scope: full section
+sha256: 24fc1789f7e5de89f21683cb40381cf33e4ffc6277977c4f38e7ffcea36655c7
+---
+RCW 46.68.090
+
+Distribution of statewide fuel taxes.
+
+(1) All moneys that have accrued or may accrue to the motor vehicle fund from the fuel tax must be first expended for purposes enumerated in (a) and (b) of this subsection. The remaining net tax amount must be distributed monthly by the state treasurer in accordance with subsections (2) through (9) of this section.
+
+(a) For payment of refunds of fuel tax that has been paid and is refundable as provided by law;
+
+(b) For payment of amounts to be expended pursuant to appropriations for the administrative expenses of the offices of state treasurer, state auditor, and the department of licensing of the state of Washington in the administration of the fuel tax, which sums must be distributed monthly.
+
+(2) All of the remaining net tax amount collected under RCW 82.38.030(1) must be distributed as set forth in (a) through (j) of this subsection.
+
+(a) For distribution to the motor vehicle fund an amount equal to 44.387 percent to be expended for highway purposes of the state as defined in RCW 46.68.130;
+
+(b)(i) For distribution to the special category C account, hereby created in the motor vehicle fund, an amount equal to 3.2609 percent to be expended for special category C projects. Special category C projects are category C projects that, due to high cost only, will require bond financing to complete construction.
+
+(ii) The following criteria, listed in order of priority, must be used in determining which special category C projects have the highest priority:
+
+(A) Accident experience;
+
+(B) Fatal accident experience;
+
+(C) Capacity to move people and goods safely and at reasonable speeds without undue congestion; and
+
+(D) Continuity of development of the highway transportation network.
+
+(iii) Moneys deposited in the special category C account in the motor vehicle fund may be used for payment of debt service on bonds the proceeds of which are used to finance special category C projects under this subsection (2)(b);
+
+(c) For distribution to the Puget Sound ferry operations account in the motor vehicle fund an amount equal to 2.3283 percent;
+
+(d) For distribution to the Puget Sound capital construction account in the motor vehicle fund an amount equal to 2.3726 percent;
+
+(e) For distribution to the transportation improvement account in the motor vehicle fund an amount equal to 7.5597 percent;
+
+(f) For distribution to the transportation improvement account in the motor vehicle fund an amount equal to 5.6739 percent and expended in accordance with RCW 47.26.086;
+
+(g) For distribution to the cities and towns from the motor vehicle fund an amount equal to 10.6961 percent in accordance with RCW 46.68.110;
+
+(h) For distribution to the counties from the motor vehicle fund an amount equal to 19.2287 percent: (i) Out of which there must be distributed from time to time, as directed by the department of transportation, those sums as may be necessary to carry out the provisions of RCW 47.56.725; and (ii) less any amounts appropriated to the county road administration board to implement the provisions of RCW 47.56.725(4), with the balance of such county share to be distributed monthly as the same accrues for distribution in accordance with RCW 46.68.120;
+
+(i) For distribution to the county arterial preservation account, hereby created in the motor vehicle fund an amount equal to 1.9565 percent. These funds must be distributed by the county road administration board to counties in proportions corresponding to the number of paved arterial lane miles in the unincorporated area of each county and must be used for improvements to sustain the structural, safety, and operational integrity of county arterials. The county road administration board must adopt reasonable rules and develop policies to implement this program and to assure that a pavement management system is used. During the 2025-2027 fiscal biennium, the county arterial preservation account may also be used for staffing-related expenses of the board, contracting costs, and grants associated with bridge ratings;
+
+(j) For distribution to the rural arterial trust account in the motor vehicle fund an amount equal to 2.5363 percent and expended in accordance with RCW 36.79.020.
+
+(3) The remaining net tax amount collected under RCW 82.38.030(2) must be distributed to the transportation 2003 account (nickel account).
+
+(4) The remaining net tax amount collected under RCW 82.38.030(3) must be distributed as follows:
+
+(a) 8.3333 percent must be distributed to the incorporated cities and towns of the state in accordance with RCW 46.68.110;
+
+(b) 8.3333 percent must be distributed to counties of the state in accordance with RCW 46.68.120; and
+
+(c) The remainder must be distributed to the transportation partnership account created in RCW 46.68.290.
+
+(5) The remaining net tax amount collected under RCW 82.38.030(4) must be distributed as follows:
+
+(a) 8.3333 percent must be distributed to the incorporated cities and towns of the state in accordance with RCW 46.68.110;
+
+(b) 8.3333 percent must be distributed to counties of the state in accordance with RCW 46.68.120; and
+
+(c) The remainder must be distributed to the transportation partnership account created in RCW 46.68.290.
+
+(6) The remaining net tax amount collected under RCW 82.38.030 (5) and (6) must be distributed to the transportation partnership account created in RCW 46.68.290.
+
+(7) The remaining net tax amount collected under RCW 82.38.030 (7) and (8) must be distributed to the connecting Washington account created in RCW 46.68.395.
+
+(8) The remaining net tax amount collected under RCW 82.38.030 (9) through (13) must be distributed as follows:
+
+(a) Two and one-half percent must be distributed to the incorporated cities and towns of the state in accordance with RCW 46.68.110;
+
+(b) Two and one-half percent must be distributed to counties of the state in accordance with RCW 46.68.120; and
+
+(c) The remainder must be distributed to the motor vehicle fund created in RCW 46.68.070.
+
+(9) Nothing in this section or in RCW 46.68.130 may be construed so as to violate any terms or conditions contained in any highway construction bond issues now or hereafter authorized by statute and whose payment is by such statute pledged to be paid from any excise taxes on fuel.

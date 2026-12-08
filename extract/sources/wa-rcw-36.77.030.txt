@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=36.77.030
+title: RCW 36.77.030, Opening of bids—Deposit
+retrieved: 2026-12-08
+scope: full section
+sha256: a16b8698670e45d548532b1c5c8b11af4f49cc9533268ad31772d97710ea64bc
+---
+RCW 36.77.030
+
+Opening of bids—Deposit.
+
+At the time and place fixed in the call for bids, such bids as have been submitted shall be publicly opened and read. No bid may be considered unless it is accompanied by a bid deposit in the form of a surety bond, cash, cashier's check, or certified check in an amount equal to five percent of the amount of the bid proposed.

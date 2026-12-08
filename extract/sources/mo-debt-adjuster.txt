@@ -1,13 +1,13 @@
 url: https://revisor.mo.gov/main/OneSection.aspx?section=425.027
 title: RSMo 425.027, debt adjuster surety bond
-retrieved: 2026-12-07
+retrieved: 2026-12-08
 scope: full section
-sha256: 911b436e17d47077d33f5d26159df2225d28131f8ac7d770b25d813e3300ab7f
+sha256: 93370a096e7fe83dd538dfd4915bc0b384e722f36f299e5cae0aa54319d41267
 ---
 425.027. Surety bond for debt adjusters required, amount. — Each initial license application shall be accompanied by a surety bond in the principal sum in accordance with the following categories:
 
 (1) Fifty thousand dollars if the applicant declares that the operation will handle no consumer monies; or
 
-(2) One hundred thousand dollars otherwise.
+(2) One hundred thousand dollars otherwise. ­­­
 
 (L. 2007 H.B. 329, A.L. 2011 H.B. 661)

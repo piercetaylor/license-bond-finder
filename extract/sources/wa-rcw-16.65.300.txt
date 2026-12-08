@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=16.65.300
+title: RCW 16.65.300, Licensee's failure to pay vendor, consignor—Refusal by surety company to pay demand—Action on bond—New bond, suspension or revocation of license on failure to file
+retrieved: 2026-12-08
+scope: full section
+sha256: 69fd9c43fcdb5f0e22091bd7dfcd328bbaa704ac9521d548af5213e1ffaf582e
+---
+RCW 16.65.300
+
+Licensee's failure to pay vendor, consignor—Refusal by surety company to pay demand—Action on bond—New bond, suspension or revocation of license on failure to file.
+
+Upon the refusal of the surety company to pay the demand, the director may bring an action on the bond in behalf of vendor and consignor creditors. Upon any action being commenced on the bond, the director may require the filing of a new bond. Immediately upon the recovery in any action on the bond the licensee shall file a new bond. Upon failure to file the new bond within ten days, such a failure shall constitute grounds for the suspension or revocation of the license.

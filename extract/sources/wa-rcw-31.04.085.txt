@@ -1,0 +1,13 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=31.04.085
+title: RCW 31.04.085, Licensee—Assessment—Bond—Time of payment
+retrieved: 2026-12-08
+scope: full section
+sha256: f324a14db6cf8616a40934a848ae77140b4bff5f8645eff951c298f854b5a31a
+---
+RCW 31.04.085
+
+Licensee—Assessment—Bond—Time of payment.
+
+(1) A licensee shall, for each license held by any person, on or before the first day of each March, pay to the director an annual assessment as determined by rule by the director. The licensee shall be responsible for payment of the annual assessment for the previous calendar year if the licensee had a license for any time during the preceding calendar year, regardless of whether they surrendered their license during the calendar year or whether their license was suspended or revoked. At the same time the licensee shall file with the director the required bond or otherwise demonstrate compliance with RCW 31.04.045.
+
+(2) The director may establish a different yearly assessment fee for persons servicing residential mortgage loans.

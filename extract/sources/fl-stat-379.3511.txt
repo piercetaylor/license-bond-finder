@@ -1,0 +1,25 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0379/Sections/0379.3511.html
+title: Fla. Stat. 379.3511, Appointment of subagents for the sale of hunting, fishing, and trapping licenses and permits
+retrieved: 2026-12-08
+scope: full section
+sha256: a078f6845f3930a6bad3429746f586746c71e26dafae39fc37529f81d75cfb72
+---
+379.3511 Appointment of subagents for the sale of hunting, fishing, and trapping licenses and permits.—
+
+(1) Subagents shall serve at the pleasure of the commission. The commission may establish, by rule, procedures for the selection and appointment of subagents. The following are requirements for appointed subagents:
+
+(a) The commission may require each subagent to post an appropriate bond as determined by the commission, using an insurance company acceptable to the commission. In lieu of the bond, the commission may purchase blanket bonds covering all or selected subagents or may allow a subagent to post other security as required by the commission.
+
+(b) A subagent may sell licenses and permits as authorized by the commission at specific locations within the county and in states as will best serve the public interest and convenience in obtaining licenses and permits. The commission may prohibit subagents from selling certain licenses or permits.
+
+(c) It is unlawful for any person to handle licenses or permits for a fee or compensation of any kind unless he or she has been appointed as a subagent.
+
+(d) A subagent may charge and receive as his or her compensation 50 cents for each license or permit sold. This charge is in addition to the sum required by law to be collected for the sale and issuance of each license or permit. This charge does not apply to the shoreline fishing license; however, for each shoreline fishing license issued, the subagent may retain 50 cents from other license proceeds otherwise due the commission.
+
+(e) A subagent shall submit payment for and report the sale of licenses and permits to the commission as prescribed by the commission.
+
+(2) The Fish and Wildlife Conservation Commission or any other law enforcement agency may carry out any investigation necessary to secure information required to carry out and enforce this section.
+
+(3) All social security numbers that are provided pursuant to s. 379.352 and are contained in records of any subagent appointed under this section are confidential as provided in those sections.
+
+(4) A person who willfully violates this section commits a Level Two violation under s. 379.401.

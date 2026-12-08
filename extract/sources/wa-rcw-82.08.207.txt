@@ -1,0 +1,25 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=82.08.207
+title: RCW 82.08.207, Investment data for investment firms. (Expires July 1, 2031.)
+retrieved: 2026-12-08
+scope: full section
+sha256: e8e38c0886b7ce4037cc57a37344e6cf8e931c3a5361a6d2a8d9a2b7e51ad589
+---
+RCW 82.08.207
+
+Investment data for investment firms. (Expires July 1, 2031.)
+
+(1) The tax imposed by RCW 82.08.020 does not apply to sales of standard financial information to qualifying international investment management companies or persons affiliated with a qualifying international investment management company. The exemption provided in this section applies regardless of whether the standard financial information is provided to the buyer in a tangible format or on a tangible storage medium or as a digital product transferred electronically.
+
+(2) Sellers making tax-exempt sales under this section must obtain an exemption certificate from the buyer in a form and manner prescribed by the department. The seller must retain a copy of the exemption certificate for the seller's files. In lieu of an exemption certificate, a seller may capture the relevant data elements as allowed under the streamlined sales and use tax agreement. For sellers who electronically file their taxes, the department must provide a separate tax reporting line for exemption amounts claimed under this section.
+
+(3) A buyer may not continue to claim the exemption under this section once the buyer has purchased standard financial information during the current calendar year with an aggregate total selling price in excess of fifteen million dollars and an exemption has been claimed under this section or RCW 82.12.207 for such standard financial information. The fifteen million dollar limitation under this subsection does not apply to any other exemption under this chapter that applies to standard financial information. Sellers are not responsible for ensuring a buyer's compliance with the fifteen million dollar limitation under this subsection. Sellers may not be assessed for uncollected sales tax on a sale to a buyer claiming an exemption under this section after having exceeded the fifteen million dollar limitation under this subsection, except as provided in RCW 82.08.050 (4) and (5).
+
+(4) The definitions in this subsection and RCW 82.04.293 apply throughout this section unless the context clearly requires otherwise.
+
+(a) "Qualifying international investment management company" means a person who is eligible for the tax rate in RCW 82.04.290(1).
+
+(b)(i) "Standard financial information" means financial data, facts, or information, or financial information services, not generated, compiled, or developed only for a single customer. Standard financial information includes, but is not limited to, financial market data, bond ratings, credit ratings, and deposit, loan, or mortgage reports.
+
+(ii) For purposes of this subsection (4)(b), "financial market data" means market pricing information, such as for securities, commodities, and derivatives; corporate actions for publicly and privately traded companies, such as dividend schedules and reorganizations; corporate attributes, such as domicile, currencies used, and exchanges where shares are traded; and currency information.
+
+(5) This section expires July 1, 2031.

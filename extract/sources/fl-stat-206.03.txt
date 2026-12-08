@@ -1,0 +1,15 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0200-0299/0206/Sections/0206.03.html
+title: Fla. Stat. 206.03, Licensing of terminal suppliers, importers, exporters, and wholesalers
+retrieved: 2026-12-08
+scope: full section
+sha256: 7bcea0d32ba399a9b25c5576220daf182d36a4eaa2438cbff4add5de5599677d
+---
+206.03 Licensing of terminal suppliers, importers, exporters, and wholesalers.—
+
+(1) The application in proper form having been accepted for filing and the bond accepted and approved, except as provided in s. 206.05(1), the department shall issue to such person a license to transact business in the state, subject to cancellation of such license as provided by law.
+
+(2) The license so issued by the department shall not be assignable except pursuant to s. 206.027, shall be valid only for the person in whose name it has been issued, and shall be displayed conspicuously in the principal place of business in the state.
+
+(3) The department shall keep and file all applications and bonds with an alphabetical index thereof, together with a record of all duly licensed persons.
+
+(4) An importer must first be licensed as a wholesaler prior to being licensed as an importer.

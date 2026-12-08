@@ -1,0 +1,29 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0500-0599/0570/Sections/0570.48.html
+title: Fla. Stat. 570.48, Division of Fruit and Vegetables; powers and duties; records
+retrieved: 2026-12-08
+scope: full section
+sha256: 096677d7871fba8eb6af68540daaa718962362bd898a6ea0be1fb7cd99a83fdb
+---
+570.48 Division of Fruit and Vegetables; powers and duties; records.—The duties of the Division of Fruit and Vegetables include, but are not limited to:
+
+(1) Performing the duties relating to the inspection and certification of fresh citrus fruit shipments for maturity and grade required by rules promulgated under the Florida Citrus Code; performing the inspection and certification duties assigned in connection with regulations issued under federal or state marketing agreements or orders; and performing the other inspection and certification assignments requested by and agreed upon with the applicant.
+
+(2)(a) Performing the duties relating to inspection and certification of the maturity and condition of fresh citrus fruits to be processed required by the rules promulgated under the Florida Citrus Code.
+
+(b) Inspecting and certifying the grade, quality, or condition of the finished processed pack, as required by rules promulgated under the Florida Citrus Code.
+
+(c) Performing the inspection and certification duties as are assigned in connection with regulations issued under federal or state marketing agreements or orders for other fruit and vegetables.
+
+(d) Conducting inspections of internal quality for any fruit or vegetable.
+
+(e) Performing tomato food safety inspections under s. 500.70 on tomato farms, in tomato greenhouses, and in tomato packinghouses and repackers.
+
+(f) Performing other inspection and certification assignments as requested by and agreed upon with the applicant.
+
+(3) Performing such duties relating to inspection and certification of vegetables, other fruits, melons, and nuts as are requested by and agreed upon with the applicant and performing such inspection and certification duties as are assigned in connection with regulations issued under federal or state marketing agreements or orders.
+
+(4) Performing such duties relating to enforcement of the citrus bond and license law as are required by chapter 601.
+
+(5) Performing analyses on waxes, dyes, and other substances used on citrus fruit and issuing authorization for the use of such waxes, dyes, and other substances; issuing equipment to inspectors and maintaining the equipment; conducting necessary technical investigations relative to inspectional procedures; and carrying out the technical duties prescribed under the arsenical spray provisions of chapter 601 and other technical duties prescribed by the department.
+
+(6) Notwithstanding any other provision of law, appointing, certifying, licensing, and supervising inspectors whose duties are to inspect fruit and vegetables that are regulated by state law, if federal law does not require such inspectors to be licensed or certified by the Federal Government.

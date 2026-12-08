@@ -1,0 +1,15 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=35.37.120
+title: RCW 35.37.120, General indebtedness bonds—Taxation—Failure to levy—Remedy
+retrieved: 2026-12-08
+scope: full section
+sha256: b5cb0034322d2647769ca917f87eaee2258c581cda286dddbde4c9cdb18d28de
+---
+RCW 35.37.120
+
+General indebtedness bonds—Taxation—Failure to levy—Remedy.
+
+If the council of any city or town which has issued general indebtedness bonds fails to make any levy necessary to make principal or interest payments due on the bonds, the owner of any bond or interest payment which has been presented to the treasurer and payment thereof refused because of the failure to make a levy may file the bond together with any unpaid coupons with the county auditor, taking his or her receipt therefor.
+
+The county auditor shall register bonds so filed, and the county legislative authority at its next session at which it levies the annual county tax shall add to the city's or town's levy a sum sufficient to realize the amount of principal and interest past due and to become due prior to the next annual levy to be collected and held by the county treasurer and paid out only upon warrants drawn by the county auditor as the payments mature in favor of the owner of the bond as shown by the auditor's register. Similar levies shall be made in each succeeding year until the bonds and any coupons or interest payments are fully satisfied.
+
+This remedy is alternative and in addition to any other remedy which the owner of such a bond or coupon may have.

@@ -1,0 +1,11 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0600-0699/0677/Sections/0677.201.html
+title: Fla. Stat. 677.201, Persons that may issue a warehouse receipt; storage under bond
+retrieved: 2026-12-08
+scope: full section
+sha256: 7df8ab226ad3ebfd5c3b2f98477468e4cf9c3709e29681b36cb6e2a70cc9ae27
+---
+677.201 Persons that may issue a warehouse receipt; storage under bond.—
+
+(1) A warehouse receipt may be issued by any warehouse.
+
+(2) If goods, including distilled spirits and agricultural commodities, are stored under a statute requiring a bond against withdrawal or a license for the issuance of receipts in the nature of warehouse receipts, a receipt issued for the goods is deemed to be a warehouse receipt even if issued by a person that is the owner of the goods and is not a warehouse.

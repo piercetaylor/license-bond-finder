@@ -1,0 +1,13 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=36.80.020
+title: RCW 36.80.020, Qualifications—Bond
+retrieved: 2026-12-08
+scope: full section
+sha256: 2ec6fb05d7bad7d68df259b1b854535245821a9313e119c13072473c717037ce
+---
+RCW 36.80.020
+
+Qualifications—Bond.
+
+He or she shall be a registered and licensed professional civil engineer under the laws of this state, duly qualified and experienced in highway and road engineering and construction. He or she shall serve at the pleasure of the board.
+
+Before entering upon his or her employment, every county road engineer shall give an official bond to the county in such amount as the board shall determine, conditioned upon the fact that he or she will faithfully perform all the duties of his or her employment and account for all property of the county entrusted to his or her care.

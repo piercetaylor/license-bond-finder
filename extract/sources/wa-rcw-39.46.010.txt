@@ -1,0 +1,13 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=39.46.010
+title: RCW 39.46.010, Purposes—Liberal construction
+retrieved: 2026-12-08
+scope: full section
+sha256: 1248fa0f565f6c31777935504440a5a944c7a308136670b369d61d9a87111cb0
+---
+RCW 39.46.010
+
+Purposes—Liberal construction.
+
+The purposes of this chapter are to permit the state and local governments to conform with registration requirements of federal law which are necessary to exempt interest payments from federal income taxes when the state or local governments issue bonds or incur other obligations and to authorize the establishment and maintenance of differing systems of registering bonds and other obligations as these systems are developed and recognized, which may be instituted, discontinued, and reinstituted from time to time. It is further the purpose of this chapter to grant local governments an alternative flexible authority to structure and sell their bond issues and to include a variety of features on their bonds.
+
+This act shall be liberally construed to effect its purposes.

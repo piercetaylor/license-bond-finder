@@ -1,0 +1,13 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0100-0199/0113/Sections/0113.07.html
+title: Fla. Stat. 113.07, Bond by surety company; when required
+retrieved: 2026-12-08
+scope: full section
+sha256: dda54e72da02186f2346370421ea17c164788ccdd36143b3760dbe102eae0356
+---
+113.07 Bond by surety company; when required.—
+
+(1) When public officials, not honorary, either state, county or district, are required to post fidelity or performance bonds, such bonds must be written by surety companies authorized by law to do business in the state.
+
+(2) The provisions of this law do not apply to deputy sheriffs, notaries public, or special process servers appointed to serve process under the provisions of s. 48.021.
+
+(3) The cost of the premium on such bond must be paid out of the General Revenue Fund of the state or out of the county or out of the various districts, depending upon the class in which such officer belongs. If any excess premium over the base premium rate is charged in the procurement of the bonds, such excess premium must be paid by the individual officer or official.

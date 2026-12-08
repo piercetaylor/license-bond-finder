@@ -1,0 +1,11 @@
+url: https://revisor.mo.gov/main/OneSection.aspx?section=513.180
+title: RSMo 513.180, No second delivery bond shall be taken
+retrieved: 2026-12-08
+scope: full section
+sha256: 9585b44e0e30d8f714d3df18eafe1c691620335995508420775cd7a5ecce8e11
+---
+513.180. No second delivery bond shall be taken. — No second delivery bond shall be taken in behalf of a defendant so failing to comply with the first, nor shall any such bond be taken of a surety upon a judgment founded on such bond.
+
+(RSMo 1939 § 1358)
+
+Prior revisions: 1929 § 1194; 1919 § 1645; 1909 § 2214

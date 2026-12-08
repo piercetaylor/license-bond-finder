@@ -1,0 +1,11 @@
+url: https://revisor.mo.gov/main/OneSection.aspx?section=245.240
+title: RSMo 245.240, Surety bonds to be made payable to district
+retrieved: 2026-12-08
+scope: full section
+sha256: 30527ae892d569931f3d2d627e8cc1568dc19664f2f41dc54c86ae7d1ea3d590
+---
+245.240. Surety bonds to be made payable to district. — All surety bonds required to be given by sections 245.010 to 245.280 shall be made payable to the district by its corporate name, in which name all suits shall be instituted and prosecuted. All penalties on any bond herein named shall be payable to and recoverable by said district. All bonds required by sections 245.010 to 245.280 shall cover defaults of deputies, clerks or assistants of the officers appointing them.
+
+(RSMo 1939 § 12525)
+
+Prior revisions: 1929 § 10935; 1919 § 4629

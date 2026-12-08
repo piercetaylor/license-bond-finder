@@ -1,0 +1,7 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0800-0899/0831/Sections/0831.01.html
+title: Fla. Stat. 831.01, Forgery
+retrieved: 2026-12-08
+scope: full section
+sha256: b19b992ef2b76ec38ae3d553a039c8246a8388e9824b81421a15839e876b8950
+---
+831.01 Forgery.—Whoever falsely makes, alters, forges or counterfeits a public record, or a certificate, return or attestation of any clerk or register of a court, public register, notary public, town clerk or any public officer, in relation to a matter wherein such certificate, return or attestation may be received as a legal proof; or a charter, deed, will, testament, bond, or writing obligatory, letter of attorney, policy of insurance, bill of lading, bill of exchange or promissory note, or an order, acquittance, or discharge for money or other property, or an acceptance of a bill of exchange or promissory note for the payment of money, or any receipt for money, goods or other property, or any passage ticket, pass or other evidence of transportation issued by a common carrier, with intent to injure or defraud any person, shall be guilty of a felony of the third degree, punishable as provided in s. 775.082, s. 775.083, or s. 775.084.

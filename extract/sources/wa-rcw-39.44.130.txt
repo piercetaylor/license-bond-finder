@@ -1,0 +1,13 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=39.44.130
+title: RCW 39.44.130, Treasurers as registration officers—Fiscal agent
+retrieved: 2026-12-08
+scope: full section
+sha256: e2b82ea02ddedd4a49bc8fc5ebff29a2bcbc4cd20554217bf22e2d0c419b1658
+---
+RCW 39.44.130
+
+Treasurers as registration officers—Fiscal agent.
+
+(1) The duties prescribed in this chapter as to the registration of bonds of any city or town shall be performed by the treasurer thereof, and as to those of any county, port or school district by the county treasurer of the county in which such port or school district lies; but any treasurer as defined in RCW 39.46.020 may designate its legally designated fiscal agency or agencies for the performance of such duties, after making arrangements with such fiscal agency therefor, which arrangements may include provision for the payment by the bond owner of a fee for each registration.
+
+(2) The county treasurer as ex officio treasurer of a special district shall act as fiscal agent or may appoint the fiscal agent to be used by the county.

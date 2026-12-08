@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=46.29.520
+title: RCW 46.29.520, Bond as proof
+retrieved: 2026-12-08
+scope: full section
+sha256: 24c9047b8b663977ca68d4547d3d886b3e1404ba6a456e289ca0ac2f4799d00e
+---
+RCW 46.29.520
+
+Bond as proof.
+
+Proof of financial responsibility may be evidenced by the bond of a surety company duly authorized to transact business within this state, or a bond with at least two individual sureties each owning real estate within this state, and together having equities equal in value to at least twice the amount of the bond, which real estate shall be scheduled in the bond approved by a judge of the superior court, which said bond shall be conditioned for payment of the amounts specified in RCW 46.29.260. Such bond shall be filed with the department and shall not be cancellable except after ten days written notice to the department.

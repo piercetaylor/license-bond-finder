@@ -1,0 +1,7 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0900-0999/0903/Sections/0903.33.html
+title: Fla. Stat. 903.33, Bail not discharged for certain defects
+retrieved: 2026-12-08
+scope: full section
+sha256: a9d118c56fcae1cd34adcafa420a07554b4e7b2a63a10f9b4ce2aec0c2865671
+---
+903.33 Bail not discharged for certain defects.—The liability of a surety shall not be affected by his or her lack of any qualifications required by law, any agreement not expressed in the undertakings, or the failure of the defendant to join in the bond.

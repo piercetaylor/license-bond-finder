@@ -1,0 +1,11 @@
+url: https://revisor.mo.gov/main/OneSection.aspx?section=107.100
+title: RSMo 107.100, Company executing bond as surety estopped to deny its corporate authority
+retrieved: 2026-12-08
+scope: full section
+sha256: 95f93da9ec4868fa5f35e79d1ae4279f126041be332d87298ad5109aa103840a
+---
+107.100. Company executing bond as surety estopped to deny its corporate authority. — Every company which shall execute any bond or other obligation, as surety for another, under the provisions of sections 107.080 and 107.090 shall be estopped to deny its corporate power to execute such instrument, or assume such liability.
+
+(RSMo 1939 § 3241)
+
+Prior revisions: 1929 § 2853; 1919 § 1004; 1909 § 1211

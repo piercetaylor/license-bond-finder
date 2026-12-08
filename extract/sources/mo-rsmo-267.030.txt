@@ -1,0 +1,15 @@
+url: https://revisor.mo.gov/main/OneSection.aspx?section=267.030
+title: RSMo 267.030, Veterinarian — oath, bond — office — duties
+retrieved: 2026-12-08
+scope: full section
+sha256: cf0ad5c690342de417cc1f80ad8af08a165f50c366b5a7716304171dbd839050
+---
+267.030. Veterinarian — oath, bond — office — duties. — Said veterinary surgeon shall, before entering upon the discharge of his duty, file with said director of agriculture his oath of office with a satisfactory and sufficient bond for the faithful performance of his official duties. He shall have his office with or near the office of the director of agriculture; shall act only as an expert, and shall, when practicable, devote all time possible to the investigation of the nature of, causes of and remedies for the diseases of domestic animals. The director of agriculture shall have charge of all clerical work pertaining to the veterinary service.
+
+(RSMo 1939 § 14191)
+
+Prior revisions: 1929 § 12520; 1919 § 12079; 1909 § 708
+
+Missouri livestock marketing law, enforcement, Chap. 277
+
+State veterinarian to issue license for disposal plants for bodies of dead animals, inspection, 269.050, 269.190

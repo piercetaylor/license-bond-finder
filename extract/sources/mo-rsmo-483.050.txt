@@ -1,0 +1,13 @@
+url: https://revisor.mo.gov/main/OneSection.aspx?section=483.050
+title: RSMo 483.050, If surety of clerk is insufficient, new bond required
+retrieved: 2026-12-08
+scope: full section
+sha256: 744e7b8ed18913641189342b7f4dee12a05cb8aeaccba3a7df5c8b9b1793993f
+---
+483.050. If surety of clerk is insufficient, new bond required. — If, at any time, any court shall be satisfied that any surety of the clerk of said court is deceased or insolvent, or otherwise insufficient, or in danger of becoming insufficient, or that the penalty of the bond of the clerk is not sufficiently large, it shall cause the clerk to enter into a new bond with sufficient security, which shall be deposited in the office of the secretary of state. If any clerk shall fail to give such bond within thirty days after he is required by the court, his office shall be vacated and a successor appointed.
+
+(RSMo 1939 § 13289, A.L. 1978 H.B. 1634)
+
+Prior revisions: 1929 § 11670; 1919 § 2116; 1909 § 2679
+
+Effective 1-02-79

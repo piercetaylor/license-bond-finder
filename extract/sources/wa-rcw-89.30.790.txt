@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=89.30.790
+title: RCW 89.30.790, Tolls for electricity and water—Toll collector's bond
+retrieved: 2026-12-08
+scope: full section
+sha256: 69c61a78ba0bd2ca05ad1cf3c5b06e51f2439fd4f548eb5fd5c43a38d9bbc389
+---
+RCW 89.30.790
+
+Tolls for electricity and water—Toll collector's bond.
+
+Any officer of the district collecting tolls as herein provided, shall be required to give a surety bond in double the probable amount of monthly collections conditioned that he or she will faithfully account to the reclamation district for all tolls collected under the provisions of this chapter.

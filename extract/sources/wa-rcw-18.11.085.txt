@@ -1,0 +1,23 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=18.11.085
+title: RCW 18.11.085, Auctioneer certificate of registration—Requirements
+retrieved: 2026-12-08
+scope: full section
+sha256: 29fa5bedcb473a8c42aac086d5a5079b5a7af16a372c9c0c85914710938bf7ca
+---
+RCW 18.11.085
+
+Auctioneer certificate of registration—Requirements.
+
+Every individual, before acting as an auctioneer, shall obtain an auctioneer certificate of registration. To be licensed as an auctioneer, an individual shall meet all of the following requirements:
+
+(1) Be at least eighteen years of age or sponsored by a licensed auctioneer.
+
+(2) File with the department a completed application on a form prescribed by the director.
+
+(3) Be registered with the department of revenue pursuant to RCW 82.32.030.
+
+(4) Pay the auctioneer registration fee required under the agency rules adopted pursuant to this chapter.
+
+(5) Except as otherwise provided under RCW 18.11.121, file with the department an auctioneer surety bond in the amount and form required by RCW 18.11.121 and the agency rules adopted pursuant to this chapter.
+
+(6) Have no disqualifications under RCW 18.11.160 or 18.235.130.

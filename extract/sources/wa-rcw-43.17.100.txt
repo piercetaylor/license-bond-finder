@@ -1,0 +1,15 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=43.17.100
+title: RCW 43.17.100, Surety bonds for appointive state officers and employees
+retrieved: 2026-12-08
+scope: full section
+sha256: 8530b65db6c035785f11406d32a7d978091ace4a7b07fe3bf2436b75099ec859
+---
+RCW 43.17.100
+
+Surety bonds for appointive state officers and employees.
+
+Every appointive state officer and employee of the state shall give a surety bond, payable to the state in such sum as shall be deemed necessary by the director of the department of enterprise services, conditioned for the honesty of the officer or employee and for the accounting of all property of the state that shall come into his or her possession by virtue of his or her office or employment, which bond shall be approved as to form by the attorney general and shall be filed in the office of the secretary of state.
+
+The director of enterprise services may purchase one or more blanket surety bonds for the coverage required in this section.
+
+Any bond required by this section shall not be considered an official bond and shall not be subject to chapter 42.08 RCW.

@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=35A.12.080
+title: RCW 35A.12.080, Oath and bond of officers
+retrieved: 2026-12-08
+scope: full section
+sha256: 62bc1fee2eaa73ba072485580cd134cf7c418c9b71a42801949e7715aa2a075c
+---
+RCW 35A.12.080
+
+Oath and bond of officers.
+
+Any officer before entering upon the performance of his or her duties may be required to take an oath or affirmation as prescribed by charter or by ordinance for the faithful performance of his or her duties. The oath or affirmation shall be filed with the county auditor. The clerk, treasurer, if any, chief of police, and such other officers or employees as may be designated by ordinance or by charter shall be required to furnish annually an official bond conditioned on the honest and faithful performance of their official duties. The terms and penalty of official bonds and the surety therefor shall be prescribed by ordinance or charter and the bond shall be approved by the chief administrative officer of the city. The premiums on such bonds shall be paid by the city. When the furnishing of an official bond is required of an officer or employee, compliance with such provisions shall be an essential part of qualification for office.

@@ -1,0 +1,13 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=87.25.070
+title: RCW 87.25.070, Form of secretary of state's certificate
+retrieved: 2026-12-08
+scope: full section
+sha256: 94d2877f3bdce12d542fd9c3c6e8302c0607db91a436440a449baece17fa06bc
+---
+RCW 87.25.070
+
+Form of secretary of state's certificate.
+
+All bonds issued by any eligible district availing itself of the provisions of this chapter shall, before sale by the district, have attached thereto the certificate of the secretary of state, essentially in the following form:
+
+I, . . . . . ., secretary of state of the state of Washington, do hereby certify that the above named district has been investigated and its project approved by the department of ecology of the state of Washington; that the legality of the bond issue of which this bond is one has been approved by the attorney general of the state of Washington, and that the carrying out of the purposes for which this bond was issued is under the supervision of said department, as provided by law.

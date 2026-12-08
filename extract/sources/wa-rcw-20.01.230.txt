@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=20.01.230
+title: RCW 20.01.230, Action on bond for failure to comply with chapter
+retrieved: 2026-12-08
+scope: full section
+sha256: 267ffd1e242b65e04d01ce8bc545f606db9252aec89c6db32c4a2f53a4a252f2
+---
+RCW 20.01.230
+
+Action on bond for failure to comply with chapter.
+
+The director or any consignor of an agricultural product may also bring action upon said bond against both principal and surety in any court of competent jurisdiction to recover the damages caused by any failure to comply with the provisions of this chapter or the rules adopted hereunder. Any consignor undertaking such an action shall name the director as a party.

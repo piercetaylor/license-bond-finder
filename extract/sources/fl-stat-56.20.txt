@@ -1,0 +1,7 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0000-0099/0056/Sections/0056.20.html
+title: Fla. Stat. 56.20, Executions on judgments against third person claimants
+retrieved: 2026-12-08
+scope: full section
+sha256: 1287b5126586902201e2843aa83f6e0b1c4be8b0dcef2f21bcb8c89b5aea9c60
+---
+56.20 Executions on judgments against third person claimants.—If the execution issued on the judgment is not paid, it shall be satisfied in the usual manner unless on demand of the officer holding it, the principal and surety in the claim bond deliver the property released under the claim bond to the officer and pay him or her the damages and costs awarded to the judgment creditor. If the property is returned to the officer but damages and costs are not paid, execution shall be enforced for the damages and costs. If part of the property is returned to the officer, the execution shall be enforced for the value, fixed as aforesaid, of that not returned. All property returned shall be sold under the original execution against the judgment debtor.

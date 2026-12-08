@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=36.53.050
+title: RCW 36.53.050, Bond of licensee
+retrieved: 2026-12-08
+scope: full section
+sha256: f7dc2a0aef8f0a6f75263f3db08f6bea069ea4fb38444c6ea20284db20093be9
+---
+RCW 36.53.050
+
+Bond of licensee.
+
+Every person applying for a license to keep a ferry shall, before the same is issued, enter into a bond with one or more sureties, to be approved by the county auditor, in a sum not less than one hundred nor more than five hundred dollars, conditioned that such person will keep the ferry according to law and that if default at any time is made in the condition of the bond, damages, not exceeding the penalty, may be recovered by any person aggrieved, before any court having jurisdiction.

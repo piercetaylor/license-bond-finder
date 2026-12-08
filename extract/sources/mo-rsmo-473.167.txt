@@ -1,0 +1,11 @@
+url: https://revisor.mo.gov/main/OneSection.aspx?section=473.167
+title: RSMo 473.167, Execution of bond
+retrieved: 2026-12-08
+scope: full section
+sha256: 0af48d149708919fe255c747a8d78a78890439a0ceb8e407e95d9de0debc4422
+---
+473.167. Execution of bond. — Each bond shall be signed by the executor or administrator and his surety and shall be acknowledged before the judge or clerk or before some officer authorized to take acknowledgments of deeds and a certificate of the acknowledgment shall be endorsed thereon.
+
+(RSMo 1939 § 22, A.L. 1955 p. 385 § 77)
+
+Prior revisions: 1929 § 22; 1919 § 21; 1909 § 29

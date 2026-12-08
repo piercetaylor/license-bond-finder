@@ -1,0 +1,7 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0000-0099/0083/Sections/0083.12.html
+title: Fla. Stat. 83.12, Distress writ
+retrieved: 2026-12-08
+scope: full section
+sha256: e0fce487b847af91d6e81d113f9fd3000e0018c4c4e9aa73586e9ee7025fce17
+---
+83.12 Distress writ.—A distress writ shall be issued by a judge of the court which has jurisdiction of the amount claimed. The writ shall enjoin the defendant from damaging, disposing of, secreting, or removing any property liable to distress from the rented real property after the time of service of the writ until the sheriff levies on the property, the writ is vacated, or the court otherwise orders. A violation of the command of the writ may be punished as a contempt of court. If the defendant does not move for dissolution of the writ as provided in s. 83.135, the sheriff shall, pursuant to a further order of the court, levy on the property liable to distress forthwith after the time for answering the complaint has expired. Before the writ issues, the plaintiff or the plaintiff’s agent or attorney shall file a bond with surety to be approved by the clerk payable to defendant in at least double the sum demanded or, if property, in double the value of the property sought to be levied on, conditioned to pay all costs and damages which defendant sustains in consequence of plaintiff’s improperly suing out the distress.

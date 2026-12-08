@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=22.09.640
+title: RCW 22.09.640, Publication and distribution of list of licensed warehouses
+retrieved: 2026-12-08
+scope: full section
+sha256: 95668de0fd7b1b1111b6bf6e8d76ad9fc3885a6a6ce24e5c50145c3b33a06fed
+---
+RCW 22.09.640
+
+Publication and distribution of list of licensed warehouses.
+
+Notwithstanding the provisions of chapter 42.56 RCW, the department shall publish annually and distribute to interested parties, a list of licensed warehouses showing the location, county, capacity, and bond coverage for each company.

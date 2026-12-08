@@ -1,0 +1,11 @@
+url: https://revisor.mo.gov/main/OneSection.aspx?section=107.110
+title: RSMo 107.110, Sureties on certain bonds — evidence of solvency
+retrieved: 2026-12-08
+scope: full section
+sha256: 76d9be820de6a3531c73957948d0254a935bfab5864daa2ed7cff2932e633506
+---
+107.110. Sureties on certain bonds — evidence of solvency. — No official bond in a penal sum of twenty-five thousand dollars or more shall be approved until after the sureties therein shall subscribe and swear to a statement, to be duly attested and endorsed on or attached to the bond, setting forth in full the name, place of residence and occupation of each surety, the kind and location of his property, and that he is worth a certain sum, therein to be stated, over and above all liabilities and exemptions, and such other particulars as may be required by the officer or court whose approval of such bond is sought or required.
+
+(RSMo 1939 § 3257)
+
+Prior revisions: 1929 § 2869; 1919 § 1019; 1909 § 1226

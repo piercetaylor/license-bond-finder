@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=16.65.230
+title: RCW 16.65.230, Licensee's bond to operate market—One bond for each market
+retrieved: 2026-12-08
+scope: full section
+sha256: e142c11365ad28c3733563e4d29fa6d68f5da4013e5f36180805b87c560ac9d5
+---
+RCW 16.65.230
+
+Licensee's bond to operate market—One bond for each market.
+
+Any licensee operating more than one public livestock market shall execute a bond, as herein provided, for each such licensed public livestock market.

@@ -1,0 +1,7 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0500-0599/0563/Sections/0563.07.html
+title: Fla. Stat. 563.07, Beer distributors’ collection credit
+retrieved: 2026-12-08
+scope: full section
+sha256: 7b4f0da3baf0df5592997c0f9a0b3b2f20cbe523fed45b35ce426427f058aedd
+---
+563.07 Beer distributors’ collection credit.—For the purpose of allowing credit to licensed distributors of malt beverages or beer for keeping prescribed records, furnishing bond, and properly accounting for and remitting taxes due to the state, such licensed distributors shall be allowed 2.5 percent of the amount of the tax due, accounted for, and remitted to the division, in the form of a deduction from such remittance. However, no allowance may be granted or permitted when the tax is delinquent at the time of payment.

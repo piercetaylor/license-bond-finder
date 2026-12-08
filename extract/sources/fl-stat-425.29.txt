@@ -1,0 +1,7 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0400-0499/0425/Sections/0425.29.html
+title: Fla. Stat. 425.29, Exemption from 1Sale of Securities Law
+retrieved: 2026-12-08
+scope: full section
+sha256: 4e306272b78a1ff309e49c5e48342e8c30362369be4e0c4e8db78d463edcc0e0
+---
+425.29 Exemption from 1Sale of Securities Law.—The provisions of the 1Sale of Securities Law shall not apply to any note, bond or other evidence of indebtedness issued by any cooperative or foreign corporation transacting business in this state pursuant to this chapter to the United States or any agency or instrumentality thereof, to any commercial bank or banking institution chartered by state or national laws, to any financing institution, organized on a cooperative plan for the purpose of financing its members’ programs, projects, and undertakings, in which the cooperative holds membership, or to any mortgage, deed of trust, or other security agreement executed to secure the same. The provisions of said sale of securities law shall not apply to the issuance of membership certificates by any cooperative or any such foreign corporation.

@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=81.80.250
+title: RCW 81.80.250, Bond to protect shippers and consignees
+retrieved: 2026-12-08
+scope: full section
+sha256: 777e1f229c577d4e89bab6fc1b9fbb62cbfcbe491170b23cedfd8612ae8c97e5
+---
+RCW 81.80.250
+
+Bond to protect shippers and consignees.
+
+The commission may require any household goods carrier to file a surety bond, or deposit security, in an amount determined by the commission, that is conditioned on the carrier compensating the shippers and consignees for all money belonging to the shippers and consignees, and coming into the possession of the carrier in connection with its transportation service. Any household goods carrier required by law to compensate a shipper or consignee for any loss, damage, or default, for which a connecting common carrier is legally responsible, must be subrogated to the rights of the shipper or consignee under any bond or deposit of security to the extent of the amount paid.

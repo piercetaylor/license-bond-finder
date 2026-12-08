@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=67.14.050
+title: RCW 67.14.050, Wholesale liquor license—Billiard table, bowling alley licenses
+retrieved: 2026-12-08
+scope: full section
+sha256: 06b9b929d66b307e4f0eec05a2a5e986aa259a0fb06637e01f59f2bd7de5968b
+---
+RCW 67.14.050
+
+Wholesale liquor license—Billiard table, bowling alley licenses.
+
+Said county commissioners in their respective counties shall also have power to grant licenses to sell spirituous liquors and wines therein in greater quantities than one gallon, to be called a wholesale license upon payment of the sum of not to exceed one hundred dollars per annum into the county treasury by such person so desiring such license; also, upon payment of not to exceed a like sum into the county treasury by any person desiring a grocery license to sell lager beer to grant such person such license to sell for the period of one year. Also, upon the payment of such sum as the county commissioners may establish and fix, by order duly entered in the record of their proceedings, not exceeding twenty-five dollars per annum for each billiard table, pigeon-hole table, or bowling alley, grant a license to any person applying for the same and giving such bond not exceeding two hundred dollars, as such commissioners may require: PROVIDED, No person shall be required to take out any license to sell any wine made from fruit produced by such person's own labor, in this territory.

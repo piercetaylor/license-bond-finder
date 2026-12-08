@@ -1,0 +1,11 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0600-0699/0627/Sections/0627.752.html
+title: Fla. Stat. 627.752, Bonds in judicial proceedings
+retrieved: 2026-12-08
+scope: full section
+sha256: cfc6b2c03fa99969966533691b6ab1b19064dc280fbc9ac490dc3913e26b74a3
+---
+627.752 Bonds in judicial proceedings.—
+
+(1) In any judicial proceeding, whenever it may become necessary for any party thereto to give a bond for any purpose, the bond of such party having as surety thereon any authorized surety insurer may be accepted, by any officer or court whose duty it is to approve such bond, without other surety. This section applies also to bonds given in connection with any appellate proceeding for the purpose of obtaining supersedeas or for any other purpose.
+
+(2) A surety insurer may become surety upon administrators’, executors’, and guardians’ bonds; and in such cases there need be only one surety upon such bonds.

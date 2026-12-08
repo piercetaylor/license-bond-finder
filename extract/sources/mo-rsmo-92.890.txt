@@ -1,0 +1,13 @@
+url: https://revisor.mo.gov/main/OneSection.aspx?section=92.890
+title: RSMo 92.890, Commissioners, organization, bond, oath
+retrieved: 2026-12-08
+scope: full section
+sha256: f4cbd949c0ec0282ff89eaa7f6028709612179484d74ad6e9be0f776dde9865f
+---
+92.890. Commissioners, organization, bond, oath. — 1. Such land reutilization commissioners shall meet immediately after all three have been appointed and qualified and shall select a chairman, a vice chairman and a secretary.
+
+2. Such commissioners shall each furnish a surety bond, if such bond is not already covered by governmental surety bond in a penal sum not to exceed twenty-five thousand dollars to be approved by the comptroller, the premium of such bond to be paid by the comptroller out of the city funds. Such bond must be issued by a surety company licensed to do business in the state of Missouri, and shall be conditioned to guarantee the faithful performance of their duties hereunder, and shall be written to cover all the commissioners.
+
+3. Before entering upon the duties of his office, each commissioner shall take and subscribe to the following oath:
+
+(L. 1971 H.B. 472 § 37)

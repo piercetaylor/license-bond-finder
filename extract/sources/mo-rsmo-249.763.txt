@@ -1,0 +1,9 @@
+url: https://revisor.mo.gov/main/OneSection.aspx?section=249.763
+title: RSMo 249.763, Incorporation of district — petition — bond
+retrieved: 2026-12-08
+scope: full section
+sha256: 31f9ca4ca6d60030868d4cddecc2ab5e957f9ca06ff51516e0f75f373e91b454
+---
+249.763. Incorporation of district — petition — bond. — Any contiguous area lying within a second classification county or any contiguous area lying within a county of the second classification, together with a contiguous area not presently served by a public sewage system within an incorporated city, may be incorporated as a sewer district as follows: ten percent of the voters within the area may file with the circuit court a petition setting forth the reason or necessity for a sewage treatment facility and a sewer system; the boundary lines of the proposed district; the names of the owners of real property within the district; and the name of the proposed district. The petition shall specify whether the board of supervisors shall be elected or appointed. A bond shall be filed with the petition in a sum to be determined by the court but not in excess of five hundred dollars, payable to the state, signed by one or more of the petitioners with sufficient surety or sureties to be approved by the court, conditioned upon the payment of costs and expenses.
+
+(L. 1961 p. 451 § 2, A.L. 1978 H.B. 971, A.L. 1996 S.B. 665)

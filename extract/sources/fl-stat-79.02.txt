@@ -1,0 +1,7 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0000-0099/0079/Sections/0079.02.html
+title: Fla. Stat. 79.02, Bond may be required
+retrieved: 2026-12-08
+scope: full section
+sha256: c195836b62155c7fcfcef3b0a1453deae3ee44be629746e6e772c895d187ce6a
+---
+79.02 Bond may be required.—When it appears necessary, the court, justice, or judge granting the writ shall require bond with surety to be approved by the judge or clerk payable to the Governor executed in such manner and reasonable penalty as the court, justice, or judge prescribes; conditioned for the payment of the charges and costs awarded against the prisoner and that he or she will not escape by the way. The bond shall be filed and may be sued on in the name of the Governor for the benefit of any person interested therein. In the event of inability to give bond for the payment of charges and costs, he or she may be permitted, in the place thereof, to make deposit in such amount as the court, justice, or judge requires.

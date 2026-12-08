@@ -1,0 +1,21 @@
+url: https://revisor.mo.gov/main/OneSection.aspx?section=324.2115
+title: RSMo 324.2115, License required for bail bond agents, application, qualifications — exceptions
+retrieved: 2026-12-08
+scope: full section
+sha256: 79b544c96d90ef299a6589321b755ab73c4afad2f696a8d3c3404a4640c23d5e
+---
+324.2115. License required for bail bond agents, application, qualifications — exceptions. — 1. Except as otherwise provided in sections 324.2100 to 324.2166, no person or other entity shall practice as a bail bond agent or general bail bond agent, as defined in section 324.2103, in Missouri unless and until the board has issued to him or her a license, to be renewed every two years as hereinafter provided, to practice as a bail bond agent or general bail bond agent.
+
+2. An applicant for a bail bond and general bail bond agent license shall submit with the application proof that he or she has received twenty-four hours of initial basic training in areas of instruction in subjects determined by the board deemed appropriate to professionals in the bail bond profession. Bail bond agents and general bail bond agents who are licensed at the date which this act becomes law shall be exempt from such twenty-four hours of initial basic training.
+
+3. In addition to the twenty-four hours of initial basic training to become a bail bond agent or general bail bond agent, there shall be eight hours of biennial continuing education for all bail bond agents and general bail bond agents to maintain their state license. The board shall determine said appropriate areas of instruction for said biennial continuing education. The board shall determine which institutions, organizations, associations, and individuals shall be eligible to provide the initial basic training and the biennial continuing education instruction. The board may allow state institutions, organizations, associations, or individuals to provide courses for the initial basic training and the biennial continuing education training.
+
+4. Upon completion of said basic training or biennial continuing education and the licensee meeting the other requirements as provided under sections 324.2100 to 324.2187, the board shall issue a two-year license for the bail bond agent or general bail bond agent.
+
+5. Nothing in sections 324.2100 to 324.2166 shall be construed to prohibit any person from posting or otherwise providing a bail bond in connection with any legal proceeding, provided that such person receives no fee, remuneration or consideration therefor.
+
+(L. 1983 S.B. 363 § 3, A.L. 1995 S.B. 3, A.L. 2004 S.B. 1122, A.L. 2026 S.B. 1421)
+
+Transferred 2026; formerly 374.710
+
+Severability clause, see § 1.1010

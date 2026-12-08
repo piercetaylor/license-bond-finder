@@ -1,0 +1,11 @@
+url: https://revisor.mo.gov/main/OneSection.aspx?section=433.050
+title: RSMo 433.050, Interest due on amount paid by surety
+retrieved: 2026-12-08
+scope: full section
+sha256: a885158174c957faaee0ae53c06115a83be1d51a5633c1c38187c2d5a189b7a7
+---
+433.050. Interest due on amount paid by surety. — When any bond, bill or note for the payment of money or delivery of property shall not be paid by the principal debtor, according to the tenor thereof, and such bond, bill or note, or any part thereof, shall be paid by any surety thereto, the principal debtor shall refund to such surety the amount or value so paid, with interest thereon at ten percent per annum from the time of such payment.
+
+(RSMo 1939 § 3324)
+
+Prior revisions: 1929 § 2937; 1919 § 12693; 1909 § 11275

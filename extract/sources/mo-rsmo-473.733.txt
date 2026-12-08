@@ -1,0 +1,11 @@
+url: https://revisor.mo.gov/main/OneSection.aspx?section=473.733
+title: RSMo 473.733, Certificate and oath — bond, how sued on
+retrieved: 2026-12-08
+scope: full section
+sha256: c27f0162767759e525f673b95537f194bd59bcedd1f01912d419c194e4ae58d8
+---
+473.733. Certificate and oath — bond, how sued on. — The public administrator's certificate of election, if applicable, official oath and bond shall be filed and recorded with the probate clerk, and copies thereof, certified under the seal of such court, shall be evidence. Any person injured by the breach of such bond may sue upon the same in the name of the state for his own use.
+
+(RSMo 1939 § 297, A.L. 1996 S.B. 719, A.L. 2013 H.B. 163 merged with S.B. 99)
+
+Prior revisions: 1929 § 297; 1919 § 294; 1909 § 300

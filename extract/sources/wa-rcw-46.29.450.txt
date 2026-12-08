@@ -1,0 +1,19 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=46.29.450
+title: RCW 46.29.450, Alternate methods of giving proof
+retrieved: 2026-12-08
+scope: full section
+sha256: b93562d150d21e4cf01e76a45ba796bd9a03eefb5a1fb4df3296073ea20e3aca
+---
+RCW 46.29.450
+
+Alternate methods of giving proof.
+
+Proof of financial responsibility when required under this chapter, with respect to such a vehicle or with respect to a person who is not the owner of such a vehicle, may be given by filing:
+
+(1) A certificate of insurance as provided in RCW 46.29.460 or 46.29.470;
+
+(2) A bond as provided in RCW 46.29.520;
+
+(3) A certificate of deposit of money or securities as provided in RCW 46.29.550; or
+
+(4) A certificate of self-insurance, as provided in RCW 46.29.630, supplemented by an agreement by the self-insurer that, with respect to accidents occurring while the certificate is in force, he or she will pay the same amounts that an insurer would have been obliged to pay under an owner's motor vehicle liability policy if it had issued such a policy to said self-insurer.

@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=35.92.060
+title: RCW 35.92.060, Authority to acquire and operate transportation facilities
+retrieved: 2026-12-08
+scope: full section
+sha256: 29ec3965f198eb087f0f8ecb0705d0ebd81f235d5bcd08c8440b04c732329179
+---
+RCW 35.92.060
+
+Authority to acquire and operate transportation facilities.
+
+A city or town may also construct, condemn and purchase, purchase, acquire, add to, alter, maintain, operate, or lease cable, electric, and other railways, automobiles, motor cars, motor buses, auto trucks, and any and all other forms or methods of transportation of freight or passengers within the corporate limits of the city or town, and a first-class city may also construct, purchase, acquire, add to, alter, maintain, operate, or lease cable, electric, and other railways beyond those corporate limits only within the boundaries of the county in which the city is located and of any adjoining county, for the transportation of freight and passengers above, upon, or underneath the ground. It may also fix, alter, regulate, and control the fares and rates to be charged therefor; and fares or rates may be adjusted or eliminated for any distinguishable class of users including, but not limited to, senior citizens, persons with disabilities, and students. Without the payment of any license fee or tax, or the filing of a bond with, or the securing of a permit from, the state, or any department thereof, the city or town may engage in, carry on, and operate the business of transporting and carrying passengers or freight for hire by any method or combination of methods that the legislative authority of any city or town may by ordinance provide, with full authority to regulate and control the use and operation of vehicles or other agencies of transportation used for such business.

@@ -1,0 +1,21 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=43.20B.680
+title: RCW 43.20B.680, Vendor overpayments—Lien or other security—Setoff or recoupment—Exception
+retrieved: 2026-12-08
+scope: full section
+sha256: a7797d6f447daed792f2045206cc51032661daf90cdc4c75fedc1ae0e011aeec
+---
+RCW 43.20B.680
+
+Vendor overpayments—Lien or other security—Setoff or recoupment—Exception.
+
+(1) The department may, at the secretary's discretion, secure the repayment of any outstanding overpayment, plus interest, if any, through the filing of a lien against the vendor's real property, or by requiring the posting of a bond, assignment of deposit, or some other form of security acceptable to the department, or by doing both.
+
+(a) Any lien shall be effective from the date of filing for record with the county auditor of the county in which the property is located and the lien claim shall have preference over the claims of all unsecured creditors.
+
+(b) The department shall review and determine the acceptability of all other forms of security.
+
+(c) Any bond must be issued by a company licensed as a surety in the state of Washington.
+
+(d) This subsection does not apply to nursing homes licensed under chapter 18.51 RCW or portions of hospitals licensed under chapter 70.41 RCW and operating as a nursing home, if those facilities are subject to chapter 74.46 RCW.
+
+(2) The department may recover any overpayment, plus interest, if any, by setoff or recoupment against subsequent payments to the vendor.

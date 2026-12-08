@@ -1,0 +1,39 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0600-0699/0634/Sections/0634.404.html
+title: Fla. Stat. 634.404, Qualifications for license
+retrieved: 2026-12-08
+scope: full section
+sha256: 2eefb3b1ffe18df27ae4966b9ac67852121f2aa0225980a8451e215e180ef8cc
+---
+634.404 Qualifications for license.—The office may not issue or allow a service warranty association to maintain a license unless the association:
+
+(1) Is a warrantor with minimum net assets of $25,000 or a warranty seller with minimum net assets of $300,000.
+
+(2) Furnishes the office with evidence satisfactory to it that the management of the association is competent and trustworthy and can successfully manage the affairs of the association in compliance with law.
+
+(3) Proposes to use and uses in its business a name, together with a trademark or emblem, if any, which is distinctive and not so similar to the name or trademark of any other person already doing business in this state as will tend to mislead or confuse the public.
+
+(4) Makes the deposit or files the bond required under s. 634.405.
+
+(5) Is formed under the laws of this state or another state, district, territory, or possession of the United States, if the association is other than a natural person.
+
+(6) In lieu of the provisions of subsections (1)-(5) of this section and s. 634.407, a manufacturer or affiliate as defined in this part is eligible for licensure as a service warranty association under the provisions of this part and shall complete an application evidencing its qualifications as set forth in this section. The application for license as a service warranty association from a manufacturer or affiliate shall be made to, and filed with, the office on printed forms as promulgated by the commission to be specifically and exclusively applicable to qualifying manufacturers.
+
+(a) The commission may require that the applicant show:
+
+1. The state of the applicant’s incorporation;
+
+2. The location of the applicant’s home office; and
+
+3. The names and business addresses of the applicant’s board of directors and managing executive officer.
+
+(b) The application, when filed, must be accompanied by:
+
+1. A copy of the applicant’s articles of incorporation, certified by the public official having custody of the original, and a copy of the applicant’s bylaws, certified by the applicant’s corporate secretary;
+
+2. Evidence that the applicant has complied with all applicable statutory requirements regarding registering to do business in this state; and
+
+3. A license fee in the amount of $500.
+
+(c) Upon submission of the application for license, the office shall examine the application to determine its compliance with applicable sections of this part. Applicants shall be advised of any inadequate responses or missing information.
+
+(d) Information as required in this section shall be updated as to changes thereto no less than two times annually, once at the time of the submission of the service warranty association’s submission of its annual report, and the second time, no later than September 30 of each year.

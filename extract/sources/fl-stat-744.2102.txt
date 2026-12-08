@@ -1,0 +1,7 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0700-0799/0744/Sections/0744.2102.html
+title: Fla. Stat. 744.2102, Surety bond
+retrieved: 2026-12-08
+scope: full section
+sha256: 6130f68ac9bd145307e69a5118265e18a08196007f0805402c5367214a0d1692
+---
+744.2102 Surety bond.—Upon taking office, a public guardian shall file a bond with surety as prescribed in s. 45.011 to be approved by the clerk. The bond shall be payable to the Governor and the Governor’s successors in office, in the penal sum of not less than $5,000 nor more than $25,000, conditioned on the faithful performance of all duties by the guardian. The amount of the bond shall be fixed by the majority of the judges within the judicial circuit. In form the bond shall be joint and several. The bond shall be purchased from the funds of the local office of public guardian.

@@ -1,0 +1,91 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=82.38.020
+title: RCW 82.38.020, Definitions
+retrieved: 2026-12-08
+scope: full section
+sha256: dd5fc55412d02ff716878f086cefaed17431da206fcd4dd20784a5353a3a1c2c
+---
+RCW 82.38.020
+
+Definitions.
+
+The definitions in this section apply throughout this chapter unless the context clearly requires otherwise.
+
+(1) "Blended fuel" means a mixture of fuel and another liquid, other than a de minimis amount of the liquid.
+
+(2) "Blender" means a person who produces blended fuel outside the bulk transfer-terminal system.
+
+(3) "Bond" means a bond duly executed with a corporate surety qualified under chapter 48.28 RCW payable to the state of Washington conditioned upon faithful performance of all requirements of this chapter.
+
+(4) "Bulk transfer-terminal system" means the fuel distribution system consisting of refineries, pipelines, vessels, and terminals. Fuel in a refinery, pipeline, vessel, or terminal is in the bulk transfer-terminal system.
+
+(5) "Bulk transfer" means a transfer of fuel by pipeline or vessel.
+
+(6) "Bulk storage" means the placing of fuel into a receptacle other than the fuel supply tank of a motor vehicle.
+
+(7) "Deny" means to decline acceptance of an application for licensure or reinstatement.
+
+(8) "Department" means the department of licensing.
+
+(9) "Distributor" means a person who acquires fuel outside the bulk transfer-terminal system for importation into Washington, from a terminal or refinery rack located within Washington for distribution within Washington, or for immediate export outside the state of Washington.
+
+(10) "Dyed special fuel user" means a person authorized by the internal revenue code to operate a motor vehicle on the highway using dyed special fuel, in which the use is not exempt from the fuel tax.
+
+(11) "Evasion" or "evade" means to diminish or avoid the computation, assessment, or payment of authorized taxes or fees through:
+
+(a) A knowing: False statement; omission; misrepresentation of fact; or other act of deception;
+
+(b) An intentional: Failure to file a return or report; or other act of deception; or
+
+(c) The unlawful use of dyed special fuel.
+
+(12) "Exempt sale" means the sale of fuel to a person whose use of fuel is exempt from the fuel tax.
+
+(13) "Export" means to obtain fuel in this state for sales or distribution outside the state. Fuel distributed to a federally recognized Indian tribal reservation located within the state of Washington is not considered exported outside this state.
+
+(14) "Exporter" means a person who purchases fuel physically located in this state at the time of purchase and directly exports the fuel by a means other than the bulk transfer-terminal system to a destination outside of the state. If the exporter of record is acting as an agent, the person for whom the agent is acting is the exporter. If there is no exporter of record, the owner of the fuel at the time of exportation is the exporter.
+
+(15) "Fuel" means motor vehicle fuel or special fuel.
+
+(16) "Fuel user" means a person engaged in uses of fuel that are not specifically exempted from the fuel tax imposed under this chapter.
+
+(17) "Highway" means every way or place open to the use of the public, as a matter of right, for the purpose of vehicular travel.
+
+(18) "Import" means to bring fuel into this state by a means of conveyance other than the fuel supply tank of a motor vehicle.
+
+(19) "Importer" means a person who imports fuel into the state by a means other than the bulk transfer-terminal system. If the importer of record is acting as an agent, the person for whom the agent is acting is the importer. If there is no importer of record, the owner of the fuel at the time of importation is the importer.
+
+(20) "International fuel tax agreement licensee" means a fuel user operating qualified motor vehicles in interstate commerce and licensed by the department under the international fuel tax agreement.
+
+(21) "Licensee" means a person holding a license issued under this chapter.
+
+(22) "Motor vehicle" means a self-propelled vehicle utilizing fuel as a means of propulsion.
+
+(23) "Motor vehicle fuel" means gasoline and any other inflammable gas or liquid, by whatsoever name the gasoline, gas, or liquid may be known or sold the chief use of which is as a fuel for the propulsion of motor vehicles or vessels.
+
+(24) "Natural gas" means naturally occurring mixtures of hydrocarbon gases and vapors consisting principally of methane, whether in gaseous or liquid form.
+
+(25) "Person" means any individual, partnership, association, public or private corporation, limited liability company, or any other type of legal or commercial entity, including their members, managers, partners, directors, or officers.
+
+(26) "Position holder" means a person who holds the inventory position in fuel, as reflected by the records of the terminal operator. A person holds the inventory position if the person has a contractual agreement with the terminal for the use of storage facilities and terminating services. "Position holder" includes a terminal operator that owns fuel in their terminal.
+
+(27) "Rack" means a mechanism for delivering fuel from a refinery or terminal into a truck, trailer, railcar, or other means of nonbulk transfer.
+
+(28) "Refiner" means a person who owns, operates, or otherwise controls a refinery.
+
+(29) "Refuse" has the same meaning as "deny" in subsection (7) of this section.
+
+(30) "Removal" means a physical transfer of fuel other than by evaporation, loss, or destruction.
+
+(31) "Revoke" means to prohibit all authority granted by this chapter, including the display and use of credentials issued by the department for a period of one year or greater or for an indefinite period.
+
+(32) "Special fuel" means diesel fuel, propane, natural gas, kerosene, biodiesel, and any other combustible liquid or gas by whatever name the liquid or gas may be known or sold for the generation of power to propel a motor vehicle on the highways, except it does not include motor vehicle fuel.
+
+(33) "Supplier" means a person who holds a federal certificate of registry issued under the internal revenue code and authorizes the person to engage in tax-free transactions of fuel in the bulk transfer-terminal system.
+
+(34) "Suspend" means to restrict the grant of authority under this chapter for a period of less than one calendar year.
+
+(35) "Terminal" means a fuel storage and distribution facility that has been assigned a terminal control number by the internal revenue service.
+
+(36) "Terminal operator" means a person who owns, operates, or otherwise controls a terminal.
+
+(37) "Two-party exchange" or "buy-sell agreement" means a transaction in which taxable fuel is transferred from one licensed supplier to another licensed supplier whereby the supplier that is the position holder agrees to deliver taxable fuel to the other supplier or the other supplier's customer at the terminal at which the delivering supplier is the position holder.

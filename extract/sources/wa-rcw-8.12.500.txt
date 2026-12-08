@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=8.12.500
+title: RCW 8.12.500, Liability of treasurer
+retrieved: 2026-12-08
+scope: full section
+sha256: 2463328e3726b70808840dcc2a6eb32b3c6931794e8f14273663f2c8797c1d05
+---
+RCW 8.12.500
+
+Liability of treasurer.
+
+If the treasurer shall receive any moneys for assessments, giving a receipt therefor, for any property and afterwards return the same as unpaid, or shall receive the same after making such return, and the same be sold for assessment which has been so paid and receipted for by himself or herself or his or her clerk or assistant, he or she and his or her bond shall be liable to the holder of the certificate given to the purchaser at the sale for the amount of the face of the certificate, and a penalty of fifteen percent additional thereto besides legal interest, to be demanded within two years from the date of the sale and recovered in any court having jurisdiction of the amount, and the city shall in no case be liable to the holder of such certificate.

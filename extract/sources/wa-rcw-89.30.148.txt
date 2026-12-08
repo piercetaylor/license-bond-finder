@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=89.30.148
+title: RCW 89.30.148, Surety bond from contractor
+retrieved: 2026-12-08
+scope: full section
+sha256: 8f394ee92867fa386f17d5cd5a78de7e9fb26bb932a2387151115dd4f470f4a6
+---
+RCW 89.30.148
+
+Surety bond from contractor.
+
+Any person, firm or corporation except the state of Washington or the United States, to whom or to which a contract may have been awarded by the district for construction purposes, or for labor or material entered into when the total amount to be paid therefor exceeds one thousand dollars, shall enter into a surety bond to be approved by the district board, payable to the district for at least seventy-five percent of the contract price conditioned for the faithful performance of said contract and with such further conditions as may be required by law.

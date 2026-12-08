@@ -1,0 +1,13 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=19.30.045
+title: RCW 19.30.045, Claim for wages—Action upon surety bond or security
+retrieved: 2026-12-08
+scope: full section
+sha256: 1604485cfdd86097c9f0519d13f8c158aea9c5fa3cdcb1ec7b6303c4256a435f
+---
+RCW 19.30.045
+
+Claim for wages—Action upon surety bond or security.
+
+(1) Any person, having a claim for wages pursuant to this chapter may bring suit upon the surety bond or security deposit filed by the contractor pursuant to RCW 19.30.040, in any court of competent jurisdiction of the county in which the claim arose, or in which either the claimant or contractor resides.
+
+(2) The right of action is assignable in the name of the director or any other person.

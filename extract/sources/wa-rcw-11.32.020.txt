@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=11.32.020
+title: RCW 11.32.020, Bond
+retrieved: 2026-12-08
+scope: full section
+sha256: 6217b9192370600aa21e2b9da48d130524a6ee06d877dbaf01a310ac6d11cb6c
+---
+RCW 11.32.020
+
+Bond.
+
+Every such administrator shall, before entering on the duties of his or her trust, give bond, with sufficient surety or sureties, in such sum as the judge shall order, payable to the state of Washington, with conditions as required of an executor or in other cases of administration: PROVIDED, That in all cases where a bank or trust company authorized to act as administrator is appointed special administrator or acts as special administrator under an appointment as such heretofore made, no bond shall be required.

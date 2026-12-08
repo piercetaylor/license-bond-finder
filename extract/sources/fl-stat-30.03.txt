@@ -1,0 +1,7 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0000-0099/0030/Sections/0030.03.html
+title: Fla. Stat. 30.03, Obligation of sureties
+retrieved: 2026-12-08
+scope: full section
+sha256: 140edc7a1966570199d77f5c631fe17a3ab1e77197523f947baa1a09ae0670b4
+---
+30.03 Obligation of sureties.—Each surety upon such bond may bind himself or herself for a specified sum, but the aggregate amount for which the sureties may bind themselves shall not be less than the penalty of the bond.

@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=46.72.080
+title: RCW 46.72.080, Substitution of security—New certificate
+retrieved: 2026-12-08
+scope: full section
+sha256: 1031d6b9d54e3394e879af00b36f88370d3b181474cde2850f666536732554cd
+---
+RCW 46.72.080
+
+Substitution of security—New certificate.
+
+In the event the owner substitutes a policy or bond after a for hire certificate has been issued, a new certificate shall be issued to the owner. The owner shall submit the substituted bond or policy to the director for approval, together with a fee. If the director approves the substituted policy or bond, a new certificate shall be issued. In the event any certificate has been lost, destroyed or stolen, a duplicate thereof may be obtained by filing an affidavit of loss and paying a fee.

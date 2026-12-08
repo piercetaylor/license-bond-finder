@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=18.185.230
+title: RCW 18.185.230, License required for branch office
+retrieved: 2026-12-08
+scope: full section
+sha256: a0e24fbebf9dee3a34c304863efe922a653d6703957464b06f3df44bf8df3d40
+---
+RCW 18.185.230
+
+License required for branch office.
+
+If a licensee maintains a branch office, the licensee shall not operate that branch office until a branch office license has been received from the director. A bail bond agency may apply to the director for authority to establish one or more branch offices under the same name as the main office upon the payment of a fee as prescribed by the director by rule. The director shall issue a separate license for each branch office showing the location of each branch which shall be prominently displayed in the office for which it is issued. A corporation, partnership, or sole proprietorship shall not establish more than one principal office within this state.

@@ -1,0 +1,7 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0900-0999/0903/Sections/0903.22.html
+title: Fla. Stat. 903.22, Arrest of principal by surety before forfeiture
+retrieved: 2026-12-08
+scope: full section
+sha256: beda56cd74be0ad4f92d79454dcf378e52640a70097d0727eb3bcbd86f31102b
+---
+903.22 Arrest of principal by surety before forfeiture.—A surety may arrest the defendant before a forfeiture of the bond for the purpose of surrendering the defendant or the surety may authorize a peace officer to make the arrest by endorsing the authorization on a certified copy of the bond.

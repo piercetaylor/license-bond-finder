@@ -1,0 +1,7 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0000-0099/0056/Sections/0056.16.html
+title: Fla. Stat. 56.16, Executions; claims of third parties to property levied on
+retrieved: 2026-12-08
+scope: full section
+sha256: bd05dcfd463b0095f64cbbf50204ab49b53166ad85e9776e0c7f27e7c6a17d95
+---
+56.16 Executions; claims of third parties to property levied on.—If any person, including a person to whom a Notice to Appear has been issued pursuant to s. 56.29(2), other than the judgment debtor claims any property levied on, he or she may obtain possession of the property by filing with the officer having the execution an affidavit by the claimant, or the claimant’s agent or attorney, that the property claimed belongs to the claimant and by furnishing the officer a bond with surety to be approved by the officer in favor of the judgment creditor in double the value of the goods claimed as the value is fixed by the officer and conditioned to deliver said property on demand of said officer if it is adjudged to be the property of the judgment debtor and to pay the judgment creditor all damages found against the claimant if it appears that the claim was interposed for the purpose of delay.

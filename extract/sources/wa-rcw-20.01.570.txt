@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=20.01.570
+title: RCW 20.01.570, Cash or other security in lieu of surety bond
+retrieved: 2026-12-08
+scope: full section
+sha256: de97ecda5861da3b3d24cd68377b89400598a620d1c7a769784e7c5845dbfcb3
+---
+RCW 20.01.570
+
+Cash or other security in lieu of surety bond.
+
+In lieu of the surety bond required under the provisions of this chapter, an applicant or licensee may file with the director a deposit consisting of cash or other security acceptable to the director. The director may adopt rules and regulations necessary for the administration of such security.

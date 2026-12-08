@@ -1,0 +1,13 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=1000-1099/1011/Sections/1011.04.html
+title: Fla. Stat. 1011.04, Levying of taxes
+retrieved: 2026-12-08
+scope: full section
+sha256: 44b01164cd4546c66686be1eabea67575a6a55b6c7ceb0c85fb77a5fbd456836
+---
+1011.04 Levying of taxes.—
+
+(1) Upon receipt of the certificate of the property appraiser giving the assessed valuation of the county and of each of the special tax school districts pursuant to s. 200.065, the district school board shall determine by resolution the amounts necessary to be raised for current operating purposes and for each district bond interest and sinking fund and the millage necessary to be levied for each such fund, including the voted millage. A certified copy of the resolution shall thereupon be filed with the county property appraiser, and the district school board shall also order the property appraiser to assess the several millages certified by the school board against the appropriate taxable property in the school district.
+
+(2) The property appraiser shall then assess the taxes as ordered by the district school board. Tax millages so assessed shall be clearly designated and separately identified as to source on the tax bill for other county taxes.
+
+(3) The collector shall collect said taxes and pay over the same promptly as collected to the district school depository or depositories to be used as provided by law; provided, that all taxes authorized herein shall be assessed and collected on railroad, street railroad, sleeping car, parlor car, and telegraph company property in the manner now provided by law.

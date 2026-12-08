@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=11.80.090
+title: RCW 11.80.090, Hearing—Distribution—Bond of distributees
+retrieved: 2026-12-08
+scope: full section
+sha256: ba159344da1df5ae4a67769a5daa52e7b70ed3276a5ae269455f3852c6b4d850
+---
+RCW 11.80.090
+
+Hearing—Distribution—Bond of distributees.
+
+If it shall appear to the satisfaction of the court upon the hearing of the application for provisional distribution that the absentee has been absent and his or her whereabouts unknown for the space of five years, or there are strong presumptions that he or she is dead, the court shall enter an order directing that the property in the hands of the trustee shall be provisionally distributed to the presumptive heirs, or to the devisees and legatees under the will, as the case may be, upon condition that such heirs, devisees, and legatees respectively give and file in the court bonds with good and sufficient surety to be approved by the court, conditioned for the return of or accounting for the property provisionally distributed in case the absentee shall return and demand the same, which bonds shall be respectively in twice the amount of the value of the personal property distributed, and in ten times the amount of estimated annual rents, issues, and profits of any real property so provisionally distributed.

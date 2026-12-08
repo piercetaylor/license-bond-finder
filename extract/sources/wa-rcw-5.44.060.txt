@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=5.44.060
+title: RCW 5.44.060, Certified copies of recorded instruments as evidence
+retrieved: 2026-12-08
+scope: full section
+sha256: 7f53cde8dc159f0959c850641ed2f7ebea882eaf74a146e7c77c9328a8157a24
+---
+RCW 5.44.060
+
+Certified copies of recorded instruments as evidence.
+
+Whenever any deed, conveyance, bond, mortgage or other writing, shall have been recorded or filed in pursuance of law, copies of record of such deed, conveyance, bond or other writing, duly certified by the officer having the lawful custody thereof, with the seal of the office annexed, if there be such seal, if there be no such seal, then with the official certificate of such officer, shall be received in evidence to all intents and purposes as the originals themselves.

@@ -1,0 +1,25 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=46.95.080
+title: RCW 46.95.080, Civil dispute resolution—Mediation—Relief
+retrieved: 2026-12-08
+scope: full section
+sha256: d561c8d5711b810887f7b12953cfce92e9f9c73ca29161b1ec378b0cfedab4e7
+---
+RCW 46.95.080
+
+Civil dispute resolution—Mediation—Relief.
+
+(1) A dealer, manufacturer, distributor, or warrantor injured by another party's violation of this chapter may bring a civil action in superior court to recover actual damages. The court shall award attorneys' fees and costs to the prevailing party in such action. Venue for any civil action authorized by this section must exclusively be in the county in which the dealership is located. In an action involving more than one dealer, the venue may be in any county in which a dealer who is party to the action is located.
+
+(2) Before bringing suit under this section, the party bringing suit for an alleged violation shall serve a written demand for mediation upon the offending party. This subsection does not apply to a proceeding for injunctive relief.
+
+(a) The demand for mediation shall be served upon the offending party via certified mail at the address stated within the agreement between the parties or, if the address is not contained in the agreement or the address is no longer valid, the address on the offending party's license filed with the state. In the event of a civil action between two dealers, the demand must be mailed to the address on the dealer's license filed with the state.
+
+(b) The demand for mediation must contain a brief statement of the dispute and the relief sought by the party filing the demand.
+
+(c) Within 20 days after the date a demand for mediation is served, the parties shall mutually select an independent mediator and meet with the mediator for the purpose of attempting to resolve the dispute. The meeting place must be in this state in a location selected by the mediator. The mediator may extend the date of the meeting for good cause shown by either party or upon stipulation of both parties.
+
+(d) The service of a demand for mediation under this subsection stays the time for the filing of any complaint, petition, protest, or action under this chapter until representatives of both parties have met with a mutually selected mediator for the purpose of attempting to resolve the dispute. If a complaint, petition, protest, or action is filed before that meeting, the court shall enter an order suspending the proceeding or action until the meeting has occurred and may, upon written stipulation of all parties to the proceeding or action that they wish to continue to mediate under this subsection, enter an order suspending the proceeding or action for as long a period as the court considers appropriate. A suspension order issued under this subsection may be revoked by the court.
+
+(e) The parties to the mediation shall bear their own costs for attorneys' fees and divide equally the cost of the mediator.
+
+(3) In addition to the remedies provided in this section and notwithstanding the existence of any additional remedy at law, a dealer or manufacturer may apply to a superior court for the grant, upon a hearing and for cause shown, of a temporary or permanent injunction, or both, restraining any person from acting as a dealer, manufacturer, or distributor without being properly licensed pursuant to this chapter, from violating or continuing to violate any of the provisions of this chapter, or from failing or refusing to comply with the requirements of this chapter. Such injunction shall be issued without bond. A single act in violation of any of the provisions of this chapter is sufficient to authorize the issuance of an injunction.

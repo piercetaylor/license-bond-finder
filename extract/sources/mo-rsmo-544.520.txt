@@ -1,0 +1,11 @@
+url: https://revisor.mo.gov/main/OneSection.aspx?section=544.520
+title: RSMo 544.520, Name of prosecutor returned with bail bond
+retrieved: 2026-12-08
+scope: full section
+sha256: 60cad35a1862d64c49ad38124b71c21282e36cee353842fe20e8c2d7110c2117
+---
+544.520. Name of prosecutor returned with bail bond. — If in such case the accused shall be held to answer for the offense, it shall be the duty of the associate circuit judge to make out a certificate of the name, occupation and place of abode of the prosecutor, and return the same, with the recognizance of such prisoner, to the proper county.
+
+(RSMo 1939 § 3888)
+
+Prior revisions: 1929 § 3498; 1919 § 3843; 1909 § 5051

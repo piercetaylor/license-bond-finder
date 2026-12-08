@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=15.62.130
+title: RCW 15.62.130, Commission officers—Members' fidelity bonds
+retrieved: 2026-12-08
+scope: full section
+sha256: 01245a6070ae63153bc7e88d24b8fa74436ea04feac82f3da0bccd5de09b5130
+---
+RCW 15.62.130
+
+Commission officers—Members' fidelity bonds.
+
+The commission may elect an executive secretary who is not a member and fix his or her compensation and may appoint a treasurer who shall sign all vouchers and receipts for moneys received by the commission. The commission shall purchase for each of its members a fidelity bond executed by a surety company authorized to do business in the state, in favor of the state and the commission, in a sum to be determined by the commission.

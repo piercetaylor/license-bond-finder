@@ -1,0 +1,7 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0000-0099/0060/Sections/0060.08.html
+title: Fla. Stat. 60.08, Injunctions sought by the state pursuant to statute shall issue without bond
+retrieved: 2026-12-08
+scope: full section
+sha256: ea3f326aa6d5ff12aba1b78a213f8292b3dbe84322e978e93bfc01be2b04d110
+---
+60.08 Injunctions sought by the state pursuant to statute shall issue without bond.—In any action for injunctive relief sought by the state or one of its agencies as provided in ss. 501.207(1)(b), 542.23, and 895.05(5), any injunction sought shall issue without bond or surety and no bond or surety shall be required during the term of the injunction.

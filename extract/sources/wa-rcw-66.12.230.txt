@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=66.12.230
+title: RCW 66.12.230, Washington grain commission
+retrieved: 2026-12-08
+scope: full section
+sha256: 9e8ea1880f7fab262898203f51c5436983fec4fab1961d02c7cf4131d98e1ae4
+---
+RCW 66.12.230
+
+Washington grain commission.
+
+The Washington grain commission created under RCW 15.115.040 may purchase or receive donations of liquor produced from wheat or barley grown in Washington and may use the liquor for the promotional purposes specified in RCW 15.115.170(2). Liquor furnished to the commission under this section which is used within the state is subject to the taxes imposed under RCW 66.24.210. A license, permit, or bond is not required of the Washington grain commission under this title for the promotional purposes specified in RCW 15.115.170(2).

@@ -1,0 +1,11 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0200-0299/0255/Sections/0255.513.html
+title: Fla. Stat. 255.513, Powers of the Division of Bond Finance and the Department of Management Services
+retrieved: 2026-12-08
+scope: full section
+sha256: 16653104f9caccc72a78d0ae1d9b44d4f3d4537cd515d0f3b423e9d7db49b0c9
+---
+255.513 Powers of the Division of Bond Finance and the Department of Management Services.—The Division of Bond Finance and the Department of Management Services are authorized to jointly:
+
+(1) Engage the services of remarketing agents, indexing agents, underwriters, financial advisers, special tax counsel, bond counsel, or similar type services with respect to the issuance of any obligations under this act.
+
+(2) Procure credit enhancements such as municipal bond insurance, debt service reserve insurance, lease payment insurance, letters of credit or liquidity facilities such as letters of credit or surety bonds, or to enter into rate protection agreements, such as interest rate swaps or similar arrangements, in conjunction with the issuance of any obligations under this act.

@@ -1,0 +1,7 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0000-0099/0056/Sections/0056.15.html
+title: Fla. Stat. 56.15, Executions; stay of illegal writs
+retrieved: 2026-12-08
+scope: full section
+sha256: 6b182aa15b05d979d589b84bac1a78aef46957081c95d405fb84b29934b08ce0
+---
+56.15 Executions; stay of illegal writs.—If any execution issues illegally, the judgment debtor may obtain a stay by making and delivering an affidavit to the officer having the execution, stating the illegality and whether any part of the execution is due, with a bond with surety payable to the judgment creditor in double the amount of the execution or the part of which a stay is sought conditioned to pay the execution or part claimed to be illegal and any damages for delay if the affidavit is not well founded. On receipt of such affidavit and bond the officer shall stay proceedings on the execution and return the bond and affidavit to the court from which the execution issued. The court shall pass on the question of illegality as soon as possible. If the execution is adjudged illegal in any part, the court shall stay it as to the part but if it is adjudged legal in whole or in part, the court shall enter judgment against the principal and surety on such bond for the amount of so much of the execution as is adjudged to be legal and execution shall issue thereon.

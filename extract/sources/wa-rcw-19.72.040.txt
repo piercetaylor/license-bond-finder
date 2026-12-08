@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=19.72.040
+title: RCW 19.72.040, Individual sureties—Examination—Approval
+retrieved: 2026-12-08
+scope: full section
+sha256: e9fcefe859860da480367e423d73cb6d3efca2b87fc81b65b07c46468ca2531e
+---
+RCW 19.72.040
+
+Individual sureties—Examination—Approval.
+
+In case such bond or recognizance is given in any action or proceeding commenced or pending in any court, the judge or clerk of any court of record or district court, or any party to the action or proceeding for the security or protection of which such bond or recognizance is made may, upon notice, require any of such sureties to attend before the judge at a time and place specified and to be examined under oath touching the surety's qualifications both as to residence and property as such surety, in such manner as the judge, in the judge's discretion, may think proper. If the party demanding the examination require it, the examination shall be reduced to writing and subscribed by the surety. If the judge finds the surety possesses the requisite qualifications and property, the judge shall endorse the allowance thereof on the bond or recognizance, and cause it to be filed as provided by law, otherwise it shall be of no effect.

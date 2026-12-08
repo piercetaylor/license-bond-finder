@@ -1,0 +1,7 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0000-0099/0076/Sections/0076.19.html
+title: Fla. Stat. 76.19, Return of property upon bond to pay debt
+retrieved: 2026-12-08
+scope: full section
+sha256: 044fac34e0241fd57d81a8c1b01ef922e8223e3bdf8c197a3b9b905d8edf06a5
+---
+76.19 Return of property upon bond to pay debt.—Property attached may be restored to defendant (or in case of foreclosure of mortgage, to any person who makes affidavit that he or she is the owner of the equity of redemption), on his or her giving a bond with surety to be approved by the officer, conditioned for the payment to plaintiff of the debt and all costs of the action, when they are adjudicated to be payable to plaintiff.

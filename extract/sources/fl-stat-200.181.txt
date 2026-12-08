@@ -1,0 +1,13 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0200-0299/0200/Sections/0200.181.html
+title: Fla. Stat. 200.181, Bond payments; tax levies; restrictions
+retrieved: 2026-12-08
+scope: full section
+sha256: 225b34768c2f25a1b7cc0c633f2708bcabe0d3b18a2292b60fdbff4ee124938f
+---
+200.181 Bond payments; tax levies; restrictions.—
+
+(1) None of the provisions of this chapter or of any other law, whether general, special or local or of the charter of any municipality or county, shall limit or restrict the rate or the amount of the ad valorem taxes levied for the payment of the principal of and the interest on any debt service whether secured by revenue certificates or by bonds for which the full faith and credit of any county, municipality or taxing district may be pledged, and such taxes shall be in addition to all other taxes authorized or limited by law.
+
+(2) Nothing in this section shall prevent any municipality, county or school board from levying at least 5 mills of ad valorem tax during any fiscal year.
+
+(3) A county or municipality may levy voted millage at the maximum millage rate approved by referendum even if the levy would raise revenue in excess of that necessary for debt service as authorized by a vote of the electors pursuant to s. 12, Art. VII of the State Constitution. The county or municipality may use the surplus revenue for any lawful purpose solely related to the capital project for which the voted millage was approved, including operations and maintenance. For purposes of this chapter, the portion of the voted millage necessary to pay debt service must be treated as debt service millage and the excess portion must be treated as general millage. The portion treated as general millage must be included within the millage levied under the county or municipal 10-mill limitation.

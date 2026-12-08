@@ -1,0 +1,11 @@
+url: https://app.leg.wa.gov/RCW/default.aspx?cite=59.12.220
+title: RCW 59.12.220, Writ of restitution suspended pending appeal
+retrieved: 2026-12-08
+scope: full section
+sha256: f739aa7b8c3788246e759ff1209aa8ced4c785203a5a44aad5782cfbfe172b4d
+---
+RCW 59.12.220
+
+Writ of restitution suspended pending appeal.
+
+If a writ of restitution has been issued previous to the taking of an appeal by the defendant, and said defendant shall execute and file a bond as provided in this chapter, the clerk of the court, under the direction of the judge, shall forthwith give the appellant a certificate of the allowance of such appeal; and upon the service of such certificate upon the officer having such writ of restitution the said officer shall forthwith cease all further proceedings by virtue of such writ; and if such writ has been completely executed the defendant shall be restored to the possession of the premises, and shall remain in possession thereof until the appeal is determined.

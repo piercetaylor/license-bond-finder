@@ -1,0 +1,7 @@
+url: https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0400-0499/0454/Sections/0454.20.html
+title: Fla. Stat. 454.20, Attorneys not to be sureties
+retrieved: 2026-12-08
+scope: full section
+sha256: 1c134d34d093ccb0faaa45377265fb8d762c19e6c66af00f1db41016621f6067
+---
+454.20 Attorneys not to be sureties.—No attorney shall become surety on the official bond of any state, county, or municipal officer of this state, nor surety on any bond of a client in judicial proceedings.
