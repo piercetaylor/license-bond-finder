@@ -54,7 +54,7 @@ jobs:
             echo 'No source changes.'
             exit 0
           fi
-          branch="sources/$(date -u +%Y-%m-%d)-$GITHUB_RUN_ID"
+          branch="capture/$(date -u +%Y-%m-%d)-$GITHUB_RUN_ID"
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git switch -c "$branch"
