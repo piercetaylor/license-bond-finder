@@ -1,6 +1,6 @@
 # ADR-0002: Offline extraction with a grounding check
 
-Status: accepted, 2026-12-07
+Status: accepted, 2026-12-07. Human approval superseded by [ADR-0003](0003-auto-approve.md).
 
 ## Context
 

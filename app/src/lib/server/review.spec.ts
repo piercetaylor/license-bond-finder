@@ -113,4 +113,34 @@ describe.skipIf(!url)('decide (Postgres)', () => {
 			});
 		});
 	});
+
+	it('lets a person confirm or take down an auto-published record', async () => {
+		await withDraft(async (a) => {
+			await withDraft(async (b) => {
+				for (const id of [a, b]) {
+					await db
+						.update(schema.bondRequirement)
+						.set({ status: 'approved', reviewedBy: 'auto', reviewedAt: new Date() })
+						.where(eq(schema.bondRequirement.id, id));
+				}
+				// Confirming does not clash with the record's own slug.
+				expect(await decide(db, a, 'alice', 'approve', bond)).toEqual({ ok: true });
+				expect(await decide(db, b, 'alice', 'reject', bond, 'Not a licence bond')).toEqual({
+					ok: true
+				});
+				const [ra] = await db
+					.select()
+					.from(schema.bondRequirement)
+					.where(eq(schema.bondRequirement.id, a));
+				const [rb] = await db
+					.select()
+					.from(schema.bondRequirement)
+					.where(eq(schema.bondRequirement.id, b));
+				expect([ra?.status, ra?.reviewedBy]).toEqual(['approved', 'alice']);
+				expect([rb?.status, rb?.reviewedBy]).toEqual(['rejected', 'alice']);
+				// A confirmed record is closed again.
+				expect(await decide(db, a, 'bob', 'reject', bond, 'x')).toMatchObject({ ok: false });
+			});
+		});
+	});
 });

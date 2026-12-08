@@ -59,6 +59,9 @@ export const STATES = [
 	'WY'
 ] as const;
 
+/** reviewed_by on records published by the extractor without a person. */
+export const AUTO_REVIEWER = 'auto';
+
 /** `US` marks a federal requirement that applies in every state. */
 export const JURISDICTIONS = [...STATES, 'US'] as const;
 export const jurisdiction = z.enum(JURISDICTIONS);
