@@ -17,3 +17,7 @@
 
 	reverse_proxy 127.0.0.1:{{ app_port }}
 }
+
+www.{{ app_hostname }} {
+	redir https://{{ app_hostname }}{uri} permanent
+}
