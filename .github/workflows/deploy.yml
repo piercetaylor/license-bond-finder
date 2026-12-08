@@ -93,6 +93,7 @@ jobs:
         run: |
           curl -fsS --retry 5 --retry-delay 3 "https://$APP_HOSTNAME/api/bonds?state=MO" | tee /tmp/smoke.json
           python3 -c "import json; d=json.load(open('/tmp/smoke.json')); assert d['state']=='MO', d"
+          curl -fsS -o /dev/null "https://$APP_HOSTNAME/"
 
       - name: Remove the runner rule
         if: always() && env.RUNNER_CIDR != ''

@@ -105,3 +105,9 @@
   retries: 10
   delay: 2
   until: app_health.status == 200
+
+# Pages load their server modules on first request, so check one too.
+- name: Health check, home page
+  ansible.builtin.uri:
+    url: http://127.0.0.1:{{ app_port }}/
+    status_code: 200
