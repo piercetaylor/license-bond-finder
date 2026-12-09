@@ -38,8 +38,9 @@ const PUBLIC_FINANCE = /\b(revenue|obligation|refunding|improvement) bonds\b/i;
 
 /**
  * Could the section require a bond of a business or licensee? Errs toward keeping:
- * the model returns nothing for a section with no such bond, and a person reviews
- * every record. Drops public finance bonds (revenue bonds and the like).
+ * the model returns nothing for a section with no such bond, and the grounding check
+ * rejects a record whose quote or amount is not in the text. Drops public finance bonds
+ * (revenue bonds and the like).
  */
 export function isLicenseBond(body: string): boolean {
 	if (!/\bbond\b/i.test(body)) return false;

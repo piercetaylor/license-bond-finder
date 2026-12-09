@@ -1,7 +1,8 @@
 name: Extract
 
 # Run the Claude extraction against saved sources and store results in the production
-# database as `extracted`, for review at /admin/review. Nothing is published until approved.
+# database. Records that pass the grounding check are published at once (`approved` by
+# `auto`, ADR-0003); the rest are stored as `rejected`. Both are listed at /admin/review.
 # Runs by hand, and on pushes to main that add or change source files (only those files).
 
 on:

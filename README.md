@@ -2,7 +2,7 @@
 
 Look up the license and permit bonds a state requires for a business activity. Each answer shows the bond amount, the obligee, the licensing agency, and the statute or rule it comes from, with the exact sentence and a link to the government page.
 
-Live: https://bonds.pmtwork.com. Missouri, plus federal freight broker bonds.
+Live: https://bonds.pmtwork.com. Missouri, Washington, and Florida statutes, plus federal freight broker bonds.
 
 ![Search results for "dealer" in Missouri](docs/img/search.png)
 
