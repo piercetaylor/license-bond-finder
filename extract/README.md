@@ -1,6 +1,6 @@
 # extract
 
-Reads a saved government page, asks Claude for the bond requirements it states, checks each answer against the text, and writes the results to Postgres for review. Runs on a laptop or from the **Extract** workflow in GitHub Actions. Never in the request path.
+Reads a saved government page, asks Claude for the bond requirements it states, checks each answer against the text, and writes the results to Postgres. Records that pass the check are published at once. Runs on a laptop or from the **Extract** workflow in GitHub Actions. Never in the request path.
 
 ```sh
 cp extract/.env.example extract/.env   # add ANTHROPIC_API_KEY
@@ -27,7 +27,7 @@ npm run capture -- --state mo --section 301.560      # a section the scan would 
 npm run capture -- --state wa --state fl             # two whole states
 ```
 
-Saved full sections are rewritten only if the page text changed. Hand-saved excerpts are never rewritten; the run lists any whose text is no longer on the page. The text filter errs toward keeping: the model returns nothing for a section with no licence bond, and a person reviews every record.
+Saved full sections are rewritten only if the page text changed. Hand-saved excerpts are never rewritten; the run lists any whose text is no longer on the page. The text filter errs toward keeping: the model returns nothing for a section with no licence bond, and the grounding check rejects a record whose quote or amount is not in the text.
 
 Each state is one adapter in `src/states/` (about 60 lines): list chapters, read a chapter's sections, map a section to its URL. Add a state by writing one and registering it in `src/capture.ts`.
 
