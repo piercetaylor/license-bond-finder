@@ -1,0 +1,11 @@
+url: https://revisor.mo.gov/main/OneSection.aspx?section=95.165
+title: RSMo 95.165, Treasurer or other officer to register bonds when requested
+retrieved: 2026-12-21
+scope: full section
+sha256: aad2e6c0e28a22a66b79637fe86bf49527516887b8b63706b0956f62c749bdff
+---
+95.165. Treasurer or other officer to register bonds when requested. — Whenever the owner of any coupon bond, or of any bond payable to bearer, already issued or hereafter issued by any municipal corporation now or hereafter existing in this state, whether organized under special charter or not, shall present any such bond to the treasurer or other officer of such corporation, who by law performs the duties of treasurer, with a request for the conversion of such bond into a registered bond, such treasurer, or such other officer, shall cut off and cancel the coupons of any such coupon bond so presented, and shall stamp, print or write upon such coupon bond, or such other bond payable to bearer, so presented, either upon the back or upon the face thereof, as may be convenient, a statement to the effect that the said bond is registered in the name of the owner, and that thereafter the interest and principal of said bond are payable to the registered owner. Thereafter, and from time to time any such bond may be transferred by such registered owner in person, or by attorney duly authorized on presentation of such bond to such treasurer, or such other officer, and the bond be again registered as before, a similar statement being stamped, printed or written thereon. Such statement stamped, printed or written upon any such bond may be in substantially the following form:
+
+(RSMo 1939 § 7387)
+
+Prior revisions: 1929 § 7236; 1919 § 8668
